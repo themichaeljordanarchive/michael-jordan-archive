@@ -1,8 +1,35 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://themichaeljordanarchive.com/</loc>
     <lastmod>2026-07-17</lastmod>
+    <image:image>
+      <image:loc>https://themichaeljordanarchive.com/assets/hero-1.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://themichaeljordanarchive.com/assets/hero-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://themichaeljordanarchive.com/assets/hero-3.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://themichaeljordanarchive.com/assets/hero-5.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://themichaeljordanarchive.com/assets/featured/tile-jersey-index.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://themichaeljordanarchive.com/assets/featured/home-research-anchor.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://themichaeljordanarchive.com/assets/featured/featured-article-museum.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://themichaeljordanarchive.com/assets/featured/featured-case-file-9293.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://themichaeljordanarchive.com/assets/featured/featured-findings-8687.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://themichaeljordanarchive.com/1997-98/index.html</loc>
@@ -11,118 +38,205 @@
   <url>
     <loc>https://themichaeljordanarchive.com/1997-98/alt-f.html</loc>
     <lastmod>2026-04-11</lastmod>
+    <image:image>
+      <image:loc>https://themichaeljordanarchive.com/images/1997-98/alt-f-1997-11-7-fb.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://themichaeljordanarchive.com/1997-98/away-aa.html</loc>
     <lastmod>2026-05-08</lastmod>
+    <image:image>
+      <image:loc>https://themichaeljordanarchive.com/images/1997-98/away-aa-1998-5-8-fb.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://themichaeljordanarchive.com/1997-98/away-b.html</loc>
     <lastmod>2026-04-11</lastmod>
+    <image:image>
+      <image:loc>https://themichaeljordanarchive.com/images/1997-98/away-b-1998-6-4-fb.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://themichaeljordanarchive.com/1997-98/away-bb.html</loc>
     <lastmod>2026-10-12</lastmod>
+    <image:image>
+      <image:loc>https://themichaeljordanarchive.com/images/1997-98/away-bb-1998-6-5-fb.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://themichaeljordanarchive.com/1997-98/away-g.html</loc>
     <lastmod>2026-04-11</lastmod>
+    <image:image>
+      <image:loc>https://themichaeljordanarchive.com/images/1997-98/away-g-1998-1-27-fb.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://themichaeljordanarchive.com/1997-98/away-h.html</loc>
     <lastmod>2026-04-11</lastmod>
+    <image:image>
+      <image:loc>https://themichaeljordanarchive.com/images/1997-98/away-h-1998-2-19-fb.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://themichaeljordanarchive.com/1997-98/away-p.html</loc>
     <lastmod>2026-04-11</lastmod>
+    <image:image>
+      <image:loc>https://themichaeljordanarchive.com/images/1997-98/away-p-1998-5-10-fb.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://themichaeljordanarchive.com/1997-98/away-q.html</loc>
     <lastmod>2026-04-11</lastmod>
+    <image:image>
+      <image:loc>https://themichaeljordanarchive.com/images/1997-98/away-q-1998-5-23-fb.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://themichaeljordanarchive.com/1997-98/away-t.html</loc>
     <lastmod>2026-04-11</lastmod>
+    <image:image>
+      <image:loc>https://themichaeljordanarchive.com/images/1997-98/away-t-1997-10-17-fb.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://themichaeljordanarchive.com/1997-98/away-u.html</loc>
     <lastmod>2026-11-07</lastmod>
+    <image:image>
+      <image:loc>https://themichaeljordanarchive.com/images/1997-98/away-u-1998-5-29-fb.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://themichaeljordanarchive.com/1997-98/away-v.html</loc>
     <lastmod>2026-04-11</lastmod>
+    <image:image>
+      <image:loc>https://themichaeljordanarchive.com/images/1997-98/away-v-1998-3-17-fb.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://themichaeljordanarchive.com/1997-98/away-y.html</loc>
     <lastmod>2026-04-11</lastmod>
+    <image:image>
+      <image:loc>https://themichaeljordanarchive.com/images/1997-98/away-y-1998-4-29-fb.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://themichaeljordanarchive.com/1997-98/away-z.html</loc>
     <lastmod>2026-04-11</lastmod>
+    <image:image>
+      <image:loc>https://themichaeljordanarchive.com/images/1997-98/away-z-1998-2-1-fb.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://themichaeljordanarchive.com/1997-98/home-a.html</loc>
     <lastmod>2026-04-11</lastmod>
+    <image:image>
+      <image:loc>https://themichaeljordanarchive.com/images/1997-98/home-a-1998-2-28-fb.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://themichaeljordanarchive.com/1997-98/home-c.html</loc>
     <lastmod>2026-04-11</lastmod>
+    <image:image>
+      <image:loc>https://themichaeljordanarchive.com/images/1997-98/home-c-1997-12-17-fb.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://themichaeljordanarchive.com/1997-98/home-d.html</loc>
     <lastmod>2026-11-07</lastmod>
+    <image:image>
+      <image:loc>https://themichaeljordanarchive.com/images/1997-98/home-d-1998-4-24-fb.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://themichaeljordanarchive.com/1997-98/home-e.html</loc>
     <lastmod>2026-04-11</lastmod>
+    <image:image>
+      <image:loc>https://themichaeljordanarchive.com/images/1997-98/home-e-1998-5-6-fb.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://themichaeljordanarchive.com/1997-98/home-i.html</loc>
     <lastmod>2026-10-04</lastmod>
+    <image:image>
+      <image:loc>https://themichaeljordanarchive.com/images/1997-98/home-i-1998-2-23-fb.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://themichaeljordanarchive.com/1997-98/home-j.html</loc>
     <lastmod>2026-04-11</lastmod>
+    <image:image>
+      <image:loc>https://themichaeljordanarchive.com/images/1997-98/home-j-1998-3-10-fb.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://themichaeljordanarchive.com/1997-98/home-k.html</loc>
     <lastmod>2026-04-11</lastmod>
+    <image:image>
+      <image:loc>https://themichaeljordanarchive.com/images/1997-98/home-k-1998-2-17-fb.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://themichaeljordanarchive.com/1997-98/home-l.html</loc>
     <lastmod>2026-04-11</lastmod>
+    <image:image>
+      <image:loc>https://themichaeljordanarchive.com/images/1997-98/home-l-1998-4-18-fb.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://themichaeljordanarchive.com/1997-98/home-m.html</loc>
     <lastmod>2026-04-11</lastmod>
+    <image:image>
+      <image:loc>https://themichaeljordanarchive.com/images/1997-98/home-m-1998-4-7-fb.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://themichaeljordanarchive.com/1997-98/home-n.html</loc>
     <lastmod>2026-04-11</lastmod>
+    <image:image>
+      <image:loc>https://themichaeljordanarchive.com/images/1997-98/update-home-n-1998-4-3-fb.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://themichaeljordanarchive.com/1997-98/home-o.html</loc>
     <lastmod>2026-04-11</lastmod>
+    <image:image>
+      <image:loc>https://themichaeljordanarchive.com/images/1997-98/home-o-1998-5-3-fb.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://themichaeljordanarchive.com/1997-98/home-r.html</loc>
     <lastmod>2026-04-11</lastmod>
+    <image:image>
+      <image:loc>https://themichaeljordanarchive.com/images/1997-98/home-r-1998-2-25-fb.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://themichaeljordanarchive.com/1997-98/home-s.html</loc>
     <lastmod>2026-10-01</lastmod>
+    <image:image>
+      <image:loc>https://themichaeljordanarchive.com/images/1997-98/home-s-1998-6-7-fb.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://themichaeljordanarchive.com/1997-98/home-w.html</loc>
     <lastmod>2026-04-11</lastmod>
+    <image:image>
+      <image:loc>https://themichaeljordanarchive.com/images/1997-98/home-w-1998-2-13-fb.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://themichaeljordanarchive.com/1997-98/home-x.html</loc>
     <lastmod>2026-04-11</lastmod>
+    <image:image>
+      <image:loc>https://themichaeljordanarchive.com/images/1997-98/home-x-1998-4-11-fb.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://themichaeljordanarchive.com/1997-98/home-z.html</loc>
     <lastmod>2026-04-07</lastmod>
+    <image:image>
+      <image:loc>https://themichaeljordanarchive.com/images/1997-98/home-z-1998-6-10-fb.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://themichaeljordanarchive.com/articles/a-star-is-worn/</loc>
@@ -195,14 +309,50 @@
   <url>
     <loc>https://themichaeljordanarchive.com/jerseys-1984-85.html</loc>
     <lastmod>2026-10-12</lastmod>
+    <image:image>
+      <image:loc>https://themichaeljordanarchive.com/images/1984-85-home-fb-signing-day.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://themichaeljordanarchive.com/images/1984-85-home%20promo-fb.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://themichaeljordanarchive.com/images/1984-85-home.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://themichaeljordanarchive.com/images/1984-85-preseason-fb.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://themichaeljordanarchive.com/images/1984-85-away.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://themichaeljordanarchive.com/jerseys-1985-86.html</loc>
     <lastmod>2026-07-03</lastmod>
+    <image:image>
+      <image:loc>https://themichaeljordanarchive.com/images/1985-86-home.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://themichaeljordanarchive.com/images/85-86-home.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://themichaeljordanarchive.com/images/1985-86-promo-fb.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://themichaeljordanarchive.com/images/1985-86-away.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://themichaeljordanarchive.com/jerseys-1986-87.html</loc>
     <lastmod>2026-10-12</lastmod>
+    <image:image>
+      <image:loc>https://themichaeljordanarchive.com/images/1986-87-home-fb.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://themichaeljordanarchive.com/images/1986-87-home-uni.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://themichaeljordanarchive.com/images/1986-87-away.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://themichaeljordanarchive.com/jerseys-1987-88.html</loc>
@@ -211,38 +361,146 @@
   <url>
     <loc>https://themichaeljordanarchive.com/jerseys-1988-89.html</loc>
     <lastmod>2026-07-03</lastmod>
+    <image:image>
+      <image:loc>https://themichaeljordanarchive.com/images/1988-89-home-fb.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://themichaeljordanarchive.com/images/1988-89-home-uni.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://themichaeljordanarchive.com/images/1988-89-away.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://themichaeljordanarchive.com/jerseys-1989-90.html</loc>
     <lastmod>2026-07-03</lastmod>
+    <image:image>
+      <image:loc>https://themichaeljordanarchive.com/images/1989-90-away-2.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://themichaeljordanarchive.com/jerseys-1992-93.html</loc>
     <lastmod>2026-10-20</lastmod>
+    <image:image>
+      <image:loc>https://themichaeljordanarchive.com/images/1992-93-home.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://themichaeljordanarchive.com/images/1992-93-away-fb.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://themichaeljordanarchive.com/images/1992-93-away-uni.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://themichaeljordanarchive.com/jerseys-1995-96.html</loc>
     <lastmod>2026-07-03</lastmod>
+    <image:image>
+      <image:loc>https://themichaeljordanarchive.com/images/home-a-95-96-f.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://themichaeljordanarchive.com/jerseys-1996-97.html</loc>
     <lastmod>2026-09-03</lastmod>
+    <image:image>
+      <image:loc>https://themichaeljordanarchive.com/images/home-a-1997-3-18-fb.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://themichaeljordanarchive.com/images/1996-97-away-fb.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://themichaeljordanarchive.com/images/alt-c-1997-4-13-fb.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://themichaeljordanarchive.com/images/alt-c-1997-4-13-uni.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://themichaeljordanarchive.com/jerseys-special-events.html</loc>
     <lastmod>2026-09-08</lastmod>
+    <image:image>
+      <image:loc>https://themichaeljordanarchive.com/images/allstar-1991-fb.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://themichaeljordanarchive.com/images/1988-magic-allstar-fb.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://themichaeljordanarchive.com/images/1985-italy-trieste-fb.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://themichaeljordanarchive.com/images/1988-larrysgame-fb.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://themichaeljordanarchive.com/images/1989-mcdonalds-promo.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://themichaeljordanarchive.com/images/1994-mj-pippen-classic-fb.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://themichaeljordanarchive.com/images/1990-magic-allstar-fb.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://themichaeljordanarchive.com/jerseys-unc.html</loc>
     <lastmod>2026-10-20</lastmod>
+    <image:image>
+      <image:loc>https://themichaeljordanarchive.com/images/1982-83-NC%20promo-fb.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://themichaeljordanarchive.com/jerseys-usa.html</loc>
     <lastmod>2026-09-04</lastmod>
+    <image:image>
+      <image:loc>https://themichaeljordanarchive.com/images/usa-b-1992-alt.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://themichaeljordanarchive.com/images/usa-a-1992-home.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://themichaeljordanarchive.com/images/usa-b-1992-home.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://themichaeljordanarchive.com/jerseys.html</loc>
     <lastmod>2026-09-08</lastmod>
+    <image:image>
+      <image:loc>https://themichaeljordanarchive.com/assets/jersey-unc.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://themichaeljordanarchive.com/assets/jersey-8485.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://themichaeljordanarchive.com/assets/jersey-8586.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://themichaeljordanarchive.com/assets/jersey-8687.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://themichaeljordanarchive.com/assets/jersey-8889.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://themichaeljordanarchive.com/assets/jersey-8990.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://themichaeljordanarchive.com/assets/jersey-9293.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://themichaeljordanarchive.com/assets/jersey-9596.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://themichaeljordanarchive.com/assets/jersey-9697.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://themichaeljordanarchive.com/assets/jersey-9798.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://themichaeljordanarchive.com/assets/jersey-wizards.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://themichaeljordanarchive.com/assets/jersey-usa.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://themichaeljordanarchive.com/assets/jersey-allstar.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://themichaeljordanarchive.com/methodology.html</loc>
@@ -351,69 +609,120 @@
   <url>
     <loc>https://themichaeljordanarchive.com/wizards/away-b.html</loc>
     <lastmod>2026-03-26</lastmod>
+    <image:image>
+      <image:loc>https://themichaeljordanarchive.com/images/wizards/wizards-b-2003-away-fb.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://themichaeljordanarchive.com/wizards/away-j.html</loc>
     <lastmod>2026-03-26</lastmod>
+    <image:image>
+      <image:loc>https://themichaeljordanarchive.com/images/wizards/wizards-j-2001-10-12-6games-away-fb.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://themichaeljordanarchive.com/wizards/home-a.html</loc>
     <lastmod>2026-08-17</lastmod>
+    <image:image>
+      <image:loc>https://themichaeljordanarchive.com/images/wizards/wizards-a-2001-home-fb.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://themichaeljordanarchive.com/wizards/home-c.html</loc>
     <lastmod>2026-03-26</lastmod>
+    <image:image>
+      <image:loc>https://themichaeljordanarchive.com/images/wizards/wizards-c-2001-11-16-%26-20-home-fb.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://themichaeljordanarchive.com/wizards/home-d.html</loc>
     <lastmod>2026-03-26</lastmod>
+    <image:image>
+      <image:loc>https://themichaeljordanarchive.com/images/wizards/wizards-d-2001-12-12-home-fb.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://themichaeljordanarchive.com/wizards/home-e.html</loc>
     <lastmod>2026-03-26</lastmod>
+    <image:image>
+      <image:loc>https://themichaeljordanarchive.com/images/wizards/wizards-e-2001-12-19-home-fb.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://themichaeljordanarchive.com/wizards/home-f.html</loc>
     <lastmod>2026-03-26</lastmod>
+    <image:image>
+      <image:loc>https://themichaeljordanarchive.com/images/wizards/wizards-f-2002-12-18-home-fb.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://themichaeljordanarchive.com/wizards/home-g.html</loc>
     <lastmod>2026-03-26</lastmod>
+    <image:image>
+      <image:loc>https://themichaeljordanarchive.com/images/wizards/wizards-g-2002-10-31-home-fb.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://themichaeljordanarchive.com/wizards/home-h.html</loc>
     <lastmod>2026-03-26</lastmod>
+    <image:image>
+      <image:loc>https://themichaeljordanarchive.com/images/wizards/wizards-h-2002-11-6-home-fb.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://themichaeljordanarchive.com/wizards/home-i.html</loc>
     <lastmod>2026-08-12</lastmod>
+    <image:image>
+      <image:loc>https://themichaeljordanarchive.com/images/wizards/wizards-i-2002-1-04-hom-fb.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://themichaeljordanarchive.com/wizards/home-k.html</loc>
     <lastmod>2026-03-26</lastmod>
+    <image:image>
+      <image:loc>https://themichaeljordanarchive.com/images/wizards/wizards-k-2001-11-24-home-fb.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://themichaeljordanarchive.com/wizards/home-l.html</loc>
     <lastmod>2026-08-24</lastmod>
+    <image:image>
+      <image:loc>https://themichaeljordanarchive.com/images/wizards/wizards-l-2001-12-14-home-fb.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://themichaeljordanarchive.com/wizards/home-m.html</loc>
     <lastmod>2026-03-26</lastmod>
+    <image:image>
+      <image:loc>https://themichaeljordanarchive.com/images/wizards/wizards-m-2001-11-11-home-fb.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://themichaeljordanarchive.com/wizards/home-n.html</loc>
     <lastmod>2026-03-26</lastmod>
+    <image:image>
+      <image:loc>https://themichaeljordanarchive.com/images/wizards/wizards-n-2002-11-02-home-fb.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://themichaeljordanarchive.com/wizards/home-o.html</loc>
     <lastmod>2026-03-26</lastmod>
+    <image:image>
+      <image:loc>https://themichaeljordanarchive.com/images/wizards/wizards-o-2002-11-14-home-fb.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://themichaeljordanarchive.com/wizards/home-p.html</loc>
     <lastmod>2026-03-26</lastmod>
+    <image:image>
+      <image:loc>https://themichaeljordanarchive.com/images/wizards/wizards-p-2002-02-23-home-fb.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://themichaeljordanarchive.com/wizards/home-q.html</loc>
     <lastmod>2026-04-27</lastmod>
+    <image:image>
+      <image:loc>https://themichaeljordanarchive.com/images/wizards/wizards-q-2002-11-16-home-fb.jpg</image:loc>
+    </image:image>
   </url>
 </urlset>
