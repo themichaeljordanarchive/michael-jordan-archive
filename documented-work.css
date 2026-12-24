@@ -42,22 +42,23 @@
 .dw-filters { display: flex; gap: 12px; flex-wrap: wrap; margin: 0 0 34px; }
 .dw-filters button { padding: 12px 24px; border-radius: 999px; font: inherit; font-size: 11px; letter-spacing: .07em; background: #fff; min-height: 44px; }
 .dw-filters button[aria-pressed="true"] { color: #fff; background: var(--dw-accent); border-color: var(--dw-accent); }
-.dw-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 30px; }
+.dw-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px; }
 .dw-project { min-width: 0; }
-.dw-card { display: flex; flex-direction: column; position: relative; height: 100%; min-width: 0; color: inherit; text-decoration: none; border: 1px solid var(--dw-line); border-radius: 24px; background: #fff; box-shadow: var(--dw-shadow); overflow: hidden; transition: transform .24s, box-shadow .24s; }
+.dw-card .dw-tier { width: 82px; height: 82px; top: 3px; right: 3px; }
+.dw-card { display: flex; flex-direction: column; position: relative; height: 100%; min-width: 0; color: inherit; text-decoration: none; border: 1px solid var(--dw-line); border-radius: 22px; background: #fff; box-shadow: var(--dw-shadow); overflow: hidden; transition: transform .24s, box-shadow .24s; }
 a.dw-card:hover { transform: translateY(-4px); box-shadow: 0 22px 50px rgba(0, 0, 0, .1); }
-.dw-card-media { height: 300px; padding: 30px 82px 16px 30px; }
+.dw-card-media { height: 218px; padding: 26px 58px 14px 22px; }
 .dw-card-media img { width: 100%; height: 100%; display: block; object-fit: contain; }
-.dw-card-copy { display: flex; flex: 1; flex-direction: column; padding: 0 28px 26px; }
-.dw-card-top { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; padding-top: 22px; border-top: 1px solid #eeeae4; margin-bottom: 20px; }
-.dw-card-id, .dw-card-status { font-size: 9px; letter-spacing: .12em; line-height: 1.5; text-transform: uppercase; }
+.dw-card-copy { display: flex; flex: 1; flex-direction: column; padding: 0 22px 22px; }
+.dw-card-top { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; padding-top: 18px; border-top: 1px solid #eeeae4; margin-bottom: 15px; }
+.dw-card-id, .dw-card-status { font-size: 8px; letter-spacing: .09em; line-height: 1.5; text-transform: uppercase; }
 .dw-card-id { color: var(--dw-muted); }
 .dw-card-status { color: var(--dw-accent); text-align: right; }
 .dw-card-status.is-private { color: var(--dw-muted); }
-.dw-card-title { margin: 0 0 12px; font-weight: 500; font-size: clamp(25px, 2.6vw, 32px); line-height: 1.14; letter-spacing: -.02em; }
-.dw-card-type { color: var(--dw-accent); font-size: 17px; margin-bottom: 12px; line-height: 1.45; }
-.dw-card-text { margin: 0 0 24px; color: var(--dw-muted); font-size: 17px; line-height: 1.6; }
-.dw-card-link, .dw-card-private { display: flex; justify-content: space-between; margin-top: auto; padding-top: 18px; border-top: 1px solid #eeeae4; font-size: 10px; letter-spacing: .12em; line-height: 1.5; text-transform: uppercase; color: var(--dw-accent); }
+.dw-card-title { margin: 0 0 10px; font-weight: 500; font-size: 25px; line-height: 1.12; letter-spacing: -.02em; }
+.dw-card-type { color: var(--dw-accent); font-size: 15px; margin-bottom: 10px; line-height: 1.45; }
+.dw-card-text { margin: 0 0 20px; color: var(--dw-muted); font-size: 15px; line-height: 1.5; }
+.dw-card-link, .dw-card-private { display: flex; justify-content: space-between; margin-top: auto; padding-top: 16px; border-top: 1px solid #eeeae4; font-size: 9px; letter-spacing: .1em; line-height: 1.5; text-transform: uppercase; color: var(--dw-accent); }
 .dw-card-link > span { font-family: Georgia, serif; font-size: 22px; line-height: .7; }
 .dw-card-private { color: var(--dw-muted); }
 .dw-image-pending { display: flex; flex-direction: column; gap: 10px; justify-content: center; align-items: center; height: 100%; color: #777168; text-align: center; font-size: 12px; letter-spacing: .12em; text-transform: uppercase; }
@@ -67,16 +68,16 @@ a.dw-card:hover { transform: translateY(-4px); box-shadow: 0 22px 50px rgba(0, 0
 .dw-contact h2 { font-size: 26px; font-weight: 500; margin: 0; }
 .dw-contact a { font-size: 11px; text-transform: uppercase; letter-spacing: .12em; color: var(--dw-accent); text-decoration: none; }
 .dw-visually-hidden { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; border: 0; }
+@media (max-width: 1000px) {
+ .dw-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
 @media (max-width: 800px) {
  .dw-slide-link { grid-template-columns: 1fr; }
  .dw-slide-media { border-right: 0; margin: 0; padding: 28px 80px 0 28px; }
  .dw-slide-media img { height: 300px; }
  .dw-slide-copy { position: static; padding: 26px; border-top: 1px solid #eeeae4; }
  .dw-slide-copy h2 { font-size: 34px; }
- .dw-card-media { height: 240px; padding: 30px 60px 16px 20px; }
- .dw-card-copy { padding-inline: 22px; }
- .dw-card-top { flex-wrap: wrap; gap: 6px; }
- .dw-card .dw-tier { width: 88px; height: 88px; }
+ .dw-card-top { flex-wrap: wrap; }
 }
 @media (max-width: 600px) {
  .documented-work-page .section-shell { width: calc(100% - 28px); }
@@ -84,10 +85,8 @@ a.dw-card:hover { transform: translateY(-4px); box-shadow: 0 22px 50px rgba(0, 0
  .dw-deck { font-size: 17px; }
  .dw-feature { padding-bottom: 40px; }
  .dw-grid { grid-template-columns: 1fr; gap: 22px; }
- .dw-card-media { height: 290px; padding: 30px 75px 14px 28px; }
- .dw-card-title { font-size: 28px; }
- .dw-card-text { font-size: 16px; }
- .dw-carousel-controls { gap: 8px; padding: 10px 14px 18px; }
+ .dw-carousel-controls { gap: 8px; padding: 10px 14px 18px; flex-wrap: wrap; }
+ .dw-carousel-dots { order: 4; width: 100%; margin-left: 0; }
  .dw-carousel-position { font-size: 9px; }
  .dw-carousel-dots button { width: 24px; }
  .dw-carousel-arrows { gap: 4px; }
