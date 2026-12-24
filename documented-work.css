@@ -49,7 +49,7 @@
 a.dw-card:hover { transform: translateY(-4px); box-shadow: 0 22px 50px rgba(0, 0, 0, .1); }
 .dw-card-media { height: 218px; padding: 26px 58px 14px 22px; }
 .dw-card-media img { width: 100%; height: 100%; display: block; object-fit: contain; }
-.dw-card-copy { display: flex; flex: 1; flex-direction: column; padding: 0 22px 22px; }
+.dw-card-copy { display: flex; flex: 1; flex-direction: column; padding: 18px 22px 22px; border-top: 1px solid #eeeae4; margin-inline: 22px; padding-inline: 0; }
 .dw-card-top { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; padding-top: 18px; border-top: 1px solid #eeeae4; margin-bottom: 15px; }
 .dw-card-id, .dw-card-status { font-size: 8px; letter-spacing: .09em; line-height: 1.5; text-transform: uppercase; }
 .dw-card-id { color: var(--dw-muted); }
