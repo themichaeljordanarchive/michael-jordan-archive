@@ -53,7 +53,7 @@ a.dw-card:hover { transform: translateY(-4px); box-shadow: 0 22px 50px rgba(0, 0
 .dw-card-top { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; padding-top: 18px; border-top: 1px solid #eeeae4; margin-bottom: 15px; }
 .dw-card-id, .dw-card-status { font-size: 8px; letter-spacing: .09em; line-height: 1.5; text-transform: uppercase; }
 .dw-card-id { color: var(--dw-muted); }
-.dw-card-status { color: var(--dw-accent); text-align: right; }
+.dw-card-status { color: var(--dw-accent); text-align: right; margin-left: auto; }
 .dw-card-status.is-private { color: var(--dw-muted); }
 .dw-card-title { margin: 0 0 10px; font-weight: 500; font-size: 25px; line-height: 1.12; letter-spacing: -.02em; }
 .dw-card-type { color: var(--dw-accent); font-size: 15px; margin-bottom: 10px; line-height: 1.45; }
