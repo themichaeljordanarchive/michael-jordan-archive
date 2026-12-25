@@ -23,13 +23,13 @@
 /* Each crop follows the item; the source photographs remain unchanged. */
 .dw-slide:nth-child(1) { --dw-focal: 50% 12%; --dw-focal-mobile: 75% 0%; --dw-zoom-mobile: 2.5; }
 .dw-slide:nth-child(2) { --dw-focal: 50% 24%; --dw-focal-mobile: 75% 0%; --dw-zoom-mobile: 2.4; }
-.dw-slide:nth-child(3) { --dw-focal: 50% 58%; --dw-focal-mobile: 55% 58%; --dw-zoom-mobile: 1.8; }
-.dw-slide:nth-child(4) { --dw-focal: 50% 55%; --dw-focal-mobile: 50% 55%; --dw-zoom-mobile: 1.8; }
+.dw-slide:nth-child(3) { --dw-zoom: 1.05; --dw-focal: 50% 58%; --dw-focal-mobile: 55% 58%; --dw-zoom-mobile: 1.2; }
+.dw-slide:nth-child(4) { --dw-zoom: 1.05; --dw-focal: 50% 55%; --dw-focal-mobile: 50% 55%; --dw-zoom-mobile: 1.2; }
 .dw-slide:nth-child(5) { --dw-focal: 50% 21%; --dw-focal-mobile: 75% 0%; --dw-zoom-mobile: 2.4; }
 .dw-slide:nth-child(6) { --dw-focal: 50% 21%; --dw-focal-mobile: 75% 0%; --dw-zoom-mobile: 2.4; }
-.dw-slide:nth-child(7) { --dw-focal: 50% 55%; --dw-focal-mobile: 55% 55%; --dw-zoom-mobile: 1.8; }
+.dw-slide:nth-child(7) { --dw-zoom: 1.05; --dw-focal: 50% 55%; --dw-focal-mobile: 55% 55%; --dw-zoom-mobile: 1.2; }
 .dw-slide:nth-child(8) { --dw-focal: 50% 23%; --dw-zoom: 1.6; --dw-focal-mobile: 75% 20%; --dw-zoom-mobile: 2.6; }
-.dw-slide:nth-child(9) { --dw-focal: 47% 57%; --dw-zoom: 1.6; --dw-focal-mobile: 42% 57%; --dw-zoom-mobile: 1.8; }
+.dw-slide:nth-child(9) { --dw-zoom: 1.05; --dw-focal: 47% 57%; --dw-focal-mobile: 42% 57%; --dw-zoom-mobile: 1.2; }
 .dw-feature-meta { font-size: 10px; letter-spacing: .14em; text-transform: uppercase; color: var(--dw-muted); margin-bottom: 22px; }
 .dw-feature-cta { color: var(--dw-accent); font-size: 11px; text-transform: uppercase; letter-spacing: .16em; line-height: 1.5; }
 .dw-tier { position: absolute; top: 4px; right: 4px; width: 104px; height: 104px; object-fit: contain; z-index: 1; }
@@ -118,7 +118,7 @@ a.dw-card:hover { transform: translateY(-4px); box-shadow: 0 22px 50px rgba(0, 0
  .dw-carousel { --dw-portrait-height: clamp(360px, 110vw, 460px); }
  .dw-slide { --dw-portrait-focal: 85% 0%; --dw-portrait-zoom: 1.7; }
  .dw-slide:nth-child(2) { --dw-portrait-focal: 90% 0%; --dw-portrait-zoom: 1.5; }
- .dw-slide:nth-child(3), .dw-slide:nth-child(4), .dw-slide:nth-child(7), .dw-slide:nth-child(9) { --dw-portrait-focal: 50% 55%; --dw-portrait-zoom: 1.08; }
+ .dw-slide:nth-child(3), .dw-slide:nth-child(4), .dw-slide:nth-child(7), .dw-slide:nth-child(9) { --dw-portrait-focal: 50% 55%; --dw-portrait-zoom: 1; }
  .dw-slide-media img { height: var(--dw-portrait-height); object-position: var(--dw-portrait-focal); transform: scale(var(--dw-portrait-zoom)); transform-origin: var(--dw-portrait-focal); }
  .dw-carousel-arrows button { top: 50%; width: 36px; height: 40px; font-size: 29px; }
  .dw-carousel-controls { padding: 18px 10px 6px; gap: 0 8px; }
