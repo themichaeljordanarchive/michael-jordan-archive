@@ -14,6 +14,7 @@
     let focused = false;
     let inView = true;
     let timer;
+    let transition;
     function schedule() {
       window.clearTimeout(timer);
       pause.textContent = playing ? "Pause" : "Play";
@@ -23,8 +24,42 @@
       }
     }
     function show(next, manual = false) {
+      const previous = index;
+      const direction = next < previous ? -1 : 1;
+      if (transition) transition();
       index = (next + slides.length) % slides.length;
-      slides.forEach((slide, i) => { slide.hidden = i !== index; });
+      slides.forEach((slide, i) => {
+        slide.hidden = i !== index;
+        slide.inert = false;
+        slide.removeAttribute("aria-hidden");
+      });
+      if (previous !== index && !motion.matches && slides[index].animate) {
+        const outgoing = slides[previous];
+        const incoming = slides[index];
+        outgoing.hidden = false;
+        outgoing.inert = true;
+        outgoing.setAttribute("aria-hidden", "true");
+        const timing = { duration: 460, easing: "cubic-bezier(.22,.61,.36,1)" };
+        const exit = outgoing.animate([
+          { transform: "translateX(0)" },
+          { transform: `translateX(${-direction * 100}%)` },
+        ], timing);
+        const enter = incoming.animate([
+          { transform: `translateX(${direction * 100}%)` },
+          { transform: "translateX(0)" },
+        ], timing);
+        const finish = () => {
+          exit.onfinish = null;
+          exit.cancel();
+          enter.cancel();
+          outgoing.hidden = true;
+          outgoing.inert = false;
+          outgoing.removeAttribute("aria-hidden");
+          transition = null;
+        };
+        transition = finish;
+        exit.onfinish = finish;
+      }
       dots.forEach((dot, i) => { dot.setAttribute("aria-pressed", String(i === index)); });
       position.textContent = `${String(index + 1).padStart(2, "0")} / ${String(slides.length).padStart(2, "0")}`;
       if (manual) {
@@ -51,7 +86,7 @@
       }
     });
     document.addEventListener("visibilitychange", schedule);
-    motion.addEventListener("change", () => { if (motion.matches) playing = false; schedule(); });
+    motion.addEventListener("change", () => { if (motion.matches) { playing = false; if (transition) transition(); } schedule(); });
     if ("IntersectionObserver" in window) {
       new IntersectionObserver(([entry]) => { inView = entry.isIntersecting; schedule(); }).observe(carousel);
     }
