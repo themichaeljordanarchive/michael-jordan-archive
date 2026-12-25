@@ -29,7 +29,7 @@
       position.textContent = `${String(index + 1).padStart(2, "0")} / ${String(slides.length).padStart(2, "0")}`;
       if (manual) {
         playing = false;
-        announcement.textContent = `Project ${index + 1} of ${slides.length}: ${slides[index].querySelector("h2").textContent}`;
+        announcement.textContent = `Project ${index + 1} of ${slides.length}: ${slides[index].querySelector(".dw-slide-media img").alt}`;
       }
       schedule();
     }
