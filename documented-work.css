@@ -22,7 +22,7 @@
 .dw-slide-media img { display: block; width: 100%; height: 490px; object-fit: cover; object-position: var(--dw-focal, 50% 50%); transform: scale(var(--dw-zoom, 1.5)); transform-origin: var(--dw-focal, 50% 50%); }
 /* Each crop follows the item; the source photographs remain unchanged. */
 .dw-slide:nth-child(1) { --dw-focal: 50% 12%; --dw-focal-mobile: 75% 0%; --dw-zoom-mobile: 2.5; }
-.dw-slide:nth-child(2) { --dw-focal: 50% 24%; --dw-focal-mobile: 75% 0%; --dw-zoom-mobile: 2.4; }
+.dw-slide:nth-child(2) { --dw-focal: 50% 24%; --dw-zoom: 1.15; --dw-focal-mobile: 75% 0%; --dw-zoom-mobile: 1.15; }
 .dw-slide:nth-child(3) { --dw-zoom: 1.05; --dw-focal: 50% 58%; --dw-focal-mobile: 55% 58%; --dw-zoom-mobile: 1.2; }
 .dw-slide:nth-child(4) { --dw-zoom: 1.05; --dw-focal: 50% 55%; --dw-focal-mobile: 50% 55%; --dw-zoom-mobile: 1.2; }
 .dw-slide:nth-child(5) { --dw-focal: 50% 21%; --dw-focal-mobile: 75% 0%; --dw-zoom-mobile: 2.4; }
@@ -151,3 +151,10 @@ a.dw-card:hover { transform: translateY(-4px); box-shadow: 0 22px 50px rgba(0, 0
 .dw-contribution p { margin: 0; color: #24211e; font-size: 15px; line-height: 1.5; }
 .dw-card-result { margin: -3px 0 18px; }
 .dw-card-result strong { display: block; color: var(--dw-accent); font-size: 16px; line-height: 1.4; font-weight: 500; }
+
+/* Align card headings and dates while preserving natural mobile heights. */
+.dw-contribution strong { font-weight: 700; }
+@media (min-width: 601px) {
+ .dw-card-title { min-height: 2.24em; }
+ .dw-card-date { min-height: 1.5em; }
+}
