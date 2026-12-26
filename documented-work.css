@@ -22,7 +22,7 @@
 .dw-slide-media img { display: block; width: 100%; height: 490px; object-fit: cover; object-position: var(--dw-focal, 50% 50%); transform: scale(var(--dw-zoom, 1.5)); transform-origin: var(--dw-focal, 50% 50%); }
 /* Each crop follows the item; the source photographs remain unchanged. */
 .dw-slide:nth-child(1) { --dw-focal: 50% 12%; --dw-focal-mobile: 75% 0%; --dw-zoom-mobile: 2.5; }
-.dw-slide:nth-child(2) { --dw-focal: 50% 24%; --dw-zoom: 1.15; --dw-focal-mobile: 75% 0%; --dw-zoom-mobile: 1.15; }
+.dw-slide:nth-child(2) { --dw-focal: 50% 24%; --dw-zoom: 1.22; --dw-focal-mobile: 75% 0%; --dw-zoom-mobile: 1.15; }
 .dw-slide:nth-child(3) { --dw-zoom: 1.05; --dw-focal: 50% 58%; --dw-focal-mobile: 55% 58%; --dw-zoom-mobile: 1.2; }
 .dw-slide:nth-child(4) { --dw-zoom: 1.05; --dw-focal: 50% 55%; --dw-focal-mobile: 50% 55%; --dw-zoom-mobile: 1.2; }
 .dw-slide:nth-child(5) { --dw-focal: 50% 21%; --dw-focal-mobile: 75% 0%; --dw-zoom-mobile: 2.4; }
