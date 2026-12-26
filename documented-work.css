@@ -160,6 +160,6 @@ a.dw-card:hover { transform: translateY(-4px); box-shadow: 0 22px 50px rgba(0, 0
 }
 
 /* Subtle inset treatment for research contributions. */
-.dw-contribution--inset { padding: 14px 15px; border-radius: 9px; background: #f8f8f7; }
+.dw-contribution--inset { padding: 14px 15px; border-radius: 9px; background: #f2f2f0; }
 .dw-contribution--inset .dw-card-result { margin: 12px 0 0; }
 .dw-contribution--inset .dw-card-result strong { font-size: 15px; font-weight: 500; }
