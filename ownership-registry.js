@@ -369,6 +369,18 @@ window.MJA_OWNERSHIP_ITEMS = Object.freeze({
     claimEnabled: true,
   },
 
+  "aj2-pair-e": {
+    title: "1987 Air Jordan II — White | Black | Red",
+    reference: "Pair E",
+    usage: "Regular Season",
+    image: "images/sneakers/aj2/aj2-e-12-5-87-1.jpg",
+    alt: "1987 Air Jordan II White, Black and Red — Pair E",
+    category: "sneaker",
+    returnUrl: "sneakers-aj2.html",
+    offerEnabled: false,
+    claimEnabled: true,
+  },
+
   // ===== AIR JORDAN 3 =====
 
   "aj3-pair-a": {
