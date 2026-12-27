@@ -701,6 +701,18 @@ window.MJA_OWNERSHIP_ITEMS = Object.freeze({
     claimEnabled: true,
   },
 
+  "aj5-pair-j": {
+    title: "1990 Air Jordan V - White | Red | Black",
+    reference: "Pair J",
+    usage: "NBA All-Star Weekend — Three-Point Shootout",
+    image: "images/sneakers/aj5/aj5-j-2-10-90-1.jpg",
+    alt: "1990 Air Jordan V — Three-Point Shootout — Pair J",
+    category: "sneaker",
+    returnUrl: "sneakers-aj5.html#pair-j",
+    offerEnabled: false,
+    claimEnabled: true,
+  },
+
   // ===== AIR JORDAN 6 =====
 
   "aj6-pair-a": {
