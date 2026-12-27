@@ -381,6 +381,18 @@ window.MJA_OWNERSHIP_ITEMS = Object.freeze({
     claimEnabled: true,
   },
 
+  "aj2-pair-f": {
+    title: "1986–87 Air Jordan II — White | Black | Red",
+    reference: "Pair F",
+    usage: "Regular Season — Attributed",
+    image: "images/sneakers/aj2/aj2-f-to-mark-ha-1.jpg",
+    alt: "1986–87 Air Jordan II — To Mark — Pair F",
+    category: "sneaker",
+    returnUrl: "sneakers-aj2.html#pair-f",
+    offerEnabled: false,
+    claimEnabled: true,
+  },
+
   // ===== AIR JORDAN 3 =====
 
   "aj3-pair-a": {
