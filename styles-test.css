@@ -229,9 +229,16 @@ button {
   pointer-events: none;
 }
 
+.hero-artifact-link {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+}
+
 .hero-shell {
   position: relative;
   z-index: 2;
+  pointer-events: none;
   width: min(calc(100% - 24px), var(--max));
   min-height: calc(100svh - var(--header-h));
   margin: 0 auto;
@@ -320,6 +327,8 @@ button {
 }
 
 .hero-caption-panel {
+  display: block;
+  pointer-events: auto;
   margin-top: 34px;
   width: min(100%, 460px);
   padding: 20px 22px;
@@ -329,6 +338,17 @@ button {
   backdrop-filter: blur(18px);
   -webkit-backdrop-filter: blur(18px);
   box-shadow: 0 20px 40px rgba(0, 0, 0, 0.18);
+}
+
+.hero-caption-panel:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 5px;
+}
+
+.hero-caption-panel:hover .hero-caption-title,
+.hero-caption-panel:focus-visible .hero-caption-title {
+  text-decoration: underline;
+  text-underline-offset: 4px;
 }
 
 .hero-caption-label {
