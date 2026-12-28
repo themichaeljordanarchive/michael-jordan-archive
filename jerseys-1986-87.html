@@ -192,10 +192,12 @@
     <link rel="canonical" href="https://themichaeljordanarchive.com/jerseys-1986-87.html" />
     <link rel="stylesheet" href="season-navigation.css" />
   <link rel="stylesheet" href="footer-social.css" />
+<link rel="stylesheet" href="archive-header.css" />
+<link rel="stylesheet" href="index-return.css" />
 </head>
 
   <body class="season-page s-8687">
-    <header class="site-header">
+    <header class="site-header archive-page-header">
       <div class="brand">
         <a href="index.html" aria-label="Michael Jordan Archive home">
           <img src="assets/logo.png" alt="Michael Jordan Archive logo" />
@@ -205,19 +207,20 @@
         </div>
       </div>
 
-      <button
-        class="nav-toggle"
-        aria-label="Menu"
-        aria-expanded="false"
-        type="button"
-      >
-        <span></span><span></span><span></span>
+      <button class="nav-toggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="seasonSiteNav">
+        <span></span>
+        <span></span>
+        <span></span>
       </button>
 
-      <nav class="site-nav">
-        <a href="index.html">Home</a>
-        <a href="jerseys.html">Jersey Index</a>
-        <a href="contact.html">Contact</a>
+      <nav class="site-nav" id="seasonSiteNav" aria-label="Main navigation">
+        <a href="jerseys.html" aria-current="location">Jersey Index</a>
+        <a href="sneakers.html">Sneaker Index</a>
+        <a href="documented-work.html">Client Portfolio</a>
+        <a href="notes.html">Journal</a>
+        <a href="services.html">Services</a>
+        <a href="methodology.html">Methodology</a>
+        <a href="framework.html">Framework</a>
       </nav>
     </header>
 
@@ -732,7 +735,7 @@
 
       <nav class="season-navigation" aria-label="Jersey archive navigation">
         <a class="season-navigation-link season-navigation-previous" href="jerseys-1985-86.html" rel="prev"><span class="season-navigation-label">← Previous</span><span class="season-navigation-title">1985–86</span></a>
-        <a class="season-navigation-index" href="jerseys.html">Jersey Index</a>
+        <a class="season-navigation-index archive-index-button" href="jerseys.html">← Back to Jersey Index</a>
         <a class="season-navigation-link season-navigation-next" href="jerseys-1987-88.html" rel="next"><span class="season-navigation-label">Next →</span><span class="season-navigation-title">1987–88</span></a>
       </nav>
     </main>

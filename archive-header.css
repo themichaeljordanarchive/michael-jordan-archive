@@ -1,0 +1,144 @@
+/* Shared archive detail-page header; scoped to preserve each page body design. */
+.archive-page-header {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  height: var(--header-h, 82px);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 0 var(--pad, clamp(20px, 3vw, 44px));
+  background: rgba(248, 246, 242, 0.82);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border-bottom: 1px solid rgba(17, 17, 17, 0.08);
+}
+
+.archive-page-header .brand {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  min-width: 0;
+}
+
+.archive-page-header .brand img {
+  width: auto;
+  height: 40px;
+}
+
+.archive-page-header .brand-name {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 12px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--muted, #68615a);
+  white-space: nowrap;
+}
+
+.archive-page-header .site-nav {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  flex-wrap: nowrap;
+  justify-content: normal;
+  margin: 0;
+  padding: 0;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.archive-page-header .site-nav a {
+  position: relative;
+  padding: 0;
+  font-weight: 400;
+  line-height: normal;
+  text-decoration: none;
+  font-size: 12px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #222;
+}
+
+.archive-page-header .site-nav a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -8px;
+  width: 100%;
+  height: 1px;
+  background: var(--accent, #8f1116);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 250ms ease;
+}
+
+.archive-page-header .site-nav a:hover::after {
+  transform: scaleX(1);
+}
+
+.archive-page-header .nav-toggle {
+  display: none;
+  width: 46px;
+  height: 46px;
+  padding: 0;
+  border: 1px solid rgba(17, 17, 17, 0.12);
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.7);
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.archive-page-header .nav-toggle span {
+  width: 18px;
+  height: 1.5px;
+  background: #111;
+  display: block;
+}
+
+@media (max-width: 1200px) {
+  .archive-page-header { height: 74px; }
+  .archive-page-header .brand-text {
+    display: none;
+  }
+
+  .archive-page-header .nav-toggle {
+    display: inline-flex;
+  }
+
+  .archive-page-header .site-nav {
+    position: absolute;
+    top: calc(100% + 8px);
+    right: 20px;
+    left: 20px;
+    display: grid;
+    justify-content: stretch;
+    justify-items: stretch;
+    text-align: left;
+    gap: 0;
+    padding: 10px 0;
+    border: 1px solid rgba(17, 17, 17, 0.08);
+    border-radius: 22px;
+    background: rgba(248, 246, 242, 0.96);
+    backdrop-filter: blur(16px);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.08);
+    opacity: 0;
+    pointer-events: none;
+    transform: translateY(-10px);
+    transition:
+      opacity 250ms ease,
+      transform 250ms ease;
+  }
+
+  .archive-page-header .site-nav a {
+    padding: 14px 18px;
+  }
+
+  body.nav-open .archive-page-header .site-nav {
+    opacity: 1;
+    pointer-events: auto;
+    transform: translateY(0);
+  }
+
+}
