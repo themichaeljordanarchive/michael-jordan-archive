@@ -155,3 +155,14 @@
   outline-offset: -4px;
   border-radius: 50%;
 }
+
+/* Short accent rules give each homepage section title a quiet finish. */
+.homepage .section-head h2::after,
+.homepage .homepage-standards-heading::after {
+  content: "";
+  display: block;
+  width: clamp(48px, 6vw, 80px);
+  height: 1px;
+  margin-top: 16px;
+  background: var(--accent);
+}
