@@ -192,11 +192,12 @@
 .homepage .homepage-card-open {
   display: grid;
   place-items: center;
-  align-self: flex-end;
-  flex: 0 0 28px;
+  position: absolute;
+  right: 12px;
+  bottom: 12px;
   width: 28px;
   height: 28px;
-  margin: auto 20px 20px 0;
+  margin: 0;
   border-radius: 50%;
   background: var(--accent);
   color: #fff;
@@ -205,12 +206,8 @@
   font-weight: 400;
   line-height: 1;
 }
-.homepage .archive-card-body { flex: 1; }
-.homepage .archive-card .homepage-card-open { margin-top: 0; }
-.homepage .selected-work-card .homepage-card-open {
-  margin: auto 22px 0 0;
-}
-.homepage .selected-work-card-text { margin-bottom: 20px; }
+.homepage .archive-card-image,
+.homepage .selected-work-image { position: relative; }
 .homepage .archive-card:focus-visible,
 .homepage .selected-work-card:focus-visible {
   outline: 2px solid var(--accent);
