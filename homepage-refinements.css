@@ -166,3 +166,24 @@
   margin-top: 16px;
   background: var(--accent);
 }
+
+/* Mobile content uses one gutter; carousel previews reach the screen edge. */
+@media (max-width: 700px) {
+  .homepage main .section-shell {
+    width: calc(100% - 28px);
+  }
+  .homepage .rail-shell {
+    padding: 0;
+    border: 0;
+    border-radius: 0;
+    background: transparent;
+  }
+  .homepage .archive-rail,
+  .homepage .selected-work-grid {
+    width: calc(100% + 14px);
+    margin-right: -14px;
+    padding-left: 0;
+    padding-right: 14px;
+    scroll-padding-inline: 0 14px;
+  }
+}
