@@ -69,6 +69,8 @@ window.addEventListener('load', function () {
           label: slide.dataset.heroLabel
         };
         hero.classList.toggle('hero-record-active', realSlides[realIndex].classList.contains('hero-record'));
+        hero.classList.toggle('hero-magazine-active', slide.classList.contains('hero-magazine'));
+        hero.classList.toggle('hero-road-active', slide.classList.contains('hero-2'));
         if (captionTitle) captionTitle.textContent = item.title;
         if (captionSub) captionSub.textContent = item.sub;
         if (captionLink) {

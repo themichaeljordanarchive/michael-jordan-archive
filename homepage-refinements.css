@@ -286,3 +286,21 @@
 @media (max-width: 700px) {
   .homepage .hero-magazine img { object-position: 35% center; }
 }
+
+/* Hero pagination belongs to the image, independently of caption placement. */
+.homepage .hero-pagination:not([hidden]) {
+  position: absolute;
+  left: 50%;
+  bottom: 20px;
+  transform: translateX(-50%);
+  width: auto;
+  margin-top: 0;
+}
+@media (min-width: 701px) {
+  .homepage .hero-magazine-active .hero-caption-panel,
+  .homepage .hero-road-active .hero-caption-panel { justify-self: end; }
+}
+@media (max-width: 700px) {
+  .homepage .hero-shell { padding-bottom: 62px; }
+  .homepage .hero-pagination:not([hidden]) { bottom: 16px; }
+}
