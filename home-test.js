@@ -18,6 +18,12 @@ window.addEventListener('load', function () {
       label: 'Explore the archive'
     },
     {
+      title: '1997–98 Bulls Alternate Uniform',
+      sub: '$1.586M auction record · Photo-matched in collaboration with PSA.',
+      href: '1997-98/alt-cc.html',
+      label: 'View the record-sale 1997–98 alternate uniform'
+    },
+    {
       title: '1992–93 Away Jersey',
       sub: 'Multi-game example from the first 3-peat season.',
       href: 'jerseys-1992-93.html#away-jersey-b',
@@ -77,6 +83,7 @@ window.addEventListener('load', function () {
       function updateCaption() {
         const realIndex = ((index - 1 + totalReal) % totalReal);
         const item = heroCaptions[realIndex];
+        hero.classList.toggle('hero-record-active', realSlides[realIndex].classList.contains('hero-record'));
         if (captionTitle) captionTitle.textContent = item.title;
         if (captionSub) captionSub.textContent = item.sub;
         if (captionLink) {

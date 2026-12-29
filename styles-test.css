@@ -2021,3 +2021,19 @@ main {
     padding: 22px 18px 24px;
   }
 }
+
+/* Record-uniform image uses the same text sizing and spacing as every hero. */
+.hero-record img { object-position: center top; transform: none; }
+.hero-record-active .hero-overlay {
+  background: linear-gradient(to right, rgba(13,13,13,.65), rgba(13,13,13,.2) 35%, transparent 60%);
+}
+@media (max-width: 700px) {
+  .hero-record-active { background: #222426; }
+  .hero-record-active .hero-bg { height: 360px; bottom: auto; }
+  .hero-record-active .hero-shell {
+    min-height: 0;
+    padding-top: 390px;
+  }
+  .hero-record-active .hero-overlay { background: linear-gradient(to top, #222426, transparent 35%); }
+  .hero-record-active .hero-record img { object-position: 70% top; }
+}
