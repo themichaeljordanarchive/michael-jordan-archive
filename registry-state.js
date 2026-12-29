@@ -47,7 +47,11 @@
         field.dispatchEvent(new Event('change', { bubbles: true }));
       });
       const activeFilter = filters.find(button => button.dataset.seasonFilter === saved.season);
-      if (activeFilter) activeFilter.click();
+      if (activeFilter) activeFilter.dispatchEvent(new CustomEvent('click', {
+        bubbles: true,
+        cancelable: true,
+        detail: { registryStateRestore: true }
+      }));
       if (sortButton && saved.sortClicks === 1) {
         sortButton.click();
         sortClicks = 1;
@@ -77,8 +81,10 @@
       target.scrollIntoView({ block: 'start' });
       return true;
     };
+    const navigationType = performance.getEntriesByType('navigation')[0]?.type;
+    const restoreScroll = navigationType === 'back_forward' || navigationType === 'reload';
     const position = () => requestAnimationFrame(() => requestAnimationFrame(() => {
-      if (!revealHashRecord() && !location.hash && saved && Number.isFinite(saved.scroll)) {
+      if (!revealHashRecord() && restoreScroll && !location.hash && saved && Number.isFinite(saved.scroll)) {
         window.scrollTo(0, Math.max(0, saved.scroll));
       }
     }));

@@ -5363,6 +5363,8 @@
             selectedSeason = button.dataset.seasonFilter;
             updateSeasonButtons();
             filterRecords();
+            // Restoring a saved filter must not act like a user navigation.
+            if (event.detail && event.detail.registryStateRestore) return;
             // Show the filtered registry below the fixed site header.
             const controls = document.querySelector(".archive-controls");
             const header = document.querySelector(".site-header");
