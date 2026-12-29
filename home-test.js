@@ -170,6 +170,44 @@ window.addEventListener('load', function () {
     }
   }
 
+  // Subtle, mobile-only indicators follow the existing horizontal archive rail.
+  const rail = document.getElementById('archiveRail');
+  const pagination = document.querySelector('.archive-rail-pagination');
+  if (rail && pagination) {
+    const cards = Array.from(rail.querySelectorAll('.archive-card'));
+    const indicators = cards.map((card, index) => {
+      const button = document.createElement('button');
+      button.type = 'button';
+      button.setAttribute('aria-label', 'Show ' + card.querySelector('.archive-card-title').textContent.trim());
+      button.setAttribute('aria-controls', 'archiveRail');
+      button.setAttribute('aria-pressed', String(index === 0));
+      button.addEventListener('click', () => {
+        rail.scrollTo({
+          left: card.offsetLeft - cards[0].offsetLeft,
+          behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth'
+        });
+      });
+      pagination.appendChild(button);
+      return button;
+    });
+    const updateIndicators = () => {
+      const viewport = rail.getBoundingClientRect();
+      const center = viewport.left + viewport.width / 2;
+      let nearest = 0;
+      let distance = Infinity;
+      cards.forEach((card, index) => {
+        const bounds = card.getBoundingClientRect();
+        const nextDistance = Math.abs(bounds.left + bounds.width / 2 - center);
+        if (nextDistance < distance) { nearest = index; distance = nextDistance; }
+      });
+      indicators.forEach((button, index) => button.setAttribute('aria-pressed', String(index === nearest)));
+    };
+    rail.addEventListener('scroll', updateIndicators, { passive: true });
+    window.addEventListener('resize', updateIndicators);
+    pagination.hidden = false;
+    updateIndicators();
+  }
+
   // SCROLL REVEAL
   const revealItems = document.querySelectorAll('.reveal');
 
