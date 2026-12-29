@@ -9,46 +9,7 @@ window.addEventListener('load', function () {
     });
   }
 
-  // HERO CAPTIONS
-  const heroCaptions = [
-    {
-      title: 'Selected Game-Worn Artifacts',
-      sub: "Curated examples from across Jordan's career.",
-      href: '#explore-archive',
-      label: 'Explore the archive'
-    },
-    {
-      title: '1997–98 Bulls Alternate Uniform',
-      sub: '$1.586M auction record · Photo-matched in collaboration with PSA.',
-      href: '1997-98/alt-cc.html',
-      label: 'View the record-sale 1997–98 alternate uniform'
-    },
-    {
-      title: '1992–93 Away Jersey',
-      sub: 'Multi-game example from the first 3-peat season.',
-      href: 'jerseys-1992-93.html#away-jersey-b',
-      label: 'View the 1992–93 road uniform record'
-    },
-    {
-      title: '1986–87 Home Uniform',
-      sub: 'Singular home uniform worn during his 37.1 PPG season.',
-      href: 'jerseys-1986-87.html#home-jersey-a',
-      label: 'View the 1986–87 home uniform record'
-    },
-    {
-      title: '1997–98 Air Jordan (ECF Game 7)',
-      sub: "A rare example from Jordan's last championship run.",
-      href: 'casefiles/cf-0005-aj13-low-g7-1998/',
-      label: 'Read the 1998 ECF Game 7 sneaker case file'
-    },
-    {
-      title: '1996–97 Home Jersey',
-      sub: 'Rare autographed example from the 1997 championship.',
-      href: 'jerseys-1996-97.html',
-      label: 'Explore the 1996–97 jersey season'
-    }
-  ];
-
+  // Each slide owns its caption and destination.
   const heroCarousel = document.querySelector('.hero-carousel');
   const track = document.getElementById('heroTrack');
   const prevBtn = document.querySelector('.hero-prev');
@@ -82,7 +43,13 @@ window.addEventListener('load', function () {
 
       function updateCaption() {
         const realIndex = ((index - 1 + totalReal) % totalReal);
-        const item = heroCaptions[realIndex];
+        const slide = realSlides[realIndex];
+        const item = {
+          title: slide.dataset.heroTitle,
+          sub: slide.dataset.heroSub,
+          href: slide.dataset.heroHref,
+          label: slide.dataset.heroLabel
+        };
         hero.classList.toggle('hero-record-active', realSlides[realIndex].classList.contains('hero-record'));
         if (captionTitle) captionTitle.textContent = item.title;
         if (captionSub) captionSub.textContent = item.sub;
