@@ -2028,12 +2028,8 @@ main {
   background: linear-gradient(to right, rgba(13,13,13,.65), rgba(13,13,13,.2) 35%, transparent 60%);
 }
 @media (max-width: 700px) {
-  .hero-record-active { background: #222426; }
-  .hero-record-active .hero-bg { height: 360px; bottom: auto; }
-  .hero-record-active .hero-shell {
-    min-height: 0;
-    padding-top: 390px;
-  }
-  .hero-record-active .hero-overlay { background: linear-gradient(to top, #222426, transparent 35%); }
   .hero-record-active .hero-record img { object-position: 70% top; }
+  .hero-record-active .hero-overlay {
+    background: linear-gradient(to top, rgba(0,0,0,.8), rgba(0,0,0,.4) 65%, rgba(0,0,0,.12));
+  }
 }
