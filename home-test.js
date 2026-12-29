@@ -249,8 +249,15 @@ window.addEventListener('load', function () {
     updateIndicators();
   });
 
-  // SCROLL REVEAL
-  const revealItems = document.querySelectorAll('.reveal');
+  // The first section introduces the content below the hero without requiring a scroll.
+  const exploreReveals = document.querySelectorAll('#explore-archive .reveal');
+  const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  window.setTimeout(() => {
+    exploreReveals.forEach((item) => item.classList.add('is-visible'));
+  }, reducedMotion ? 0 : 250);
+
+  // Later content reveals as soon as it enters the viewport.
+  const revealItems = document.querySelectorAll('.reveal:not(#explore-archive .reveal)');
 
   if ('IntersectionObserver' in window && revealItems.length) {
     const io = new IntersectionObserver(
@@ -263,8 +270,8 @@ window.addEventListener('load', function () {
         });
       },
       {
-        threshold: 0.16,
-        rootMargin: '0px 0px -8% 0px'
+        threshold: 0.01,
+        rootMargin: '0px'
       }
     );
 
