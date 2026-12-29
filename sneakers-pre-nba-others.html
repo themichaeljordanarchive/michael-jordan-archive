@@ -39,6 +39,8 @@
   <link rel="stylesheet" href="footer-social.css" />
 <link rel="stylesheet" href="archive-header.css" />
 <link rel="stylesheet" href="index-return.css" />
+<link rel="stylesheet" href="season-navigation.css" />
+<link rel="stylesheet" href="archive-flow.css" />
 </head>
 
   <body class="archive-model-page">
@@ -75,9 +77,11 @@
   ========================================================== -->
 
       <section class="model-hero">
+        <nav class="season-navigation-top model-sequence-top" aria-label="Sneaker model navigation, introduction">
+          <a class="season-navigation-top-link season-navigation-top-next" href="sneakers-nike-airship.html" rel="next"><span class="season-navigation-label">Next →</span><span class="season-navigation-title">Nike Air Ship</span></a>
+        </nav>
         <div class="model-hero__intro">
           <div class="model-heading">
-            <div class="model-heading__eyebrow">The</div>
             <h1 class="model-heading__title">Pre-NBA & Other Footwear</h1>
             <div class="model-heading__dates">1981–Present</div>
           </div>
@@ -252,7 +256,7 @@
        EXAMPLE A
   ========================================================== -->
 
-      <section class="artifact-record">
+      <section class="artifact-record" id="pair-a">
         <div class="artifact-record__divider"></div>
 
         <header class="artifact-record__header">
@@ -407,9 +411,10 @@
          FOOTER
     ========================================================== -->
 
-      <section class="model-footer-nav index-return-wrap">
-        <a class="archive-index-button" href="sneakers.html">← Back to Sneaker Index</a>
-      </section>
+      <nav class="season-navigation model-sequence-bottom" aria-label="Sneaker model navigation">
+        <a class="season-navigation-index archive-index-button" href="sneakers.html">← Back to Sneaker Index</a>
+        <a class="season-navigation-link season-navigation-next" href="sneakers-nike-airship.html" rel="next"><span class="season-navigation-label">Next →</span><span class="season-navigation-title">Nike Air Ship</span></a>
+      </nav>
     </main>
 
     <footer class="site-footer">
@@ -485,5 +490,6 @@
 
       revealItems.forEach((item) => revealObserver.observe(item));
     </script>
-  </body>
+  <script src="registry-state.js"></script>
+</body>
 </html>

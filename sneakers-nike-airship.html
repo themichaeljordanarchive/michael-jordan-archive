@@ -39,6 +39,8 @@
   <link rel="stylesheet" href="footer-social.css" />
 <link rel="stylesheet" href="archive-header.css" />
 <link rel="stylesheet" href="index-return.css" />
+<link rel="stylesheet" href="season-navigation.css" />
+<link rel="stylesheet" href="archive-flow.css" />
 </head>
 
   <body class="archive-model-page">
@@ -75,9 +77,12 @@
   ========================================================== -->
 
       <section class="model-hero">
+        <nav class="season-navigation-top model-sequence-top" aria-label="Sneaker model navigation, introduction">
+          <a class="season-navigation-top-link season-navigation-top-previous" href="sneakers-pre-nba-others.html" rel="prev"><span class="season-navigation-label">← Previous</span><span class="season-navigation-title">Pre-NBA & Other Footwear</span></a>
+          <a class="season-navigation-top-link season-navigation-top-next" href="sneakers-aj1.html" rel="next"><span class="season-navigation-label">Next →</span><span class="season-navigation-title">Air Jordan I</span></a>
+        </nav>
         <div class="model-hero__intro">
           <div class="model-heading">
-            <div class="model-heading__eyebrow">The</div>
             <h1 class="model-heading__title">Nike Air Ship</h1>
             <div class="model-heading__dates">1984–1985</div>
           </div>
@@ -257,7 +262,7 @@
        EXAMPLE A
   ========================================================== -->
 
-      <section class="artifact-record">
+      <section class="artifact-record" id="pair-a">
         <div class="artifact-record__divider"></div>
 
         <header class="artifact-record__header">
@@ -429,7 +434,7 @@
        EXAMPLE B
   ========================================================== -->
 
-      <section class="artifact-record">
+      <section class="artifact-record" id="pair-b">
         <div class="artifact-record__divider"></div>
 
         <header class="artifact-record__header">
@@ -638,7 +643,7 @@
      EXAMPLE C
 ========================================================= -->
 
-      <section class="artifact-record">
+      <section class="artifact-record" id="pair-c">
         <div class="artifact-record__divider"></div>
 
         <header class="artifact-record__header">
@@ -843,7 +848,7 @@
      EXAMPLE D
 ========================================================= -->
 
-      <section class="artifact-record">
+      <section class="artifact-record" id="pair-d">
         <div class="artifact-record__divider"></div>
 
         <header class="artifact-record__header">
@@ -1016,7 +1021,7 @@
      EXAMPLE E
 ========================================================= -->
 
-      <section class="artifact-record">
+      <section class="artifact-record" id="pair-e">
         <div class="artifact-record__divider"></div>
 
         <header class="artifact-record__header">
@@ -1195,10 +1200,13 @@
         </article>
       </section>
 
-      <section class="model-footer-nav index-return-wrap">
-        <a class="archive-index-button" href="sneakers.html">← Back to Sneaker Index</a>
-      </section>
-    </main>
+      <nav class="season-navigation model-sequence-bottom" aria-label="Sneaker model navigation">
+        <a class="season-navigation-link season-navigation-previous" href="sneakers-pre-nba-others.html" rel="prev"><span class="season-navigation-label">← Previous</span><span class="season-navigation-title">Pre-NBA & Other Footwear</span></a>
+        <a class="season-navigation-index archive-index-button" href="sneakers.html">← Back to Sneaker Index</a>
+        <a class="season-navigation-link season-navigation-next" href="sneakers-aj1.html" rel="next"><span class="season-navigation-label">Next →</span><span class="season-navigation-title">Air Jordan I</span></a>
+      </nav>
+    <aside class="archive-related" aria-label="Related research"><h2>Related Research</h2><ul><li><a href="articles/before-the-air-jordan/index.html">Before the Air Jordan <span aria-hidden="true">→</span></a></li></ul></aside>
+</main>
 
     <footer class="site-footer">
       <div>© Michael Jordan Archive</div>
@@ -1269,5 +1277,6 @@
 
       revealItems.forEach((item) => revealObserver.observe(item));
     </script>
-  </body>
+  <script src="registry-state.js"></script>
+</body>
 </html>

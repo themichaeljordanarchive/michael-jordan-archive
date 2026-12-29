@@ -1,0 +1,37 @@
+/* Archive context and related research; isolated from artifact layouts. */
+.archive-breadcrumbs {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  width: min(calc(100% - 40px), var(--max, 1380px));
+  box-sizing: border-box;
+  margin: 0 auto;
+  padding-top: 24px;
+  font: 12px/1.6 Arial, Helvetica, sans-serif;
+  color: #68615a;
+}
+.archive-breadcrumbs a { color: #8f1116; text-decoration: underline; text-underline-offset: 3px; }
+.archive-breadcrumbs [aria-current] { color: #111; }
+.archive-breadcrumbs a:focus-visible { outline: 2px solid #8f1116; outline-offset: 4px; }
+
+.model-sequence-top { width: 100%; }
+.model-sequence-bottom { width: 100%; margin-bottom: 34px; }
+.model-sequence-top .season-navigation-title { white-space: normal; }
+.model-sequence-top .season-navigation-top-link { text-align: center; }
+
+.artifact-record[id], .entry-card[id], .dw-project[id] { scroll-margin-top: 110px; }
+
+.archive-editorial-return,
+.archive-related {
+  box-sizing: border-box;
+  width: min(calc(100% - 40px), var(--max, 1380px));
+  margin: 24px auto;
+}
+.archive-editorial-return a { color: #8f1116; font: 12px/1.5 Arial, Helvetica, sans-serif; text-decoration: underline; text-underline-offset: 3px; }
+.archive-related { padding: 24px 0; border-top: 1px solid rgba(17, 17, 17, 0.15); }
+.archive-related h2 { margin: 0 0 16px; font: 500 clamp(24px, 3vw, 32px)/1.2 Georgia, serif; color: #111; }
+.archive-related ul { margin: 0; padding: 0; list-style: none; display: grid; gap: 12px; }
+.archive-related a { color: #8f1116; font: 14px/1.6 Arial, Helvetica, sans-serif; text-decoration: underline; text-underline-offset: 3px; }
+.archive-related a:focus-visible { outline: 2px solid #8f1116; outline-offset: 4px; }
+.archive-related--record { width: 100%; margin: 24px 0 0; }

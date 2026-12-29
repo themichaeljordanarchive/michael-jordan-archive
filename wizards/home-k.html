@@ -15,31 +15,45 @@
   <link rel="apple-touch-icon" sizes="180x180" href="../assets/apple-touch-icon.png">
   <link rel="canonical" href="https://themichaeljordanarchive.com/wizards/home-k.html" />
 <link rel="stylesheet" href="../footer-social.css" />
+<link rel="stylesheet" href="../archive-header.css" />
+<link rel="stylesheet" href="../archive-flow.css" />
 </head>
 
 <body class="season-page s-0102 case-file">
 
-<header class="site-header">
-  <div class="brand">
-    <a href="../index.html" aria-label="Michael Jordan Archive home">
-      <img src="../assets/logo.png" alt="Michael Jordan Archive logo">
-    </a>
-    <div class="brand-text">
-      <div class="brand-name">Michael Jordan Archive</div>
-    </div>
-  </div>
+<header class="site-header archive-page-header">
+      <div class="brand">
+        <a href="../index.html" aria-label="Michael Jordan Archive home">
+          <img src="../assets/logo.png" alt="Michael Jordan Archive logo" />
+        </a>
+        <div class="brand-text">
+          <div class="brand-name">Michael Jordan Archive</div>
+        </div>
+      </div>
 
-  <button class="nav-toggle" aria-label="Menu" aria-expanded="false" type="button">
-    <span></span><span></span><span></span>
-  </button>
+      <button class="nav-toggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="seasonSiteNav">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
 
-  <nav class="site-nav">
-    <a href="../index.html">Home</a>
-    <a href="./index.html">← Back to Wizards Registry</a>
-  </nav>
-</header>
+      <nav class="site-nav" id="seasonSiteNav" aria-label="Main navigation">
+        <a href="../jerseys.html" aria-current="location">Jersey Index</a>
+        <a href="../sneakers.html">Sneaker Index</a>
+        <a href="../documented-work.html">Client Portfolio</a>
+        <a href="../notes.html">Journal</a>
+        <a href="../services.html">Services</a>
+        <a href="../methodology.html">Methodology</a>
+        <a href="../framework.html">Framework</a>
+      </nav>
+    </header>
 
 <main>
+      <nav class="archive-breadcrumbs" aria-label="Breadcrumb">
+        <a href="../jerseys.html">Jersey Index</a><span aria-hidden="true">/</span>
+        <a href="index.html">Washington Registry</a><span aria-hidden="true">/</span>
+        <span aria-current="page">Jersey K</span>
+      </nav>
 
   <section class="season-hero">
     <div class="page-shell">
@@ -243,24 +257,54 @@
 </main>
 
 <footer class="site-footer">
-  <div>© Michael Jordan Archive</div>
+      <div>© Michael Jordan Archive</div>
 
-  <div class="footer-social">
-        <a href="https://www.instagram.com/themichaeljordanarchive" target="_blank" class="social-icon" aria-label="Instagram">
-    <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
-      <path d="M7.75 2h8.5A5.75 5.75 0 0 1 22 7.75v8.5A5.75 5.75 0 0 1 16.25 22h-8.5A5.75 5.75 0 0 1 2 16.25v-8.5A5.75 5.75 0 0 1 7.75 2zm0 2A3.75 3.75 0 0 0 4 7.75v8.5A3.75 3.75 0 0 0 7.75 20h8.5A3.75 3.75 0 0 0 20 16.25v-8.5A3.75 3.75 0 0 0 16.25 4h-8.5z"/>
-      <circle cx="12" cy="12" r="3.5"/>
-      <circle cx="17.5" cy="6.5" r="1"/>
-    </svg>
-  </a>
+      <div class="footer-social">
+        <a
+          href="https://www.instagram.com/themichaeljordanarchive?igsh=YzRlcjhnc2dsdzV5&utm_source=qr"
+          target="_blank"
+          class="social-icon"
+          aria-label="Instagram"
+        >
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+            <path
+              d="M7.75 2h8.5A5.75 5.75 0 0 1 22 7.75v8.5A5.75 5.75 0 0 1 16.25 22h-8.5A5.75 5.75 0 0 1 2 16.25v-8.5A5.75 5.75 0 0 1 7.75 2zm0 2A3.75 3.75 0 0 0 4 7.75v8.5A3.75 3.75 0 0 0 7.75 20h8.5A3.75 3.75 0 0 0 20 16.25v-8.5A3.75 3.75 0 0 0 16.25 4h-8.5z"
+            />
+            <circle cx="12" cy="12" r="3.5" />
+            <circle cx="17.5" cy="6.5" r="1" />
+          </svg>
+        </a>
 
         <a href="https://x.com/themjarchive" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="Michael Jordan Archive on X">
           <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true">
             <path d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.64 7.584H.47l8.6-9.835L0 1.154h7.594l5.243 6.932 6.064-6.933zm-1.29 19.49h2.039L6.487 3.24H4.3l13.31 17.403z" />
           </svg>
         </a>
+
+        <a href="../contact.html" class="social-icon" aria-label="Contact">
+          <svg
+            viewBox="0 0 24 24"
+            width="20"
+            height="20"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.8"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <rect x="3" y="5" width="18" height="14" rx="2"></rect>
+            <path d="M3 7l9 7 9-7"></path>
+          </svg>
+        </a>
       </div>
-</footer>
+
+      <a
+        href="https://buttondown.email/themichaeljordanarchive"
+        class="footer-link"
+      >
+        Join the Archive
+      </a>
+    </footer>
 
 <script>
 const btn = document.querySelector('.nav-toggle');

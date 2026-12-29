@@ -39,6 +39,8 @@
   <link rel="stylesheet" href="footer-social.css" />
 <link rel="stylesheet" href="archive-header.css" />
 <link rel="stylesheet" href="index-return.css" />
+<link rel="stylesheet" href="season-navigation.css" />
+<link rel="stylesheet" href="archive-flow.css" />
 </head>
 
   <body class="archive-model-page">
@@ -75,9 +77,12 @@
     ========================================================== -->
 
       <section class="model-hero">
+        <nav class="season-navigation-top model-sequence-top" aria-label="Sneaker model navigation, introduction">
+          <a class="season-navigation-top-link season-navigation-top-previous" href="sneakers-aj11.html" rel="prev"><span class="season-navigation-label">← Previous</span><span class="season-navigation-title">Air Jordan XI</span></a>
+          <a class="season-navigation-top-link season-navigation-top-next" href="sneakers-aj13.html" rel="next"><span class="season-navigation-label">Next →</span><span class="season-navigation-title">Air Jordan XIII</span></a>
+        </nav>
         <div class="model-hero__intro">
           <div class="model-heading">
-            <div class="model-heading__eyebrow">The</div>
             <h1 class="model-heading__title">Air Jordan XII</h1>
             <div class="model-heading__dates">1996–1997</div>
           </div>
@@ -268,7 +273,7 @@
         data-date="1997-06-11"
         data-sale="1380000"
         data-verification="photo-matched"
-      >
+       id="pair-a">
         <div class="artifact-record__divider"></div>
 
         <header class="artifact-record__header">
@@ -466,7 +471,7 @@
         data-date="1997-03-09"
         data-sale="6083"
         data-verification="coded"
-      >
+       id="pair-b">
         <div class="artifact-record__divider"></div>
 
         <header class="artifact-record__header">
@@ -662,7 +667,7 @@
         data-date="1997-01-21"
         data-sale="20315"
         data-verification="coded"
-      >
+       id="pair-c">
         <div class="artifact-record__divider"></div>
 
         <header class="artifact-record__header">
@@ -857,7 +862,7 @@
         data-date="1997-01-11"
         data-sale=""
         data-verification="photo-matched"
-      >
+       id="pair-d">
         <div class="artifact-record__divider"></div>
 
         <header class="artifact-record__header">
@@ -1043,7 +1048,7 @@
         data-date="1997-04-30"
         data-sale=""
         data-verification="apparent"
-      >
+       id="pair-e">
         <div class="artifact-record__divider"></div>
 
         <header class="artifact-record__header">
@@ -1213,7 +1218,7 @@
         data-date="1997-02-28"
         data-sale="40640"
         data-verification="photo-matched"
-      >
+       id="pair-f">
         <div class="artifact-record__divider"></div>
 
         <header class="artifact-record__header">
@@ -1417,7 +1422,7 @@
         data-date="1997-05-27"
         data-sale="26870"
         data-verification="coded"
-      >
+       id="pair-g">
         <div class="artifact-record__divider"></div>
 
         <header class="artifact-record__header">
@@ -1606,7 +1611,7 @@
         data-date="1997-05-27"
         data-sale="26870"
         data-verification="coded"
-      >
+       id="pair-h">
         <div class="artifact-record__divider"></div>
 
         <header class="artifact-record__header">
@@ -1794,7 +1799,7 @@
         data-date="1997-06-04"
         data-sale="26870"
         data-verification="photo-matched"
-      >
+       id="pair-i">
         <div class="artifact-record__divider"></div>
 
         <header class="artifact-record__header">
@@ -1985,7 +1990,7 @@
         data-date="1997-01-12"
         data-sale="15535"
         data-verification="coded"
-      >
+       id="pair-j">
         <div class="artifact-record__divider"></div>
 
         <header class="artifact-record__header">
@@ -2188,7 +2193,7 @@
         data-date="February 25, 2024"
         data-sale="36600"
         data-verification="unknown"
-      >
+       id="pair-k">
         <div class="artifact-record__divider"></div>
 
         <header class="artifact-record__header">
@@ -2377,9 +2382,11 @@
          FOOTER
     ========================================================== -->
 
-      <section class="model-footer-nav index-return-wrap">
-        <a class="archive-index-button" href="sneakers.html">← Back to Sneaker Index</a>
-      </section>
+      <nav class="season-navigation model-sequence-bottom" aria-label="Sneaker model navigation">
+        <a class="season-navigation-link season-navigation-previous" href="sneakers-aj11.html" rel="prev"><span class="season-navigation-label">← Previous</span><span class="season-navigation-title">Air Jordan XI</span></a>
+        <a class="season-navigation-index archive-index-button" href="sneakers.html">← Back to Sneaker Index</a>
+        <a class="season-navigation-link season-navigation-next" href="sneakers-aj13.html" rel="next"><span class="season-navigation-label">Next →</span><span class="season-navigation-title">Air Jordan XIII</span></a>
+      </nav>
     </main>
 
     <footer class="site-footer">
@@ -2455,5 +2462,6 @@
 
       revealItems.forEach((item) => revealObserver.observe(item));
     </script>
-  </body>
+  <script src="registry-state.js"></script>
+</body>
 </html>

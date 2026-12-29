@@ -40,6 +40,8 @@
   <link rel="stylesheet" href="footer-social.css" />
 <link rel="stylesheet" href="archive-header.css" />
 <link rel="stylesheet" href="index-return.css" />
+<link rel="stylesheet" href="season-navigation.css" />
+<link rel="stylesheet" href="archive-flow.css" />
 </head>
 
   <body class="archive-model-page">
@@ -76,9 +78,12 @@
     ========================================================== -->
 
       <section class="model-hero">
+        <nav class="season-navigation-top model-sequence-top" aria-label="Sneaker model navigation, introduction">
+          <a class="season-navigation-top-link season-navigation-top-previous" href="sneakers-aj7.html" rel="prev"><span class="season-navigation-label">← Previous</span><span class="season-navigation-title">Air Jordan VII</span></a>
+          <a class="season-navigation-top-link season-navigation-top-next" href="sneakers-aj9.html" rel="next"><span class="season-navigation-label">Next →</span><span class="season-navigation-title">Air Jordan IX</span></a>
+        </nav>
         <div class="model-hero__intro">
           <div class="model-heading">
-            <div class="model-heading__eyebrow">The</div>
             <h1 class="model-heading__title">Air Jordan VIII</h1>
             <div class="model-heading__dates">1992-1993</div>
           </div>
@@ -264,7 +269,7 @@
         data-date="1989-06-09"
         data-sale="219000"
         data-verification="coded"
-      >
+       id="pair-a">
         <div class="artifact-record__divider"></div>
 
         <header class="artifact-record__header">
@@ -462,7 +467,7 @@
         data-date="1993-05-31"
         data-sale="192000"
         data-verification="coded"
-      >
+       id="pair-b">
         <div class="artifact-record__divider"></div>
 
         <header class="artifact-record__header">
@@ -667,7 +672,7 @@
         data-date="1993-04-16"
         data-sale=""
         data-verification="coded"
-      >
+       id="pair-c">
         <div class="artifact-record__divider"></div>
 
         <header class="artifact-record__header">
@@ -871,7 +876,7 @@
         data-date="1993-06-02"
         data-sale=""
         data-verification="photomatched"
-      >
+       id="pair-d">
         <div class="artifact-record__divider"></div>
 
         <header class="artifact-record__header">
@@ -1064,7 +1069,7 @@
         data-date="1993-06-02"
         data-sale=""
         data-verification="supported"
-      >
+       id="pair-e">
         <div class="artifact-record__divider"></div>
 
         <header class="artifact-record__header">
@@ -1250,9 +1255,11 @@
          FOOTER
     ========================================================== -->
 
-      <section class="model-footer-nav index-return-wrap">
-        <a class="archive-index-button" href="sneakers.html">← Back to Sneaker Index</a>
-      </section>
+      <nav class="season-navigation model-sequence-bottom" aria-label="Sneaker model navigation">
+        <a class="season-navigation-link season-navigation-previous" href="sneakers-aj7.html" rel="prev"><span class="season-navigation-label">← Previous</span><span class="season-navigation-title">Air Jordan VII</span></a>
+        <a class="season-navigation-index archive-index-button" href="sneakers.html">← Back to Sneaker Index</a>
+        <a class="season-navigation-link season-navigation-next" href="sneakers-aj9.html" rel="next"><span class="season-navigation-label">Next →</span><span class="season-navigation-title">Air Jordan IX</span></a>
+      </nav>
     </main>
 
     <footer class="site-footer">
@@ -1328,5 +1335,6 @@
 
       revealItems.forEach((item) => revealObserver.observe(item));
     </script>
-  </body>
+  <script src="registry-state.js"></script>
+</body>
 </html>

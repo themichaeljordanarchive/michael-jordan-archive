@@ -39,6 +39,8 @@
   <link rel="stylesheet" href="footer-social.css" />
 <link rel="stylesheet" href="archive-header.css" />
 <link rel="stylesheet" href="index-return.css" />
+<link rel="stylesheet" href="season-navigation.css" />
+<link rel="stylesheet" href="archive-flow.css" />
 </head>
 
   <body class="archive-model-page">
@@ -75,9 +77,12 @@
     ========================================================== -->
 
       <section class="model-hero">
+        <nav class="season-navigation-top model-sequence-top" aria-label="Sneaker model navigation, introduction">
+          <a class="season-navigation-top-link season-navigation-top-previous" href="sneakers-aj3.html" rel="prev"><span class="season-navigation-label">← Previous</span><span class="season-navigation-title">Air Jordan III</span></a>
+          <a class="season-navigation-top-link season-navigation-top-next" href="sneakers-aj5.html" rel="next"><span class="season-navigation-label">Next →</span><span class="season-navigation-title">Air Jordan V</span></a>
+        </nav>
         <div class="model-hero__intro">
           <div class="model-heading">
-            <div class="model-heading__eyebrow">The</div>
             <h1 class="model-heading__title">Air Jordan IV</h1>
             <div class="model-heading__dates">1988–1989</div>
           </div>
@@ -257,7 +262,7 @@
         data-date="1989-03-31"
         data-sale="14400"
         data-verification="coded"
-      >
+       id="pair-a">
         <div class="artifact-record__divider"></div>
 
         <header class="artifact-record__header">
@@ -446,7 +451,7 @@
         data-date="1989-02-12"
         data-sale="10755"
         data-verification="photo-matched"
-      >
+       id="pair-b">
         <div class="artifact-record__divider"></div>
 
         <header class="artifact-record__header">
@@ -636,7 +641,8 @@
             </p>
           </section>
         </article>
-      </section>
+      <aside class="archive-related archive-related--record" aria-label="Related research"><h2>Related Research</h2><ul><li><a href="documented-work.html#portfolio-1989-air-jordan-iv">Client Portfolio: 1989 Air Jordan IV <span aria-hidden="true">→</span></a></li></ul></aside>
+</section>
 
       <!-- =========================================================
          EXAMPLE C
@@ -648,7 +654,7 @@
         data-date="1989-03-31"
         data-sale="88900"
         data-verification="photo-matched"
-      >
+       id="pair-c">
         <div class="artifact-record__divider"></div>
 
         <header class="artifact-record__header">
@@ -860,7 +866,7 @@
         data-date="1989-11-31"
         data-sale="39600"
         data-verification="coded"
-      >
+       id="pair-d">
         <div class="artifact-record__divider"></div>
 
         <header class="artifact-record__header">
@@ -1079,7 +1085,7 @@
         data-date="1989-09-10"
         data-sale="4200"
         data-verification="coded"
-      >
+       id="pair-e">
         <div class="artifact-record__divider"></div>
 
         <header class="artifact-record__header">
@@ -1273,7 +1279,7 @@
         data-date="1989-11-03"
         data-sale="6572"
         data-verification="coded"
-      >
+       id="pair-f">
         <div class="artifact-record__divider"></div>
 
         <header class="artifact-record__header">
@@ -1456,7 +1462,7 @@
         data-date=""
         data-sale="20524"
         data-verification="coded"
-      >
+       id="pair-g">
         <div class="artifact-record__divider"></div>
 
         <header class="artifact-record__header">
@@ -1641,7 +1647,7 @@
         data-date=""
         data-sale="8274"
         data-verification="photo-matched"
-      >
+       id="pair-i">
         <div class="artifact-record__divider"></div>
 
         <header class="artifact-record__header">
@@ -1825,9 +1831,11 @@
          FOOTER
     ========================================================== -->
 
-      <section class="model-footer-nav index-return-wrap">
-        <a class="archive-index-button" href="sneakers.html">← Back to Sneaker Index</a>
-      </section>
+      <nav class="season-navigation model-sequence-bottom" aria-label="Sneaker model navigation">
+        <a class="season-navigation-link season-navigation-previous" href="sneakers-aj3.html" rel="prev"><span class="season-navigation-label">← Previous</span><span class="season-navigation-title">Air Jordan III</span></a>
+        <a class="season-navigation-index archive-index-button" href="sneakers.html">← Back to Sneaker Index</a>
+        <a class="season-navigation-link season-navigation-next" href="sneakers-aj5.html" rel="next"><span class="season-navigation-label">Next →</span><span class="season-navigation-title">Air Jordan V</span></a>
+      </nav>
     </main>
 
     <footer class="site-footer">
@@ -1903,5 +1911,6 @@
 
       revealItems.forEach((item) => revealObserver.observe(item));
     </script>
-  </body>
+  <script src="registry-state.js"></script>
+</body>
 </html>
