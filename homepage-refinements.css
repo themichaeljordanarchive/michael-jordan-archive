@@ -11,6 +11,14 @@
   border: 0;
 }
 .homepage .hero-caption-panel { margin-top: 0; }
+@media (min-width: 701px) {
+  .homepage .hero-shell {
+    box-sizing: border-box;
+    width: 100%;
+    margin: 0;
+    padding: clamp(24px, 3vw, 64px);
+  }
+}
 .homepage .archive-rail-section,
 .homepage .selected-work,
 .homepage .authority-section { padding-block: clamp(54px, 7vw, 88px); }
@@ -53,3 +61,6 @@
   .homepage .archive-rail-pagination button[aria-pressed="true"]::after { background: var(--accent); }
   .homepage .archive-rail-pagination button:focus-visible { outline: 1px solid var(--accent); outline-offset: -4px; border-radius: 50%; }
 }
+
+/* Keep the same accessible carousel controls on phones and desktop. */
+.homepage .hero-arrow { display: block; }
