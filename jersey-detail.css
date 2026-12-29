@@ -1,0 +1,167 @@
+/* Individual 1997–98 Bulls and Washington Wizards artifacts only. */
+.jersey-detail-page .jersey-catalog {
+  display: grid;
+  grid-template-columns: minmax(0, 65fr) minmax(0, 35fr);
+  grid-template-areas: "visual identification" "visual details";
+  grid-template-rows: auto 1fr;
+  align-items: start;
+  column-gap: clamp(24px, 3vw, 44px);
+  row-gap: 22px;
+  width: min(calc(100% - 48px), 1440px);
+  margin: 30px auto 0;
+  scroll-margin-top: 110px;
+}
+.jersey-detail-page .catalog-visual { grid-area: visual; min-width: 0; }
+.jersey-detail-page .catalog-identification { grid-area: identification; min-width: 0; }
+.jersey-detail-page .catalog-details { grid-area: details; display: grid; gap: 20px; min-width: 0; }
+.jersey-detail-page .catalog-identification h1 {
+  margin: 0 0 8px;
+  font-size: clamp(28px, 2.8vw, 42px);
+  line-height: 1.1;
+  font-weight: 500;
+  letter-spacing: -0.025em;
+  text-wrap: balance;
+}
+.jersey-detail-page .catalog-jersey-style {
+  margin: 0 0 15px;
+  font-size: clamp(23px, 2vw, 30px);
+  line-height: 1.2;
+}
+.jersey-detail-page .catalog-classification,
+.jersey-detail-page .catalog-population {
+  font: 12px/1.65 Arial, Helvetica, sans-serif;
+  color: #68615a;
+}
+.jersey-detail-page .catalog-classification { margin: 0 0 7px; }
+.jersey-detail-page .catalog-classification > span { margin-inline: 5px; }
+.jersey-detail-page .catalog-population { display: flex; flex-wrap: wrap; align-items: baseline; gap: 5px 7px; }
+.jersey-detail-page .catalog-designation { position: relative; }
+.jersey-detail-page .catalog-designation summary {
+  display: inline;
+  cursor: pointer;
+  color: #8f1116;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  list-style: none;
+}
+.jersey-detail-page .catalog-designation summary::-webkit-details-marker { display: none; }
+.jersey-detail-page .catalog-designation summary:focus-visible { outline: 2px solid #8f1116; outline-offset: 3px; }
+.jersey-detail-page .catalog-designation-copy {
+  position: absolute;
+  right: 0;
+  top: calc(100% + 8px);
+  z-index: 4;
+  width: min(340px, calc(100vw - 40px));
+  padding: 16px;
+  border: 1px solid rgba(17,17,17,.12);
+  border-radius: 10px;
+  background: #fffdf9;
+  box-shadow: 0 12px 30px rgba(0,0,0,.1);
+}
+.jersey-detail-page .catalog-designation-copy p { margin: 0; }
+.jersey-detail-page .catalog-photo { margin: 0; }
+.jersey-detail-page .catalog-photo > img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-width: 100%;
+  object-fit: contain;
+  border-radius: 12px;
+}
+.jersey-detail-page .catalog-photo figcaption { margin-top: 10px; font: 12px/1.6 Arial, Helvetica, sans-serif; color: #68615a; }
+.jersey-detail-page .catalog-card {
+  padding: 17px 18px;
+  border: 1px solid rgba(17,17,17,.1);
+  border-radius: 13px;
+  background: rgba(255,255,255,.8);
+  min-width: 0;
+}
+.jersey-detail-page .catalog-card-heading {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 6px 12px;
+  margin: 0;
+  padding-bottom: 12px;
+  font-size: 22px;
+  font-weight: 500;
+  line-height: 1.25;
+}
+.jersey-detail-page .catalog-card-heading strong { font-size: 27px; font-weight: 500; margin-left: auto; text-align: right; }
+.jersey-detail-page .catalog-card dl { margin: 0; }
+.jersey-detail-page .catalog-field {
+  display: grid;
+  grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr);
+  align-items: baseline;
+  gap: 12px;
+  padding-block: 10px;
+  border-top: 1px solid rgba(17,17,17,.09);
+  font-size: 14px;
+  line-height: 1.5;
+}
+.jersey-detail-page .catalog-field dt { color: #68615a; }
+.jersey-detail-page .catalog-field dd { margin: 0; text-align: right; overflow-wrap: anywhere; }
+.jersey-detail-page .catalog-games-table { width: 100%; border-collapse: collapse; table-layout: fixed; font-size: 14px; line-height: 1.45; }
+.jersey-detail-page .catalog-games-table th:first-child { width: 43%; }
+.jersey-detail-page .catalog-games-table th { font-weight: 500; color: #68615a; }
+.jersey-detail-page .catalog-games-table th,
+.jersey-detail-page .catalog-games-table td { padding: 9px 0; text-align: left; vertical-align: top; border-top: 1px solid rgba(17,17,17,.09); overflow-wrap: break-word; }
+.jersey-detail-page .catalog-games-table th:last-child,
+.jersey-detail-page .catalog-games-table td:last-child { text-align: right; padding-left: 10px; }
+.jersey-detail-page .catalog-sale-period { margin: 0 0 10px; color: #68615a; font: 12px/1.5 Arial, sans-serif; }
+.jersey-detail-page .catalog-sale-links { display: flex; flex-wrap: wrap; gap: 9px 16px; padding-top: 9px; }
+.jersey-detail-page .catalog-sale a,
+.jersey-detail-page .catalog-research a { color: #8f1116; text-decoration: underline; text-underline-offset: 3px; overflow-wrap: anywhere; }
+.jersey-detail-page .catalog-sale-links a { font: 12px/1.5 Arial, sans-serif; }
+.jersey-detail-page .catalog-research { padding: 3px 0 0; background: none; border: 0; }
+.jersey-detail-page .catalog-research h2 { margin: 0 0 12px; font-size: 24px; line-height: 1.2; font-weight: 500; }
+.jersey-detail-page .catalog-research p { margin: 0 0 13px; font-size: 16px; line-height: 1.65; color: #68615a; }
+.jersey-detail-page .catalog-research p:last-child { margin-bottom: 0; }
+.jersey-detail-page .catalog-administration { display: flex; flex-wrap: wrap; gap: 3px 7px; margin: 0; font: 10px/1.7 Arial, sans-serif; color: #68615a; }
+.jersey-detail-page .catalog-case-status { color: #3b7253; text-transform: uppercase; letter-spacing: .08em; }
+.jersey-detail-page .catalog-related { width: 100%; margin: 24px 0 0; padding: 18px 0 0; }
+.jersey-detail-page .catalog-related h2 { font-size: 24px; }
+.jersey-detail-page .catalog-return { width: min(calc(100% - 48px),1440px); margin: 28px auto 48px; }
+.jersey-detail-page .catalog-return .back-link-wrap { margin: 0; padding: 0; }
+@media (max-width: 900px) {
+  .jersey-detail-page .jersey-catalog {
+    grid-template-columns: minmax(0,1fr);
+    grid-template-areas: "identification" "photo" "details" "related";
+    grid-template-rows: auto;
+    width: calc(100% - 28px);
+    margin-top: 24px;
+    gap: 22px;
+  }
+  .jersey-detail-page .catalog-visual { display: contents; }
+  .jersey-detail-page .catalog-photo { grid-area: photo; }
+  .jersey-detail-page .catalog-related { grid-area: related; margin: 0; }
+  .jersey-detail-page .catalog-identification h1 { font-size: clamp(28px,6vw,38px); }
+  .jersey-detail-page .catalog-jersey-style { font-size: 25px; margin-bottom: 12px; }
+  .jersey-detail-page .catalog-designation-copy { right: auto; left: 0; }
+  .jersey-detail-page .catalog-card { padding: 16px; }
+  .jersey-detail-page .catalog-return { width: calc(100% - 28px); }
+  .jersey-detail-page .catalog-administration { font-size: 11px; }
+}
+@media (max-width: 400px) {
+  .jersey-detail-page .catalog-designation-copy { position: static; width: 100%; margin-top: 10px; }
+}
+@media (min-width: 401px) and (max-width: 900px) {
+  .jersey-detail-page .catalog-population { position: relative; }
+  .jersey-detail-page .catalog-designation { position: static; }
+  .jersey-detail-page .catalog-designation-copy { left: 0; width: min(340px, 100%); }
+}
+/* Retain existing collector actions in the narrower information column. */
+.jersey-detail-page .catalog-details .ownership-status-card {
+  display: block;
+  margin: 0;
+  padding: 16px;
+  border-radius: 13px;
+}
+.jersey-detail-page .catalog-details .ownership-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  margin-top: 14px;
+}
+.jersey-detail-page .catalog-details .ownership-btn { white-space: normal; text-align: center; }
