@@ -281,3 +281,8 @@
   .homepage .hero-shell { padding-bottom: 24px; }
   .homepage .hero-pagination { width: 100%; }
 }
+
+.homepage .hero-magazine img { object-position: center; transform: none; }
+@media (max-width: 700px) {
+  .homepage .hero-magazine img { object-position: 35% center; }
+}
