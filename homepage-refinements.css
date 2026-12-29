@@ -64,3 +64,58 @@
 
 /* Keep the same accessible carousel controls on phones and desktop. */
 .homepage .hero-arrow { display: block; }
+
+/* Quiet section boundaries and a heading that introduces the standards image. */
+.homepage .selected-work,
+.homepage .authority-section { border-top: 1px solid rgba(17, 17, 17, 0.08); }
+.homepage .authority-grid {
+  grid-template-areas: "image heading" "image copy";
+  grid-template-rows: 1fr 1fr;
+  row-gap: 18px;
+}
+.homepage .authority-image { grid-area: image; }
+.homepage .homepage-standards-heading {
+  grid-area: heading;
+  align-self: end;
+  margin: 0;
+  font-size: clamp(34px, 5vw, 62px);
+  line-height: 0.98;
+  letter-spacing: -0.03em;
+  font-weight: 500;
+  text-wrap: balance;
+}
+.homepage .authority-copy { grid-area: copy; align-self: start; }
+@media (max-width: 1100px) {
+  .homepage .authority-grid {
+    grid-template-areas: "heading" "image" "copy";
+    grid-template-rows: auto;
+    gap: 24px;
+  }
+  .homepage .selected-work-grid {
+    grid-template-columns: none;
+    grid-auto-flow: column;
+    grid-auto-columns: minmax(260px, 85%);
+    gap: 18px;
+    overflow-x: auto;
+    padding: 10px 2px 20px;
+    scroll-snap-type: x proximity;
+    scrollbar-width: none;
+  }
+  .homepage .selected-work-grid::-webkit-scrollbar { display: none; }
+  .homepage .selected-work-card { scroll-snap-align: start; min-width: 0; }
+}
+
+.homepage .selected-work-grid {
+  grid-template-columns: none;
+  grid-auto-flow: column;
+  grid-auto-columns: calc((100% - 44px) / 3);
+  overflow-x: auto;
+  padding: 10px 2px 20px;
+  scroll-snap-type: x proximity;
+  scrollbar-width: none;
+}
+.homepage .selected-work-grid::-webkit-scrollbar { display: none; }
+.homepage .selected-work-card { scroll-snap-align: start; min-width: 0; }
+@media (max-width: 1100px) {
+  .homepage .selected-work-grid { grid-auto-columns: minmax(260px, 85%); }
+}

@@ -171,15 +171,18 @@ window.addEventListener('load', function () {
   }
 
   // Subtle, mobile-only indicators follow the existing horizontal archive rail.
-  const rail = document.getElementById('archiveRail');
-  const pagination = document.querySelector('.archive-rail-pagination');
-  if (rail && pagination) {
-    const cards = Array.from(rail.querySelectorAll('.archive-card'));
+  ['archiveRail', 'featuredResearchRail'].forEach((railId) => {
+    const rail = document.getElementById(railId);
+    const pagination = railId === 'archiveRail'
+      ? document.querySelector('.archive-rail-pagination')
+      : document.querySelector('.featured-research-pagination');
+    if (!rail || !pagination) return;
+    const cards = Array.from(rail.querySelectorAll('.archive-card, .selected-work-card'));
     const indicators = cards.map((card, index) => {
       const button = document.createElement('button');
       button.type = 'button';
-      button.setAttribute('aria-label', 'Show ' + card.querySelector('.archive-card-title').textContent.trim());
-      button.setAttribute('aria-controls', 'archiveRail');
+      button.setAttribute('aria-label', 'Show ' + card.querySelector('.archive-card-title, .selected-work-card-title').textContent.trim());
+      button.setAttribute('aria-controls', railId);
       button.setAttribute('aria-pressed', String(index === 0));
       button.addEventListener('click', () => {
         rail.scrollTo({
@@ -206,7 +209,7 @@ window.addEventListener('load', function () {
     window.addEventListener('resize', updateIndicators);
     pagination.hidden = false;
     updateIndicators();
-  }
+  });
 
   // SCROLL REVEAL
   const revealItems = document.querySelectorAll('.reveal');

@@ -67,7 +67,7 @@
       href="assets/apple-touch-icon.png"
     />
   <link rel="stylesheet" href="footer-social.css" />
-<link rel="stylesheet" href="homepage-refinements.css?v=3" />
+<link rel="stylesheet" href="homepage-refinements.css?v=4" />
 </head>
   <body class="homepage">
     <header class="site-header">
@@ -283,7 +283,7 @@
             <h2>Featured Research</h2>
           </div>
 
-          <div class="selected-work-grid">
+          <div class="selected-work-grid" id="featuredResearchRail">
             <a
               href="https://themichaeljordanarchive.com/articles/hiding-in-plain-sight/index.html"
               class="selected-work-card reveal"
@@ -338,13 +338,31 @@
                 Full-season wear research.
               </p>
             </a>
+            <a href="casefiles/cf-0004-84usa-1984/" class="selected-work-card reveal">
+              <div class="selected-work-image">
+                <img src="casefiles/cf-0004-84usa-1984/artifact.jpg" alt="Michael Jordan’s 1984 Team USA alternate jersey" />
+              </div>
+              <div class="selected-work-meta">Case File</div>
+              <h3 class="selected-work-card-title">1984 Team USA Alternate Jersey</h3>
+              <p class="selected-work-card-text">Olympic photo-match evidence.</p>
+            </a>
+            <a href="articles/the-population-of-a-legend/" class="selected-work-card reveal">
+              <div class="selected-work-image">
+                <img src="assets/card-article-legend.jpg" alt="The Population of a Legend — Michael Jordan jersey research" />
+              </div>
+              <div class="selected-work-meta">Article</div>
+              <h3 class="selected-work-card-title">The Population of a Legend</h3>
+              <p class="selected-work-card-text">Studying the surviving jersey population.</p>
+            </a>
           </div>
+          <nav class="archive-rail-pagination featured-research-pagination" aria-label="Featured research cards" hidden></nav>
         </div>
       </section>
 
 
-      <section class="authority-section">
+      <section class="authority-section" aria-labelledby="researchStandardsTitle">
         <div class="section-shell authority-grid">
+          <h2 class="homepage-standards-heading reveal" id="researchStandardsTitle">Research Standards</h2>
           <div class="authority-image reveal">
             <img
               src="assets/featured/home-research-anchor.jpg"
@@ -353,7 +371,6 @@
           </div>
 
           <div class="authority-copy reveal">
-            <h2>Research Standards</h2>
             <p>
               Every attribution is grounded in photographic evidence, historical research and a structured evaluation of artifact-specific characteristics.
             </p>
@@ -416,6 +433,6 @@
       </a>
     </footer>
 
-    <script src="home-test.js?v=3"></script>
+    <script src="home-test.js?v=4"></script>
   </body>
 </html>
