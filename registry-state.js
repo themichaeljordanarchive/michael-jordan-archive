@@ -11,6 +11,7 @@
     let sortClicks = 0;
     let restoring = true;
     let saved = null;
+    let departure = null;
     const itemKey = element => element.id || element.getAttribute('href') || element.dataset.reference || '';
     try { saved = JSON.parse(sessionStorage.getItem(key) || 'null'); } catch (_) { /* Storage is optional. */ }
 
@@ -19,7 +20,8 @@
       season: filters.find(button => button.getAttribute('aria-pressed') === 'true')?.dataset.seasonFilter || null,
       sortClicks: sortClicks % 2,
       order: groups.map(group => Array.from(group.children).map(itemKey)),
-      scroll: window.scrollY
+      scroll: window.scrollY,
+      departure
     });
     const save = () => {
       if (restoring) return;
@@ -30,6 +32,12 @@
       field.addEventListener('change', save);
     });
     main.addEventListener('click', event => {
+      const link = event.target.closest('a[href]');
+      if (link && link.closest('.registry-grid, .artifact-record') &&
+          link.origin === location.origin && link.pathname !== location.pathname &&
+          !link.hasAttribute('download') && link.target !== '_blank') {
+        departure = link.pathname;
+      }
       if (sortButton && event.target.closest('#sortToggle') === sortButton) sortClicks += 1;
       // Let each page's own filter/sort handler finish before taking the snapshot.
       queueMicrotask(save);
@@ -82,7 +90,14 @@
       return true;
     };
     const navigationType = performance.getEntriesByType('navigation')[0]?.type;
-    const restoreScroll = navigationType === 'back_forward' || navigationType === 'reload';
+    let returningFromRecord = false;
+    try {
+      const previous = new URL(document.referrer);
+      returningFromRecord = previous.origin === location.origin &&
+        saved?.departure === previous.pathname;
+    } catch (_) { /* A direct visit may have no referrer. */ }
+    const restoreScroll = navigationType === 'back_forward' ||
+      navigationType === 'reload' || returningFromRecord;
     const position = () => requestAnimationFrame(() => requestAnimationFrame(() => {
       if (!revealHashRecord() && restoreScroll && !location.hash && saved && Number.isFinite(saved.scroll)) {
         window.scrollTo(0, Math.max(0, saved.scroll));
