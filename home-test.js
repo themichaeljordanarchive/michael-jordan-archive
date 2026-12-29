@@ -41,9 +41,27 @@ window.addEventListener('load', function () {
           ? computedTransition
           : 'transform 600ms ease';
 
+      const heroPagination = document.querySelector('.hero-pagination');
+      const heroDots = realSlides.map((slide, slideIndex) => {
+        const button = document.createElement('button');
+        button.type = 'button';
+        button.setAttribute('aria-label', 'Show slide ' + (slideIndex + 1) + ': ' + slide.dataset.heroTitle);
+        button.setAttribute('aria-controls', 'heroTrack');
+        button.addEventListener('click', () => {
+          if (isTransitioning) return;
+          stopAuto();
+          goTo(slideIndex + 1);
+          startAuto();
+        });
+        if (heroPagination) heroPagination.appendChild(button);
+        return button;
+      });
+      if (heroPagination) heroPagination.hidden = false;
+
       function updateCaption() {
         const realIndex = ((index - 1 + totalReal) % totalReal);
         const slide = realSlides[realIndex];
+        heroDots.forEach((button, dotIndex) => button.setAttribute('aria-pressed', String(dotIndex === realIndex)));
         const item = {
           title: slide.dataset.heroTitle,
           sub: slide.dataset.heroSub,
@@ -170,7 +188,7 @@ window.addEventListener('load', function () {
     }
   }
 
-  // Subtle, mobile-only indicators follow the existing horizontal archive rail.
+  // Native horizontal scrolling with dots and previous/next controls.
   ['archiveRail', 'featuredResearchRail'].forEach((railId) => {
     const rail = document.getElementById(railId);
     const pagination = railId === 'archiveRail'
@@ -178,6 +196,23 @@ window.addEventListener('load', function () {
       : document.querySelector('.featured-research-pagination');
     if (!rail || !pagination) return;
     const cards = Array.from(rail.querySelectorAll('.archive-card, .selected-work-card'));
+    const name = railId === 'archiveRail' ? 'archive' : 'featured research';
+    const makeArrow = (direction) => {
+      const button = document.createElement('button');
+      button.type = 'button';
+      button.className = 'homepage-rail-arrow';
+      button.textContent = direction < 0 ? '‹' : '›';
+      button.setAttribute('aria-label', (direction < 0 ? 'Previous ' : 'Next ') + name + ' cards');
+      button.setAttribute('aria-controls', railId);
+      button.addEventListener('click', () => {
+        const step = cards.length > 1 ? cards[1].offsetLeft - cards[0].offsetLeft : rail.clientWidth;
+        rail.scrollBy({left: direction * step,
+          behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth'});
+      });
+      pagination.appendChild(button);
+      return button;
+    };
+    const previousArrow = makeArrow(-1);
     const indicators = cards.map((card, index) => {
       const button = document.createElement('button');
       button.type = 'button';
@@ -193,6 +228,7 @@ window.addEventListener('load', function () {
       pagination.appendChild(button);
       return button;
     });
+    const nextArrow = makeArrow(1);
     const updateIndicators = () => {
       const viewport = rail.getBoundingClientRect();
       const center = viewport.left + viewport.width / 2;
@@ -204,6 +240,8 @@ window.addEventListener('load', function () {
         if (nextDistance < distance) { nearest = index; distance = nextDistance; }
       });
       indicators.forEach((button, index) => button.setAttribute('aria-pressed', String(index === nearest)));
+      previousArrow.disabled = rail.scrollLeft <= 1;
+      nextArrow.disabled = rail.scrollLeft >= rail.scrollWidth - rail.clientWidth - 1;
     };
     rail.addEventListener('scroll', updateIndicators, { passive: true });
     window.addEventListener('resize', updateIndicators);
