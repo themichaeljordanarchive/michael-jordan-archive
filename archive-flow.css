@@ -35,3 +35,15 @@
 .archive-related a { color: #8f1116; font: 14px/1.6 Arial, Helvetica, sans-serif; text-decoration: underline; text-underline-offset: 3px; }
 .archive-related a:focus-visible { outline: 2px solid #8f1116; outline-offset: 4px; }
 .archive-related--record { width: 100%; margin: 24px 0 0; }
+
+/* Early inquiry and photograph access, scoped to their page components. */
+.services-page .service-intro-inquiry { margin: 20px 0 0; }
+.case-file .artifact-photo-jump {
+  display: inline-block;
+  margin: 0 0 18px;
+  color: #8f1116;
+  font: 12px/1.6 Arial, Helvetica, sans-serif;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.case-file .artifact-photo-jump:focus-visible { outline: 2px solid #8f1116; outline-offset: 4px; }

@@ -573,3 +573,7 @@
     transform: translateY(0);
   }
 }
+
+/* Featured research follows the hero without a repeated introductory panel. */
+.journal-feature { padding-top: 36px; }
+@media (max-width: 700px) { .journal-feature { padding-top: 28px; } }
