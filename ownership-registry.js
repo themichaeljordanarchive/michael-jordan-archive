@@ -1719,6 +1719,56 @@ window.MJA_OWNERSHIP_ITEMS = Object.freeze({
     claimEnabled: true,
   },
 
+  // ===== 1984–85 and 1985–86 Chicago Bulls =====
+
+  "8485-home-a": {
+    title: "1984–85 Chicago Bulls Home Jersey",
+    reference: "Jersey A",
+    usage: "Promotional",
+    image: "images/1984-85-home-fb-signing-day.jpg",
+    alt: "1984–85 Chicago Bulls Home Jersey",
+    category: "jersey",
+    returnUrl: "jerseys-1984-85.html#home-promo-pop",
+    offerEnabled: false,
+    claimEnabled: true,
+  },
+
+  "8485-home-c": {
+    title: "1984–85 Chicago Bulls Home Jersey",
+    reference: "Jersey C",
+    usage: "Promotional",
+    image: "images/1984-85-home promo-fb.jpg",
+    alt: "1984–85 Chicago Bulls Home Jersey",
+    category: "jersey",
+    returnUrl: "jerseys-1984-85.html#home-promo-hoop",
+    offerEnabled: false,
+    claimEnabled: true,
+  },
+
+  "8485-away-b": {
+    title: "1984–85 Chicago Bulls Road Jersey",
+    reference: "Jersey B",
+    usage: "Preseason",
+    image: "images/1984-85-preseason-fb.jpg",
+    alt: "1984–85 Chicago Bulls Road Jersey",
+    category: "jersey",
+    returnUrl: "jerseys-1984-85.html#away-preseason-pop",
+    offerEnabled: false,
+    claimEnabled: true,
+  },
+
+  "8586-away-b": {
+    title: "1985–86 Chicago Bulls Road Jersey",
+    reference: "Jersey B",
+    usage: "Promotional",
+    image: "images/1985-86-promo-fb.jpg",
+    alt: "1985–86 Chicago Bulls Road Jersey",
+    category: "jersey",
+    returnUrl: "jerseys-1985-86.html#away-jersey-b",
+    offerEnabled: false,
+    claimEnabled: true,
+  },
+
   // ===== 1986–87 Chicago Bulls =====
 
   "8687-home-a": {

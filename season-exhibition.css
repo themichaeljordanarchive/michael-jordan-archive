@@ -372,3 +372,22 @@
   .season-exhibition-page .season-style-band .catalog-field { padding-inline: 8px; }
   .season-exhibition-page .season-style-band dd { font-size: 19px; }
 }
+
+/* Early-season claim cards use the original full-width ownership layout. */
+.season-exhibition-page.season-ownership-page .ownership-status-card {
+  grid-template-columns: minmax(0, 1.1fr) minmax(260px, .9fr);
+  column-gap: 28px;
+}
+.season-exhibition-page.season-ownership-page .ownership-main { display: contents; }
+.season-exhibition-page.season-ownership-page .ownership-left { grid-column: 1; min-width: 0; }
+.season-exhibition-page.season-ownership-page .ownership-actions {
+  grid-column: 2;
+  grid-row: auto;
+  justify-content: flex-end;
+}
+.season-exhibition-page.season-ownership-page .ownership-icon { width: 44px; height: 44px; flex-basis: 44px; }
+.season-exhibition-page.season-ownership-page .ownership-status-row p { font-size: .9rem; }
+.season-exhibition-page.season-ownership-page .ownership-footer { grid-column: 1 / -1; }
+@media (max-width: 700px) {
+  .season-exhibition-page.season-ownership-page .ownership-actions { margin-top: 1rem; justify-content: stretch; }
+}
