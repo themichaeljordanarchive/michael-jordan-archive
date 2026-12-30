@@ -5,7 +5,7 @@
  * remain in the existing stylesheets and page styles.
  */
 
-/* Season heading and the two archival measurements. */
+/* Full-width season heading and three compact overview cards. */
 .season-exhibition-page .page-shell {
   width: min(calc(100% - 48px), 1440px);
   margin-inline: auto;
@@ -14,12 +14,13 @@
 .season-exhibition-page .season-hero.reveal { opacity: 1; transform: none; }
 .season-exhibition-page .season-snapshot {
   display: grid;
-  grid-template-columns: minmax(0, 40fr) minmax(0, 30fr) minmax(0, 30fr);
-  gap: 24px;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
   align-items: stretch;
-  margin-top: 25px;
+  margin-top: 20px;
 }
 .season-exhibition-page .season-snapshot h1 {
+  grid-column: 1 / -1;
   margin: 0;
   font-size: clamp(34px, 3.8vw, 56px);
   line-height: 1.08;
@@ -69,7 +70,9 @@
 .season-exhibition-page .season-style-status li > span:last-child { text-align: right; }
 .season-exhibition-page .table-status { padding: 0; border: 0; font-size: 10px; background: none; }
 .season-exhibition-page .season-coverage-heading { margin: 14px 0 5px; font: 11px/1.5 Arial, sans-serif; letter-spacing: .08em; text-transform: uppercase; }
-.season-exhibition-page .season-known .catalog-field { padding-block: 7px; font-size: 12px; }
+.season-exhibition-page .season-coverage { display: flex; flex-direction: column; }
+.season-exhibition-page .season-coverage .catalog-field { padding-block: 7px; font-size: 12px; }
+.season-exhibition-page .season-coverage .season-research-status { margin-top: auto; }
 .season-exhibition-page .season-review-link { font-size: 12px; }
 .season-exhibition-page .season-research-status {
   display: flex;
@@ -87,7 +90,7 @@
   flex-wrap: wrap;
   gap: 8px 20px;
   width: min(calc(100% - 48px), 1440px);
-  margin: 24px auto 0;
+  margin: 16px auto 0;
 }
 .season-exhibition-page .season-artifact-nav a { font: 12px/1.6 Arial, sans-serif; color: #8f1116; text-decoration: underline; text-underline-offset: 4px; }
 
@@ -163,12 +166,14 @@
   padding: 0;
   scroll-margin-top: 106px;
 }
-.season-exhibition-page .exhibition-style:first-of-type { margin-top: 40px; }
+.season-exhibition-page .season-artifact-nav + .exhibition-style,
+.season-exhibition-page .season-hero + .exhibition-style { margin-top: 24px; }
 .season-exhibition-page .exhibition-style.reveal { opacity: 1; transform: none; }
 .season-exhibition-page .exhibition-style .section-strip { margin-bottom: 0; }
+/* Section title and evenly distributed style statistics. */
 .season-exhibition-page .season-style-band {
-  display: flex;
-  justify-content: space-between;
+  display: grid;
+  grid-template-columns: minmax(190px, 1fr) minmax(0, 2fr);
   align-items: center;
   gap: 24px;
   padding: 18px 24px;
@@ -184,20 +189,31 @@
   letter-spacing: -.025em;
 }
 .season-exhibition-page .season-style-band dl {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: flex-end;
-  gap: 8px 24px;
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: minmax(0, 1fr);
   margin: 0;
 }
 .season-exhibition-page .season-style-band .catalog-field {
-  display: block;
-  padding: 0;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-rows: minmax(32px, auto) auto;
+  gap: 6px;
+  padding: 0 20px;
   border: 0;
-  font: 11px/1.6 Arial, Helvetica, sans-serif;
+  font: 12px/1.5 Arial, Helvetica, sans-serif;
+}
+.season-exhibition-page .season-style-band .catalog-field + .catalog-field {
+  border-left: 1px solid rgba(17,17,17,.14);
 }
 .season-exhibition-page .season-style-band dt { color: #68615a; }
-.season-exhibition-page .season-style-band dd { text-align: left; margin-top: 2px; color: #111; font-size: 14px; }
+.season-exhibition-page .season-style-band dd {
+  margin: 0;
+  text-align: left;
+  color: #111;
+  font: 500 clamp(19px, 2vw, 27px)/1.2 Georgia, "Times New Roman", serif;
+  overflow-wrap: normal;
+}
 
 /* =============================================================
    PHYSICAL ARTIFACTS
@@ -320,9 +336,16 @@
 
 @media (max-width: 900px) {
   .season-exhibition-page .exhibition-style { margin-top: 46px; }
-  .season-exhibition-page .season-style-band { padding: 16px; gap: 16px; align-items: flex-start; }
+  .season-exhibition-page .season-style-band { grid-template-columns: minmax(0, 1fr); padding: 16px; gap: 14px; }
+  .season-exhibition-page .season-style-band h2 { padding-bottom: 12px; border-bottom: 1px solid rgba(17,17,17,.14); }
+  .season-exhibition-page .season-style-band .catalog-field { padding-inline: 12px; font-size: 11px; }
+  .season-exhibition-page .season-style-band .catalog-field:first-child { padding-left: 0; }
+  .season-exhibition-page .season-style-band .catalog-field:last-child { padding-right: 0; }
+  .season-exhibition-page .season-style-band dd { font-size: 21px; }
+  .season-exhibition-page .season-artifact-nav + .exhibition-style,
+  .season-exhibition-page .season-hero + .exhibition-style { margin-top: 20px; }
   .season-exhibition-page .season-style-band h2 { font-size: 32px; }
-  .season-exhibition-page .season-style-band dl { gap: 8px 18px; }
+
   .season-exhibition-page .season-record-grid {
     grid-template-columns: minmax(0, 1fr);
     grid-template-areas: "identification" "visual" "metadata" "details" "related" "ownership";
@@ -339,8 +362,13 @@
   .season-exhibition-page .season-research-card { padding: 20px; }
   .season-exhibition-page .catalog-identification h3 { font-size: 27px; }
 }
-@media (max-width: 550px) {
-  .season-exhibition-page .season-style-band { flex-direction: column; }
-  .season-exhibition-page .season-style-band dl { justify-content: flex-start; width: 100%; gap: 12px 22px; }
-  .season-exhibition-page .season-style-band h2 { font-size: 30px; }
+/* Historical nicknames remain secondary to the formal garment designation. */
+.season-exhibition-page .catalog-artifact-name {
+  margin: 7px 0 0;
+  color: #68615a;
+  font: 16px/1.4 Georgia, "Times New Roman", serif;
+}
+@media (max-width: 400px) {
+  .season-exhibition-page .season-style-band .catalog-field { padding-inline: 8px; }
+  .season-exhibition-page .season-style-band dd { font-size: 19px; }
 }
