@@ -173,6 +173,26 @@
         [aria-pressed="true"]:not(:hover):not(:focus-visible)::after {
         transform: scaleX(0);
       }
+
+      /* Air Jordan I verification cards: reuse the original shared badge colors. */
+      .aj1-redesign .aj1-verification-heading {
+        justify-content: space-between;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 10px 14px;
+      }
+      .aj1-redesign .aj1-verification-heading .verification-badge {
+        flex: 0 1 auto;
+        max-width: 100%;
+        box-sizing: border-box;
+        line-height: 1.5;
+        white-space: normal;
+      }
+      .aj1-redesign .aj1-verified-games { align-items: center; }
+      .aj1-redesign .aj1-verified-games dd { font-size: 28px; line-height: 1.2; }
+      .aj1-redesign .aj1-verification-definitions { margin: 14px 0; }
+      .aj1-redesign .aj1-verification-definitions dt { margin-top: 12px; font-weight: 600; }
+      .aj1-redesign .aj1-verification-definitions dd { margin: 4px 0 0; }
     </style>
     <link
       rel="canonical"
@@ -358,7 +378,17 @@
             promotional, charitable, and competitive use phases of the model.
             Each record combines construction details, sale history, and archive
             research.
-          </p></div></details>
+          </p>
+              <dl class="aj1-verification-definitions">
+                <dt>Conclusive Photo Match</dt>
+                <dd>Photographic evidence conclusively identifies the artifact.</dd>
+                <dt>Apparent Photo Match</dt>
+                <dd>Photographic evidence supports identification but is not conclusive.</dd>
+                <dt>Coding Verified</dt>
+                <dd>Interior production coding is verified as consistent with Michael Jordan’s player-specific footwear coding.</dd>
+              </dl>
+              <p>Promotional, game use and test/sample describe the artifact’s use or classification; they are not separate verification methods.</p>
+</div></details>
           </div>
         </div>
       </section>
@@ -502,20 +532,25 @@
                     ><span class="meta-value">13 L / 13.5 R</span>
                   </div>
                 </div><section class="verification-card aj1-verification-card">
-                  <h3 class="aj1-card-heading">Promotional Photo Match</h3>
+                  <h3 class="aj1-card-heading aj1-verification-heading">Verification
+                    <span class="verification-badge photo-matched">Conclusive Photo Match</span>
+                  </h3>
                   <dl>
+                    <div class="aj1-field">
+                      <dt>Match Type</dt>
+                      <dd>Promotional</dd>
+                    </div>
                     <div class="aj1-field">
                       <dt>Photo Matched By</dt>
                       <dd>SIA, MJA</dd>
                     </div>
                   </dl>
-
                   <div class="aj1-card-links">
                     <a
                       href="https://www.instagram.com/p/C__OlmdR23S/?igsh=djI2YXN2NTczd2Q5"
                       >View Match Research →</a>
                     </div>
-                  </section><section class="summary-card aj1-sale-card">
+                </section><section class="summary-card aj1-sale-card">
                   <h3 class="aj1-card-heading">Sale Price<strong>$325,000</strong>
                   </h3>
                   <div class="aj1-sale-transaction">
@@ -667,7 +702,15 @@
                     >
                   </div>
                 </div><section class="verification-card aj1-verification-card">
-                  <h3 class="aj1-card-heading">Coding Verified</h3>
+                  <h3 class="aj1-card-heading aj1-verification-heading">Verification
+                    <span class="verification-badge coded">Coding Verified</span>
+                  </h3>
+                  <dl>
+                    <div class="aj1-field">
+                      <dt>Artifact Classification</dt>
+                      <dd>Test / Sample</dd>
+                    </div>
+                  </dl>
                 </section><section class="summary-card aj1-sale-card">
                   <h3 class="aj1-card-heading">Sale Price<strong>$142,000</strong>
                   </h3>
@@ -821,12 +864,13 @@
                     >
                   </div>
                 </div><section class="verification-card aj1-verification-card">
-                  <h3 class="aj1-card-heading">Verified Games<strong>1</strong>
+                  <h3 class="aj1-card-heading aj1-verification-heading">Verification
+                    <span class="verification-badge photo-matched">Conclusive Photo Match</span>
                   </h3>
                   <dl>
-                    <div class="aj1-field">
-                      <dt>Photo Matched By</dt>
-                      <dd>SIA</dd>
+                    <div class="aj1-field aj1-verified-games">
+                      <dt>Verified Games</dt>
+                      <dd>1</dd>
                     </div>
                     <div class="aj1-field">
                       <dt>Game Date</dt>
@@ -835,6 +879,10 @@
                     <div class="aj1-field">
                       <dt>Opponent</dt>
                       <dd>Juve Caserta</dd>
+                    </div>
+                    <div class="aj1-field">
+                      <dt>Photo Matched By</dt>
+                      <dd>SIA</dd>
                     </div>
                   </dl>
                 </section><section class="summary-card aj1-sale-card">
@@ -991,16 +1039,13 @@
                     >
                   </div>
                 </div><section class="verification-card aj1-verification-card">
-                  <h3 class="aj1-card-heading">Verified Games<strong>1</strong>
+                  <h3 class="aj1-card-heading aj1-verification-heading">Verification
+                    <span class="verification-badge photo-matched">Conclusive Photo Match</span>
                   </h3>
                   <dl>
-                    <div class="aj1-field">
-                      <dt>Photo Matched By</dt>
-                      <dd>MJA</dd>
-                    </div>
-                    <div class="aj1-field">
-                      <dt>Earlier Apparent Match By</dt>
-                      <dd>SIA</dd>
+                    <div class="aj1-field aj1-verified-games">
+                      <dt>Verified Games</dt>
+                      <dd>1</dd>
                     </div>
                     <div class="aj1-field">
                       <dt>Game Date</dt>
@@ -1009,6 +1054,14 @@
                     <div class="aj1-field">
                       <dt>Opponent</dt>
                       <dd>Boston Celtics</dd>
+                    </div>
+                    <div class="aj1-field">
+                      <dt>Photo Matched By</dt>
+                      <dd>MJA</dd>
+                    </div>
+                    <div class="aj1-field">
+                      <dt>Earlier Apparent Match By</dt>
+                      <dd>SIA</dd>
                     </div>
                   </dl>
                 </section><section class="summary-card aj1-sale-card">
@@ -1172,14 +1225,19 @@
                     >
                   </div>
                 </div><section class="verification-card aj1-verification-card">
-                  <h3 class="aj1-card-heading">Sample Photo Match</h3>
+                  <h3 class="aj1-card-heading aj1-verification-heading">Verification
+                    <span class="verification-badge photo-matched">Conclusive Photo Match</span>
+                  </h3>
                   <dl>
+                    <div class="aj1-field">
+                      <dt>Artifact Classification</dt>
+                      <dd>Test / Sample</dd>
+                    </div>
                     <div class="aj1-field">
                       <dt>Photo Matched By</dt>
                       <dd>MJA</dd>
                     </div>
                   </dl>
-                  <p class="aj1-verification-note">Sample photo-match evidence is private; no verified game count is established.</p>
                 </section><section class="summary-card aj1-sale-card">
                   <h3 class="aj1-card-heading">Sale Price<strong>$11,595</strong>
                   </h3>
@@ -1344,12 +1402,13 @@
                     >
                   </div>
                 </div><section class="verification-card aj1-verification-card">
-                  <h3 class="aj1-card-heading">Verified Games<strong>1</strong>
+                  <h3 class="aj1-card-heading aj1-verification-heading">Verification
+                    <span class="verification-badge photo-matched">Conclusive Photo Match</span>
                   </h3>
                   <dl>
-                    <div class="aj1-field">
-                      <dt>Photo Matched By</dt>
-                      <dd>MJA, SIA</dd>
+                    <div class="aj1-field aj1-verified-games">
+                      <dt>Verified Games</dt>
+                      <dd>1</dd>
                     </div>
                     <div class="aj1-field">
                       <dt>Game Date</dt>
@@ -1358,6 +1417,10 @@
                     <div class="aj1-field">
                       <dt>Opponent</dt>
                       <dd>Detroit Pistons</dd>
+                    </div>
+                    <div class="aj1-field">
+                      <dt>Photo Matched By</dt>
+                      <dd>MJA, SIA</dd>
                     </div>
                   </dl>
                 </section><section class="summary-card aj1-sale-card">
@@ -1513,12 +1576,13 @@
                     ><span class="meta-value">Rookie Era - Autograph</span>
                   </div>
                 </div><section class="verification-card aj1-verification-card">
-                  <h3 class="aj1-card-heading">Verified Games<strong>1</strong>
+                  <h3 class="aj1-card-heading aj1-verification-heading">Verification
+                    <span class="verification-badge photo-matched">Conclusive Photo Match</span>
                   </h3>
                   <dl>
-                    <div class="aj1-field">
-                      <dt>Photo Matched By</dt>
-                      <dd>SIA, Photo-Match.com</dd>
+                    <div class="aj1-field aj1-verified-games">
+                      <dt>Verified Games</dt>
+                      <dd>1</dd>
                     </div>
                     <div class="aj1-field">
                       <dt>Game Date</dt>
@@ -1527,6 +1591,10 @@
                     <div class="aj1-field">
                       <dt>Opponent</dt>
                       <dd>Milwaukee Bucks</dd>
+                    </div>
+                    <div class="aj1-field">
+                      <dt>Photo Matched By</dt>
+                      <dd>SIA, Photo-Match.com</dd>
                     </div>
                   </dl>
                 </section><section class="summary-card aj1-sale-card">
@@ -1697,12 +1765,13 @@
                     >
                   </div>
                 </div><section class="verification-card aj1-verification-card">
-                  <h3 class="aj1-card-heading">Verified Games<strong>1</strong>
+                  <h3 class="aj1-card-heading aj1-verification-heading">Verification
+                    <span class="verification-badge photo-matched">Conclusive Photo Match</span>
                   </h3>
                   <dl>
-                    <div class="aj1-field">
-                      <dt>Photo Matched By</dt>
-                      <dd>MJA</dd>
+                    <div class="aj1-field aj1-verified-games">
+                      <dt>Verified Games</dt>
+                      <dd>1</dd>
                     </div>
                     <div class="aj1-field">
                       <dt>Game Date</dt>
@@ -1711,6 +1780,10 @@
                     <div class="aj1-field">
                       <dt>Opponent</dt>
                       <dd>Boston Celtics</dd>
+                    </div>
+                    <div class="aj1-field">
+                      <dt>Photo Matched By</dt>
+                      <dd>MJA</dd>
                     </div>
                   </dl>
                 </section><section class="aj1-research">
@@ -1863,8 +1936,14 @@
                     >
                   </div>
                 </div><section class="verification-card aj1-verification-card">
-                  <h3 class="aj1-card-heading">Promotional Photo Match</h3>
+                  <h3 class="aj1-card-heading aj1-verification-heading">Verification
+                    <span class="verification-badge photo-matched">Conclusive Photo Match</span>
+                  </h3>
                   <dl>
+                    <div class="aj1-field">
+                      <dt>Match Type</dt>
+                      <dd>Promotional</dd>
+                    </div>
                     <div class="aj1-field">
                       <dt>Photo Matched By</dt>
                       <dd>MJA</dd>
@@ -1873,10 +1952,9 @@
                       <dt>Photo Matched To</dt>
                       <dd>Nike Photo Shoot
                         "JumpMan logo"</dd>
-                      </div>
-                    </dl>
-
-                  </section><section class="aj1-research">
+                    </div>
+                  </dl>
+                </section><section class="aj1-research">
                   <h3>Research &amp; Provenance</h3>
                   <p>The earliest known Air Jordan I pair known to exist, worn in the Nike photoshoot that produced the internationally recognized Jumpman image.</p>
                   <details class="archive-disclosure mja-disclosure aj1-disclosure aj1-additional-research">
@@ -2024,12 +2102,13 @@
                     ><span class="meta-value">Rookie Era - Faded</span>
                   </div>
                 </div><section class="verification-card aj1-verification-card">
-                  <h3 class="aj1-card-heading">Verified Games<strong>1</strong>
+                  <h3 class="aj1-card-heading aj1-verification-heading">Verification
+                    <span class="verification-badge photo-matched">Conclusive Photo Match</span>
                   </h3>
                   <dl>
-                    <div class="aj1-field">
-                      <dt>Photo Matched By</dt>
-                      <dd>MJA</dd>
+                    <div class="aj1-field aj1-verified-games">
+                      <dt>Verified Games</dt>
+                      <dd>1</dd>
                     </div>
                     <div class="aj1-field">
                       <dt>Game Date</dt>
@@ -2038,6 +2117,10 @@
                     <div class="aj1-field">
                       <dt>Opponent</dt>
                       <dd>Private</dd>
+                    </div>
+                    <div class="aj1-field">
+                      <dt>Photo Matched By</dt>
+                      <dd>MJA</dd>
                     </div>
                   </dl>
                 </section><section class="summary-card aj1-sale-card">
@@ -2198,12 +2281,13 @@
                     >
                   </div>
                 </div><section class="verification-card aj1-verification-card">
-                  <h3 class="aj1-card-heading">Verified Games<strong>1</strong>
+                  <h3 class="aj1-card-heading aj1-verification-heading">Verification
+                    <span class="verification-badge photo-matched">Conclusive Photo Match</span>
                   </h3>
                   <dl>
-                    <div class="aj1-field">
-                      <dt>Photo Matched By</dt>
-                      <dd>MJA</dd>
+                    <div class="aj1-field aj1-verified-games">
+                      <dt>Verified Games</dt>
+                      <dd>1</dd>
                     </div>
                     <div class="aj1-field">
                       <dt>Game Date</dt>
@@ -2212,6 +2296,10 @@
                     <div class="aj1-field">
                       <dt>Opponent</dt>
                       <dd>New York Knicks</dd>
+                    </div>
+                    <div class="aj1-field">
+                      <dt>Photo Matched By</dt>
+                      <dd>MJA</dd>
                     </div>
                   </dl>
                 </section><section class="summary-card aj1-sale-card">
@@ -2365,7 +2453,9 @@
                     >
                   </div>
                 </div><section class="verification-card aj1-verification-card">
-                  <h3 class="aj1-card-heading">Coding Verified</h3>
+                  <h3 class="aj1-card-heading aj1-verification-heading">Verification
+                    <span class="verification-badge coded">Coding Verified</span>
+                  </h3>
                   <dl>
                     <div class="aj1-field">
                       <dt>Attributed Opponent</dt>
@@ -2528,7 +2618,9 @@
                     ><span class="meta-value">Unsigned</span>
                   </div>
                 </div><section class="verification-card aj1-verification-card">
-                  <h3 class="aj1-card-heading">Coding Verified</h3>
+                  <h3 class="aj1-card-heading aj1-verification-heading">Verification
+                    <span class="verification-badge coded">Coding Verified</span>
+                  </h3>
                 </section><section class="summary-card aj1-sale-card">
                   <h3 class="aj1-card-heading">Sale Price<strong>$105,000</strong>
                   </h3>
@@ -2683,24 +2775,29 @@
                     ><span class="meta-value">Rookie Era Autograph</span>
                   </div>
                 </div><section class="verification-card aj1-verification-card">
-                  <h3 class="aj1-card-heading">Verified Games<strong>1</strong>
+                  <h3 class="aj1-card-heading aj1-verification-heading">Verification
+                    <span class="verification-badge photo-matched">Conclusive Photo Match</span>
                   </h3>
                   <dl>
+                    <div class="aj1-field aj1-verified-games">
+                      <dt>Verified Games</dt>
+                      <dd>1</dd>
+                    </div>
+                    <div class="aj1-field">
+                      <dt>Game Date</dt>
+                      <dd>April 08, 1986</dd>
+                    </div>
+                    <div class="aj1-field">
+                      <dt>Opponent</dt>
+                      <dd>Atlanta Hawks</dd>
+                    </div>
                     <div class="aj1-field">
                       <dt>Photo Matched By</dt>
                       <dd>Resolution
                         Photomatching</dd>
-                      </div>
-                      <div class="aj1-field">
-                        <dt>Game Date</dt>
-                        <dd>April 08, 1986</dd>
-                      </div>
-                      <div class="aj1-field">
-                        <dt>Opponent</dt>
-                        <dd>Atlanta Hawks</dd>
-                      </div>
-                    </dl>
-                  </section><section class="aj1-research">
+                    </div>
+                  </dl>
+                </section><section class="aj1-research">
                   <h3>Research &amp; Provenance</h3>
                   <p>A modified pair with double Wings logos and Nike Dunk soles, worn during Jordan’s post-injury return in April 1986.</p>
                   <details class="archive-disclosure mja-disclosure aj1-disclosure aj1-additional-research">
@@ -2843,7 +2940,9 @@
                     ><span class="meta-value">13 L / 13.5 R</span>
                   </div>
                 </div><section class="verification-card aj1-verification-card">
-                  <h3 class="aj1-card-heading">Coding Verified</h3>
+                  <h3 class="aj1-card-heading aj1-verification-heading">Verification
+                    <span class="verification-badge coded">Coding Verified</span>
+                  </h3>
                 </section><section class="summary-card aj1-sale-card">
                   <h3 class="aj1-card-heading">Sale Price<strong>$24,999</strong>
                   </h3>
@@ -2996,16 +3095,10 @@
                     >
                   </div>
                 </div><section class="verification-card aj1-verification-card">
-                  <h3 class="aj1-card-heading">Apparent Match</h3>
+                  <h3 class="aj1-card-heading aj1-verification-heading">Verification
+                    <span class="verification-badge apparent">Apparent Photo Match</span>
+                  </h3>
                   <dl>
-                    <div class="aj1-field">
-                      <dt>Photo Matched By</dt>
-                      <dd>MJA</dd>
-                    </div>
-                    <div class="aj1-field">
-                      <dt>Apparent Matches</dt>
-                      <dd>1</dd>
-                    </div>
                     <div class="aj1-field">
                       <dt>Attributed Game Date</dt>
                       <dd>February 10, 1985</dd>
@@ -3013,6 +3106,14 @@
                     <div class="aj1-field">
                       <dt>Attributed Opponent</dt>
                       <dd>West All-Stars</dd>
+                    </div>
+                    <div class="aj1-field">
+                      <dt>Apparent Match By</dt>
+                      <dd>MJA</dd>
+                    </div>
+                    <div class="aj1-field">
+                      <dt>Apparent Matches</dt>
+                      <dd>1</dd>
                     </div>
                   </dl>
                 </section><section class="summary-card aj1-sale-card">
@@ -3177,7 +3278,9 @@
                     >
                   </div>
                 </div><section class="verification-card aj1-verification-card">
-                  <h3 class="aj1-card-heading">Coding Verified</h3>
+                  <h3 class="aj1-card-heading aj1-verification-heading">Verification
+                    <span class="verification-badge coded">Coding Verified</span>
+                  </h3>
                   <dl>
                     <div class="aj1-field">
                       <dt>Attributed Game Date</dt>
@@ -3334,7 +3437,9 @@
                     ><span class="meta-value">Rookie Era Autograph</span>
                   </div>
                 </div><section class="verification-card aj1-verification-card">
-                  <h3 class="aj1-card-heading">Coding Verified</h3>
+                  <h3 class="aj1-card-heading aj1-verification-heading">Verification
+                    <span class="verification-badge coded">Coding Verified</span>
+                  </h3>
                 </section><section class="aj1-research">
                   <h3>Research &amp; Provenance</h3>
                   <p>A TYPS pair showing apparent heavy game usage and attributed to Jordan’s rookie season in 1985. Archive research verifies consistency with game usage and proper coding.</p>
@@ -3459,7 +3564,9 @@
                     ><span class="meta-value">Unsigned</span>
                   </div>
                 </div><section class="verification-card aj1-verification-card">
-                  <h3 class="aj1-card-heading">Coding Verified</h3>
+                  <h3 class="aj1-card-heading aj1-verification-heading">Verification
+                    <span class="verification-badge coded">Coding Verified</span>
+                  </h3>
                 </section><section class="aj1-research">
                   <h3>Research &amp; Provenance</h3>
                   <p>An Air Jordan 1.5 featuring an early Air Jordan II midsole, attributed to Jordan’s return from ankle injury and likely testing of the upcoming sole design.</p>
@@ -3592,7 +3699,9 @@
                     ><span class="meta-value">Unsigned</span>
                   </div>
                 </div><section class="verification-card aj1-verification-card">
-                  <h3 class="aj1-card-heading">Coding Verified</h3>
+                  <h3 class="aj1-card-heading aj1-verification-heading">Verification
+                    <span class="verification-badge coded">Coding Verified</span>
+                  </h3>
                 </section><section class="aj1-research">
                   <h3>Research &amp; Provenance</h3>
                   <p>A double-logo Air Jordan I with Nike Dunk soles, attributed to Jordan’s post-injury return in April 1986. Research into specific use and possible photo-matching is ongoing.</p>
@@ -3738,7 +3847,9 @@
                     </span>
                   </div>
                 </div><section class="verification-card aj1-verification-card">
-                  <h3 class="aj1-card-heading">Coding Verified</h3>
+                  <h3 class="aj1-card-heading aj1-verification-heading">Verification
+                    <span class="verification-badge coded">Coding Verified</span>
+                  </h3>
                 </section><section class="summary-card aj1-sale-card">
                   <h3 class="aj1-card-heading">Sale Price<strong>$560,000</strong>
                   </h3>
@@ -3900,7 +4011,9 @@
                     </span>
                   </div>
                 </div><section class="verification-card aj1-verification-card">
-                  <h3 class="aj1-card-heading">Coding Verified</h3>
+                  <h3 class="aj1-card-heading aj1-verification-heading">Verification
+                    <span class="verification-badge coded">Coding Verified</span>
+                  </h3>
                 </section><section class="summary-card aj1-sale-card">
                   <h3 class="aj1-card-heading">Sale Price<strong>$518,958</strong>
                   </h3>
@@ -4060,16 +4173,10 @@
                   ><span class="meta-value">Unsigned</span>
                 </div>
               </div><section class="verification-card aj1-verification-card">
-                  <h3 class="aj1-card-heading">Apparent Match</h3>
+                  <h3 class="aj1-card-heading aj1-verification-heading">Verification
+                    <span class="verification-badge apparent">Apparent Photo Match</span>
+                  </h3>
                   <dl>
-                    <div class="aj1-field">
-                      <dt>Photo Matched By</dt>
-                      <dd>MJA</dd>
-                    </div>
-                    <div class="aj1-field">
-                      <dt>Apparent Matches</dt>
-                      <dd>1</dd>
-                    </div>
                     <div class="aj1-field">
                       <dt>Attributed Game Date</dt>
                       <dd>March 5, 1985</dd>
@@ -4077,6 +4184,14 @@
                     <div class="aj1-field">
                       <dt>Attributed Opponent</dt>
                       <dd>Washington Bullets</dd>
+                    </div>
+                    <div class="aj1-field">
+                      <dt>Apparent Match By</dt>
+                      <dd>MJA</dd>
+                    </div>
+                    <div class="aj1-field">
+                      <dt>Apparent Matches</dt>
+                      <dd>1</dd>
                     </div>
                   </dl>
                 </section><section class="summary-card aj1-sale-card">
