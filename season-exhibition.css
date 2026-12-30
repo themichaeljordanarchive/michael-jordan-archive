@@ -459,3 +459,115 @@
     width: min(calc(100% - 28px), 1440px);
   }
 }
+
+/* Final controls and disclosure refinements: the two specialized indexes only. */
+.registry-refinements .registry-controls {
+  margin: 0;
+  padding: 18px 0 16px;
+}
+.registry-refinements .registry-controls-grid {
+  grid-template-columns: minmax(0, 1fr) 220px;
+  align-items: end;
+}
+.registry-refinements .registry-control-card {
+  min-width: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: none;
+  box-shadow: none;
+}
+.registry-refinements .registry-control-label {
+  margin-bottom: 7px;
+  font: 11px/1.5 Arial, Helvetica, sans-serif;
+  color: var(--muted);
+}
+.registry-refinements .registry-search,
+.registry-refinements .registry-sort {
+  box-sizing: border-box;
+  width: 100%;
+  min-height: 46px;
+  margin: 0;
+  padding: 12px 14px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--surface);
+}
+.registry-refinements .registry-note-section {
+  margin: 0;
+  padding: 0;
+}
+.registry-refinements :is(.registry-controls, .registry-note-section, .registry-finals-summary) > .page-shell {
+  width: min(calc(100% - 48px), 1440px);
+  margin-inline: auto;
+}
+.registry-refinements :is(.population-toggle, .designation-toggle) {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-block: 1px solid var(--line);
+  border-radius: 0;
+  background: none;
+  box-shadow: none;
+}
+.registry-refinements :is(.population-toggle, .designation-toggle) > summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 14px 0;
+  border: 0;
+  border-radius: 0;
+  background: none;
+  box-shadow: none;
+  font: 11px/1.6 Arial, Helvetica, sans-serif;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  color: var(--muted);
+  list-style: none;
+  cursor: pointer;
+  transform: none;
+}
+.registry-refinements :is(.population-toggle, .designation-toggle) > summary::marker {
+  content: "";
+}
+.registry-refinements :is(.population-toggle, .designation-toggle) > summary::-webkit-details-marker {
+  display: none;
+}
+.registry-refinements :is(.population-toggle, .designation-toggle) > summary::after {
+  content: none;
+}
+.registry-refinements :is(.population-toggle, .designation-toggle) .toggle-plus {
+  flex: 0 0 auto;
+  margin-left: auto;
+}
+.registry-refinements :is(.population-toggle, .designation-toggle) > summary:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+.registry-refinements :is(.population-toggle, .designation-toggle) > :is(.doc-inner, .designation-inner) {
+  padding: 0 0 14px;
+}
+.registry-refinements .registry-note-section + .season-section {
+  padding-top: 28px;
+}
+.registry-refinements .registry-note-section + .season-section .section-divider {
+  display: none;
+}
+@media (max-width: 900px) {
+  .registry-refinements :is(.registry-controls, .registry-note-section, .registry-finals-summary) > .page-shell {
+    width: calc(100% - 28px);
+  }
+}
+@media (max-width: 700px) {
+  .registry-refinements .registry-controls-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 12px;
+  }
+  .registry-refinements .registry-controls {
+    padding-block: 16px;
+  }
+  .registry-refinements .registry-note-section + .season-section {
+    padding-top: 22px;
+  }
+}
