@@ -1,0 +1,72 @@
+/*
+ * Shared information disclosure cues. Native details/summary behavior is retained.
+ * Matches the unchanged homepage cue: #8f1116, 28px circle, 21px regular symbol.
+ * Only explicitly marked information disclosures are affected.
+ */
+html details.mja-disclosure > summary.mja-disclosure-summary {
+  position: relative;
+  display: block;
+  box-sizing: border-box;
+  width: 100%;
+  min-height: 28px;
+  padding-right: calc(40px + var(--mja-disclosure-inset, 0px));
+  list-style: none;
+  cursor: pointer;
+}
+html details.mja-disclosure > summary.mja-disclosure-summary::marker {
+  content: "";
+}
+html details.mja-disclosure > summary.mja-disclosure-summary::-webkit-details-marker {
+  display: none;
+}
+/* Suppress legacy triangles and plus/minus pseudo-elements. */
+html details.mja-disclosure > summary.mja-disclosure-summary::before,
+html details.mja-disclosure > summary.mja-disclosure-summary::after {
+  content: none;
+  display: none;
+}
+html details.mja-disclosure > summary.mja-disclosure-summary > .mja-disclosure-indicator {
+  display: grid;
+  place-items: center;
+  position: absolute;
+  right: var(--mja-disclosure-inset, 0px);
+  top: 50%;
+  transform: translateY(-50%);
+  width: 28px;
+  height: 28px;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: #8f1116;
+  color: #fff;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 21px;
+  font-weight: 400;
+  line-height: 1;
+  letter-spacing: 0;
+  text-decoration: none;
+  pointer-events: none;
+}
+html details.mja-disclosure > summary.mja-disclosure-summary > .mja-disclosure-indicator::before {
+  content: "+";
+}
+html details.mja-disclosure[open] > summary.mja-disclosure-summary > .mja-disclosure-indicator::before {
+  content: "−";
+}
+html details.mja-disclosure > summary.mja-disclosure-summary:focus-visible {
+  outline: 2px solid #8f1116;
+  outline-offset: 3px;
+}
+/* Retain the existing text inset in already-padded disclosure rows. */
+html details.archive-disclosure.mja-disclosure {
+  --mja-disclosure-inset: 26px;
+}
+html details.auth-toggle.mja-disclosure {
+  --mja-disclosure-inset: 20px;
+}
+@media (max-width: 700px) {
+  html details.archive-disclosure.mja-disclosure {
+    --mja-disclosure-inset: 20px;
+  }
+}
