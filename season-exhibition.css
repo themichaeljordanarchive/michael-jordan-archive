@@ -397,3 +397,37 @@
 .season-exhibition-page .catalog-sale .catalog-card-heading { padding-bottom: 10px; }
 .season-exhibition-page .catalog-sale-links a { text-transform: uppercase; }
 .season-exhibition-page .catalog-sale-note { margin: 10px 0 0; color: #68615a; font: 12px/1.55 Arial, sans-serif; }
+
+/* Homepage-matched title accents and open research section boundaries. */
+.season-exhibition-page .catalog-identification h3::after {
+  content: "";
+  display: block;
+  width: clamp(48px, 6vw, 80px);
+  height: 1px;
+  margin: 16px 0 12px;
+  background: var(--accent);
+}
+.season-exhibition-page .catalog-identification .catalog-artifact-name {
+  margin-top: 0;
+}
+.season-exhibition-page .catalog-research-group {
+  min-width: 0;
+  padding-block: 16px;
+  border-block: 1px solid var(--line);
+}
+.season-exhibition-page .catalog-research-group .catalog-research {
+  padding-top: 0;
+}
+/* Documentation stays inside the research boundaries without doubled rules. */
+.season-exhibition-page .catalog-research-group > .catalog-documentation,
+.season-exhibition-page .catalog-research-group > .doc-collapse {
+  border-block: 0;
+}
+.season-exhibition-page .catalog-research-group > * + details {
+  margin-top: 12px;
+}
+@media (max-width: 700px) {
+  .season-exhibition-page .catalog-research-group {
+    padding-block: 14px;
+  }
+}
