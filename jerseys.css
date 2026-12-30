@@ -1,3 +1,4 @@
+/* Visual consistency: square content containers; interactive rounding and image geometry retained. */
 :root {
   --bg: #f5f3ef;
   --paper: #f8f6f2;
@@ -205,7 +206,7 @@ button {
 .auth-toggle {
   margin-top: 18px;
   border: 1px solid var(--line);
-  border-radius: 18px;
+  border-radius: 0;
   background: rgba(255, 255, 255, 0.92);
   box-shadow: 0 14px 36px rgba(0, 0, 0, 0.06);
   overflow: hidden;
@@ -262,7 +263,7 @@ button {
 
 .stat-card {
   border: 1px solid var(--line);
-  border-radius: 20px;
+  border-radius: 0;
   background: #ffffff;
   padding: 22px 22px 20px;
   box-shadow: 0 14px 36px rgba(0, 0, 0, 0.06);
@@ -375,7 +376,7 @@ button {
   flex-direction: column;
   min-height: auto;
   border: 1px solid rgba(17, 17, 17, 0.11);
-  border-radius: 26px;
+  border-radius: 0;
   overflow: hidden;
   background: rgba(255, 255, 255, 0.88);
   box-shadow: var(--shadow-card);
@@ -485,7 +486,7 @@ a.season-card:hover .season-card-image img {
   min-height: 54px;
   padding: 18px 20px;
   border: 1px solid rgba(17, 17, 17, 0.1);
-  border-radius: 16px;
+  border-radius: 0;
   background: rgba(255, 255, 255, 0.84);
   box-shadow: var(--shadow-soft);
   font-family: Arial, Helvetica, sans-serif;
@@ -668,7 +669,7 @@ a.season-card:hover .season-card-image img {
   }
 
   .season-card {
-    border-radius: 18px;
+    border-radius: 0;
   }
 
   .season-card-body {

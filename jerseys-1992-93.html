@@ -10,7 +10,7 @@
       name="description"
       content="Explore Michael Jordan’s 1992–93 Chicago Bulls jersey registry, with season-specific dating, garment details and documentation."
     />
-    <link rel="stylesheet" href="season-test.css" />
+    <link rel="stylesheet" href="season-test.css?visual=3" />
     <link
       rel="icon"
       type="image/png"
@@ -52,7 +52,7 @@
         margin-top: 18px;
         padding: 18px;
         border: 1px solid var(--line-color, #e5e0d8);
-        border-radius: 18px;
+        border-radius: 0;
         background: rgba(255, 255, 255, 0.94);
       }
 
@@ -193,10 +193,11 @@
   <link rel="stylesheet" href="footer-social.css" />
 <link rel="stylesheet" href="archive-header.css" />
 <link rel="stylesheet" href="index-return.css" />
-<link rel="stylesheet" href="archive-flow.css" />
-<link rel="stylesheet" href="season-exhibition.css?v=6" />
+<link rel="stylesheet" href="season-exhibition.css?v=6&visual=3" />
   <link rel="stylesheet" href="archive-disclosures.css?v=2" />
-</head>
+  <!-- Shared visual consistency; edit archive-flow.css. -->
+    <link rel="stylesheet" href="archive-flow.css?v=3&visual=3" />
+  </head>
 
   <body class="season-page s-9293 season-exhibition-page">
     <header class="site-header archive-page-header">
@@ -470,7 +471,7 @@
                     </div>
                   </dl>
                   <div class="catalog-sale-links">
-                    <a href="https://sports.ha.com/itm/basketball-collectibles/uniforms/1992-93-michael-jordan-game-worn-chicago-bulls-uniform-photo-matched-to-seventeen-games-and-10-18-1993-sports-illustrated/a/50077-81953.s?ic4=GalleryView-Thumbnail-071515" target="_blank" rel="noopener" class="external-ref">View Auction Listing →</a>
+                    <a href="https://sports.ha.com/itm/basketball-collectibles/uniforms/1992-93-michael-jordan-game-worn-chicago-bulls-uniform-photo-matched-to-seventeen-games-and-10-18-1993-sports-illustrated/a/50077-81953.s?ic4=GalleryView-Thumbnail-071515" target="_blank" rel="noopener" class="external-ref">View auction listing →</a>
                   </div>
                 </div>
               </section>
@@ -916,5 +917,6 @@
         revealItems.forEach((item) => item.classList.add("is-visible"));
       }
     </script>
+      <script src="registry-state.js?v=3"></script>
   </body>
 </html>

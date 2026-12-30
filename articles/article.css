@@ -1,3 +1,4 @@
+/* Visual consistency: square content containers; interactive rounding and image geometry retained. */
 :root {
   --article-max: 1180px;
   --article-text: 820px;
@@ -115,7 +116,7 @@
   margin: 0 auto;
   padding: 30px 32px 32px;
   border: 1px solid rgba(17, 17, 17, 0.08);
-  border-radius: 26px;
+  border-radius: 0;
   background: rgba(255, 255, 255, 0.84);
   box-shadow: var(--article-shadow-soft);
   backdrop-filter: blur(10px);
@@ -197,7 +198,7 @@
   height: 2px;
   margin: 28px 0 36px;
   background: rgba(143, 17, 22, 0.25);
-  border-radius: 2px;
+  border-radius: 0;
 }
 
 /* =========================================================
@@ -213,7 +214,7 @@
 .article-figure-center img {
   width: 100%;
   height: auto;
-  border-radius: 18px;
+  border-radius: 0;
   box-shadow: var(--article-shadow);
 }
 
@@ -267,7 +268,7 @@
 .article-figure img {
   width: 100%;
   height: auto;
-  border-radius: 18px;
+  border-radius: 0;
   box-shadow: var(--article-shadow);
 }
 
@@ -349,7 +350,7 @@
   min-height: 76vh;
   max-height: 860px;
   overflow: hidden;
-  border-radius: 12px;
+  border-radius: 0;
   border: 1px solid rgba(17, 17, 17, 0.08);
   box-shadow: 0 24px 60px rgba(0, 0, 0, 0.12);
 }
@@ -438,7 +439,7 @@
   .article-mid-hero {
     width: calc(100% + 32px);
     min-height: 460px;
-    border-radius: 10px;
+    border-radius: 0;
     margin-top: 64px;
     margin-bottom: 64px;
     margin-left: 50%;
@@ -560,7 +561,7 @@
 
   .article-intro-card {
     padding: 22px 20px 24px;
-    border-radius: 22px;
+    border-radius: 0;
   }
 
   .article-lead {

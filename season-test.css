@@ -1,3 +1,4 @@
+/* Visual consistency: square content containers; interactive rounding and image geometry retained. */
 :root {
   --bg: #f5f3ef;
   --surface: rgba(255, 255, 255, 0.84);
@@ -214,7 +215,7 @@ main {
 .hero-stat-card {
   padding: 20px 20px 22px;
   border: 1px solid var(--line);
-  border-radius: 22px;
+  border-radius: 0;
   background: var(--surface);
   box-shadow: var(--shadow-soft);
 }
@@ -254,7 +255,7 @@ main {
 .season-review-block {
   margin-top: 36px;
   border: 1px solid rgba(17, 17, 17, 0.1);
-  border-radius: 20px;
+  border-radius: 0;
   background: rgba(255, 255, 255, 0.82);
   box-shadow: var(--shadow-soft);
   overflow: hidden;
@@ -337,7 +338,7 @@ main {
 
 .population-summary-card {
   border: 1px solid rgba(17, 17, 17, 0.88);
-  border-radius: 28px;
+  border-radius: 0;
   background: rgba(255, 255, 255, 0.84);
   box-shadow: var(--shadow-soft);
   overflow: hidden;
@@ -432,7 +433,7 @@ main {
 
 .section-strip {
   margin-bottom: -6px;
-  border-radius: 18px;
+  border-radius: 0;
   overflow: hidden;
   position: relative;
   margin-bottom: 24px;
@@ -466,7 +467,7 @@ main {
   margin-bottom: 28px;
   padding: 20px 22px;
   border: 1px solid rgba(17, 17, 17, 0.1);
-  border-radius: 22px;
+  border-radius: 0;
   background: rgba(255, 255, 255, 0.78);
   box-shadow: var(--shadow-soft);
 }
@@ -499,7 +500,7 @@ main {
 .entry-card {
   margin-bottom: 26px;
   border: 1px solid rgba(17, 17, 17, 0.1);
-  border-radius: 28px;
+  border-radius: 0;
   background: #ffffff;
   box-shadow: var(--shadow-card);
   overflow: hidden;
@@ -773,7 +774,7 @@ main {
   display: flex;
   gap: 6px;
   padding: 6px 8px;
-  border-radius: 999px;
+  border-radius: 0;
   background: rgba(255, 255, 255, 0.75);
 }
 
@@ -803,7 +804,7 @@ main {
   margin-top: 18px;
   padding: 18px;
   border: 1px solid var(--line-color, #e5e0d8);
-  border-radius: 18px;
+  border-radius: 0;
   background: rgba(255, 255, 255, 0.94);
   display: grid;
   grid-template-columns: minmax(0, 1fr) auto;

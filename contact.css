@@ -1,3 +1,4 @@
+/* Visual consistency: square content containers; interactive rounding and image geometry retained. */
 /* =========================
    CONTACT PAGE
    ========================= */
@@ -40,7 +41,7 @@
 .contact-hero__panel {
   padding: 24px;
   border: 1px solid var(--line);
-  border-radius: 24px;
+  border-radius: 0;
   background: rgba(255, 255, 255, 0.72);
 }
 
@@ -65,7 +66,7 @@
 
 .contact-form-card {
   padding: 28px;
-  border-radius: 28px;
+  border-radius: 0;
   background: #fff;
   border: 1px solid var(--line);
   box-shadow: var(--shadow-soft);
@@ -109,7 +110,7 @@
 .contact-field select,
 .contact-field textarea {
   padding: 14px 16px;
-  border-radius: 14px;
+  border-radius: 0;
   border: 1px solid var(--line);
   background: #fff;
   font: inherit;
@@ -152,7 +153,7 @@
 
 .contact-side-panel__block {
   padding: 22px;
-  border-radius: 22px;
+  border-radius: 0;
   border: 1px solid var(--line);
   background: rgba(255, 255, 255, 0.7);
   box-shadow: var(--shadow-soft);

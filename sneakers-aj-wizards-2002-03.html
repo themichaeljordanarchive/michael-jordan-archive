@@ -9,8 +9,8 @@
       content="Explore Michael Jordan’s 2002–03 Washington Wizards sneaker registry, with documented Air Jordan models, game details and public sale records."
     />
 
-    <link rel="stylesheet" href="styles-test.css?v=1" />
-    <link rel="stylesheet" href="sneaker-models.css" />
+    <link rel="stylesheet" href="styles-test.css?v=1&visual=3" />
+    <link rel="stylesheet" href="sneaker-models.css?visual=3" />
 
     <link
       rel="icon"
@@ -40,9 +40,10 @@
 <link rel="stylesheet" href="archive-header.css" />
 <link rel="stylesheet" href="index-return.css" />
 <link rel="stylesheet" href="season-navigation.css" />
-<link rel="stylesheet" href="archive-flow.css" />
   <link rel="stylesheet" href="archive-disclosures.css?v=2" />
-</head>
+  <!-- Shared visual consistency; edit archive-flow.css. -->
+    <link rel="stylesheet" href="archive-flow.css?v=3&visual=3" />
+  </head>
 
   <body class="archive-model-page">
     <header class="site-header archive-page-header">
@@ -376,14 +377,14 @@
                   <li><strong>Auction House:</strong> Goldin Auctions</li>
                   <li><strong>Sale Date:</strong> May 08, 2016</li>
                   <li><strong>Lot #:</strong> 86</li>
-                  <li><strong>Sale Price:</strong> $9,600</li>
+                  <li><strong>Sale Price:</strong> <span class="sale-price-value">$9,600</span></li>
                 </ul>
 
                 <p class="record-link">
                   <a
                     href="https://goldin.co/item/2002-2003-michael-jordan-game-used-and-signed-grey-jordan-sneakers-udadf7bb?queryId=eyJxdWVyeUlkIjoiMDhhMjQ3MDIzNjNjZDMyZjZjMzYxODJjNjNmZjg0ZWQiLCJjYXJkSW5kZXgiOjAsImV2ZW50SW5kZXgiOiJsb3RzLXByb2QtaGlnaGVzdF9iaWRzX2Rlc2MifQ%3D%3D"
                   >
-                    View Sale Listing<span>→</span>
+                    View sale listing<span>→</span>
                   </a>
                 </p>
               </div>
@@ -534,14 +535,14 @@
                   <li><strong>Auction House:</strong> Sotheby's</li>
                   <li><strong>Sale Date:</strong> June 17, 2025</li>
                   <li><strong>Lot #:</strong> 10</li>
-                  <li><strong>Sale Price:</strong> $10,795</li>
+                  <li><strong>Sale Price:</strong> <span class="sale-price-value">$10,795</span></li>
                 </ul>
 
                 <p class="record-link">
                   <a
                     href="https://www.sothebys.com/en/buy/auction/2025/sneakers-2/michael-jordan-2002-2003-washington-wizards-game"
                   >
-                    View Sale Listing<span>→</span>
+                    View sale listing<span>→</span>
                   </a>
                 </p>
               </div>
@@ -691,28 +692,28 @@
                   <li><strong>Auction House:</strong> Goldin</li>
                   <li><strong>Sale Date:</strong> September 24, 2024</li>
                   <li><strong>Lot #:</strong> 58</li>
-                  <li><strong>Sale Price:</strong> $14,646</li>
+                  <li><strong>Sale Price:</strong> <span class="sale-price-value">$14,646</span></li>
                 </ul>
 
                 <p class="record-link">
                   <a
                     href="https://goldin.co/item/feb-14-2003-michael-jordan-game-used-photo-matched-signed-air-jordan-xff5m3?queryId=eyJxdWVyeUlkIjoiNjM0ZjlkM2EyZTU0Mzk4NmIzMjZkZTliNzNiYTc1ZjMiLCJjYXJkSW5kZXgiOjl9"
                   >
-                    View Sale Listing - 2024<span>→</span>
+                    View sale listing - 2024<span>→</span>
                   </a>
                 </p>
                 <p class="record-link">
                   <a
                     href="https://sports.ha.com/itm/basketball-collectibles/others/2002-03-michael-jordan-game-worn-and-signed-air-jordan-xviii-white-sport-royal-sneakers-with-ball-boy-letter-photo-matched-/a/50061-80533.s?ic4=GalleryView-Thumbnail-071515"
                   >
-                    View Sale Listing - 2023<span>→</span>
+                    View sale listing - 2023<span>→</span>
                   </a>
                 </p>
                 <p class="record-link">
                   <a
                     href="https://bid.greyflannelauctions.com/bids/bidplace?itemid=45773"
                   >
-                    View Sale Listing - 2021<span>→</span>
+                    View sale listing - 2021<span>→</span>
                   </a>
                 </p>
               </div>
@@ -827,6 +828,6 @@
 
       revealItems.forEach((item) => revealObserver.observe(item));
     </script>
-  <script src="registry-state.js?v=2"></script>
+  <script src="registry-state.js?v=3"></script>
 </body>
 </html>

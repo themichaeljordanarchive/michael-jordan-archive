@@ -113,3 +113,32 @@
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start, { once: true });
   else start();
 })();
+
+
+/* Passive artifact gallery position cues; native swipe, scroll and image links are retained. */
+(() => {
+  const start = () => {
+    document.querySelectorAll('.entry-image-media .carousel-track').forEach(track => {
+      const media = track.closest('.entry-image-media');
+      const dots = media.querySelector('.carousel-dots');
+      if (!dots) return;
+      const slides = Array.from(track.querySelectorAll('.carousel-slide'));
+      if (slides.length < 2) { dots.hidden = true; return; }
+      // Put the existing decorative cues beneath the media, outside any fixed image frame.
+      media.after(dots);
+      let pending = false;
+      const update = () => {
+        pending = false;
+        const position = Math.max(0, Math.round(track.scrollLeft / (track.clientWidth || 1)));
+        Array.from(dots.children).forEach((dot, index) => dot.classList.toggle('is-active', index === position));
+      };
+      track.addEventListener('scroll', () => {
+        if (!pending) { pending = true; requestAnimationFrame(update); }
+      }, { passive: true });
+      window.addEventListener('resize', update, { passive: true });
+      update();
+    });
+  };
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start, { once: true });
+  else start();
+})();

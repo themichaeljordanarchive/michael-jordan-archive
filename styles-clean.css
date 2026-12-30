@@ -1,3 +1,4 @@
+/* Visual consistency: square content containers; interactive rounding and image geometry retained. */
 /* LIVE-CSS-FINGERPRINT: 8888 */
 
 /* =========================================================
@@ -447,7 +448,7 @@ h5{
 .research-item{
   background: rgba(255,255,255,0.92);
   border: 1px solid rgba(0,0,0,0.09);
-  border-radius: var(--radius);
+  border-radius: 0;
   padding: 18px;
 }
 
@@ -462,7 +463,7 @@ h5{
   display: block;
   text-decoration: none;
   border: 1px solid rgba(0, 0, 0, 0.06);
-  border-radius: 4px;
+  border-radius: 0;
   padding: 26px 24px 24px;
   background: #f7f7f5;
   position: relative;
@@ -480,7 +481,7 @@ h5{
   top:18px;
   bottom:18px;
   width:2px;
-  border-radius:999px;
+  border-radius:0;
   background: rgba(157,15,15,0.55);
 }
 
@@ -1007,7 +1008,7 @@ h5{
   background-color: rgba(255,255,255,0.88);
   background-clip: padding-box;
   border: 1px solid rgba(0,0,0,0.05);
-  border-radius: 4px;
+  border-radius: 0;
   padding: 20px 22px;
   min-height: 161px;
   display: flex;
@@ -1269,7 +1270,7 @@ body.preseason-page h1{
 body.preseason-page .population-card{
   background: #ffffff;
   border: 1px solid rgba(0,0,0,0.10);
-  border-radius: 4px;
+  border-radius: 0;
   padding: 28px;
   margin-top: 18px;
 }
@@ -1305,7 +1306,7 @@ body.preseason-page .population-card table{
   border-collapse: collapse;
   table-layout: auto;
   background: #f7f7f5;
-  border-radius: 4px;
+  border-radius: 0;
   overflow: hidden;
 }
 
@@ -1402,7 +1403,7 @@ body.preseason-page .table-hint{
   padding: 12px 12px;
   background: #fff;
   border: 1px solid var(--rule);
-  border-radius: 4px;
+  border-radius: 0;
   font-size: 14px;
   color: var(--ink);
   outline: none;
@@ -1474,7 +1475,7 @@ body.preseason-page .table-hint{
 
 .season-card--detail{
   position: relative;
-  border-radius: 4px;
+  border-radius: 0;
   padding: 56px;
   background: #fcfbf9;
   border: 1px solid rgba(0,0,0,0.07);
@@ -1508,13 +1509,13 @@ body.preseason-page .table-hint{
   width: 100%;
   height: 3px;
   background: var(--accent-red);
-  border-radius: 2px;
+  border-radius: 0;
 }
 /* Population card (season pages) */
 .population-card{
   background: #f3f1ec;
   border: 1px solid rgba(0,0,0,0.12);
-  border-radius: 4px;
+  border-radius: 0;
   padding: 32px;
   margin-top: 18px;
 }
@@ -1547,7 +1548,7 @@ body.preseason-page .table-hint{
   border-collapse: collapse;
   table-layout: auto;
   background: #f7f7f5;
-  border-radius: 4px;
+  border-radius: 0;
   overflow: hidden;
 }
 
@@ -1692,7 +1693,7 @@ body.preseason-page .table-hint{
 .population-card{
   background: #f9f9f7;
   border: 1px solid rgba(0,0,0,0.08);
-  border-radius: 4px;
+  border-radius: 0;
   padding: 32px;
   margin-bottom: 24px;
   box-shadow: none;
@@ -2034,7 +2035,7 @@ body.preseason-page .table-hint{
 }
 
 .control-card{
-  border-radius: 6px;
+  border-radius: 0;
   padding: 16px 18px;
   border: 0.5px solid rgba(157,15,15,0.55);
 }
@@ -2045,7 +2046,7 @@ body.preseason-page .table-hint{
 .control-input{
   width: 100%;
   padding: 10px 14px;
-  border-radius: 6px;
+  border-radius: 0;
   border: 1px solid rgba(0,0,0,0.10);
   background: #fff;
   font-size: 15px;
@@ -2289,7 +2290,7 @@ season-index-heading{
 .registry-stamp{
   width: 92px;
   border: 1px solid rgba(157,15,15,0.35);
-  border-radius: 4px;
+  border-radius: 0;
   padding: 8px 10px;
   text-align: center;
   background: rgba(255, 255, 255, 0.833);
@@ -2394,7 +2395,7 @@ season-index-heading{
   margin: 18px 0 26px;
   padding: 18px 18px;
   border: 1px solid rgba(0,0,0,0.08);
-  border-radius: none;
+  border-radius: 0;
   background: rgba(255,255,255,0.92);
   max-width: 720px;
 }
@@ -2470,7 +2471,7 @@ season-index-heading{
 .research-item{
   position: relative;
   border: 1px solid rgba(0,0,0,0.08);
-  border-radius: none;
+  border-radius: 0;
   background: rgba(255,255,255,0.92);
   padding: 18px 18px 16px;
   transition: border-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
@@ -2486,7 +2487,7 @@ season-index-heading{
   bottom:14px;
   width:3px;
   background: rgba(157,15,15,0.45);
-  border-radius: 2px;
+  border-radius: 0;
 }
 
 /* typography inside */
@@ -2532,7 +2533,7 @@ season-index-heading{
   right:14px;
   width:10px;
   height:10px;
-  border-radius:50%;
+  border-radius:0;
   background:#2e7d32; /* green */
 }
 
@@ -2543,7 +2544,7 @@ season-index-heading{
   right:14px;
   width:10px;
   height:10px;
-  border-radius:50%;
+  border-radius:0;
   background:#9d0f0f; /* red */
 }
 .casefile-back{
@@ -3549,7 +3550,7 @@ body.season-page .population-card td:first-child{
 }
 #date-search .season-card{
   padding: 12px 16px;
-  border-radius: 6;
+  border-radius: 0;
 }
 
 #dateInput{
@@ -3578,7 +3579,7 @@ body.season-page .population-card td:first-child{
 
 #date-search .season-card{
   padding: 10px 18px;   /* thinner */
-  border-radius: 6;  /* more square */
+  border-radius: 0;  /* more square */
 }
 /* TEMP TEST: reset evidence grid placement on mobile */
 .evidence-grid > .evidence-left,

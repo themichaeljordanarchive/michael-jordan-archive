@@ -10,7 +10,7 @@
       name="description"
       content="Explore Michael Jordan’s 1988–89 Chicago Bulls jersey registry, with season-specific dating, garment details and documentation."
     />
-    <link rel="stylesheet" href="season-test.css" />
+    <link rel="stylesheet" href="season-test.css?visual=3" />
     <link
       rel="icon"
       type="image/png"
@@ -39,9 +39,11 @@
   <link rel="stylesheet" href="footer-social.css" />
 <link rel="stylesheet" href="archive-header.css" />
 <link rel="stylesheet" href="index-return.css" />
-<link rel="stylesheet" href="season-exhibition.css?v=6" />
+<link rel="stylesheet" href="season-exhibition.css?v=6&visual=3" />
   <link rel="stylesheet" href="archive-disclosures.css?v=2" />
-</head>
+  <!-- Shared visual consistency; edit archive-flow.css. -->
+    <link rel="stylesheet" href="archive-flow.css?v=3&visual=3" />
+  </head>
 
   <body class="season-page s-8889 season-exhibition-page">
     <header class="site-header archive-page-header">
@@ -335,7 +337,7 @@
                     </div>
                   </dl>
                   <div class="catalog-sale-links">
-                    <a href="https://www.sothebys.com/en/buy/auction/2024/colossal-the-ultimate-jordan-collection/michael-jordan-1988-1989-chicago-bulls-game-worn" target="_blank" rel="noopener" class="external-ref">View Auction Listing →</a>
+                    <a href="https://www.sothebys.com/en/buy/auction/2024/colossal-the-ultimate-jordan-collection/michael-jordan-1988-1989-chicago-bulls-game-worn" target="_blank" rel="noopener" class="external-ref">View auction listing →</a>
                   </div>
                 </div>
               </section>
@@ -543,5 +545,6 @@
         revealItems.forEach((item) => item.classList.add("is-visible"));
       }
     </script>
+      <script src="registry-state.js?v=3"></script>
   </body>
 </html>

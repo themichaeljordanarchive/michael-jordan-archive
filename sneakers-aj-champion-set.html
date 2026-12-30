@@ -9,8 +9,8 @@
       content="Explore Michael Jordan’s six championship-game shoes from 1991–98, with documented examples, photographic research and public auction history."
     />
 
-    <link rel="stylesheet" href="styles-test.css?v=1" />
-    <link rel="stylesheet" href="sneaker-models.css" />
+    <link rel="stylesheet" href="styles-test.css?v=1&visual=3" />
+    <link rel="stylesheet" href="sneaker-models.css?visual=3" />
 
     <link
       rel="icon"
@@ -40,9 +40,10 @@
 <link rel="stylesheet" href="archive-header.css" />
 <link rel="stylesheet" href="index-return.css" />
 <link rel="stylesheet" href="season-navigation.css" />
-<link rel="stylesheet" href="archive-flow.css" />
   <link rel="stylesheet" href="archive-disclosures.css?v=2" />
-</head>
+  <!-- Shared visual consistency; edit archive-flow.css. -->
+    <link rel="stylesheet" href="archive-flow.css?v=3&visual=3" />
+  </head>
 
   <body class="archive-model-page">
     <header class="site-header archive-page-header">
@@ -368,14 +369,14 @@
                   <li><strong>Auction House:</strong> Sotheby's</li>
                   <li><strong>Sale Date:</strong> February 02, 2024</li>
                   <li><strong>Lot #:</strong> 1</li>
-                  <li><strong>Sale Price:</strong> $8,032,800</li>
+                  <li><strong>Sale Price:</strong> <span class="sale-price-value">$8,032,800</span></li>
                 </ul>
 
                 <p class="record-link">
                   <a
                     href="https://www.sothebys.com/en/buy/auction/2024/the-one/a-set-of-6-michael-jordan-championship-clinching"
                   >
-                    View Sale Listing <span>→</span>
+                    View sale listing <span>→</span>
                   </a>
                 </p>
               </div>
@@ -506,6 +507,6 @@
 
       revealItems.forEach((item) => revealObserver.observe(item));
     </script>
-  <script src="registry-state.js?v=2"></script>
+  <script src="registry-state.js?v=3"></script>
 </body>
 </html>

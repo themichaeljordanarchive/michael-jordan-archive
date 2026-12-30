@@ -1,3 +1,4 @@
+/* Visual consistency: square content containers; interactive rounding and image geometry retained. */
 :root {
   --bg: #f5f3ef;
   --paper: #f8f6f2;
@@ -333,7 +334,7 @@ button {
   width: min(100%, 460px);
   padding: 20px 22px;
   border: 1px solid rgba(255, 255, 255, 0.16);
-  border-radius: 22px;
+  border-radius: 0;
   background: rgba(255, 255, 255, 0.08);
   backdrop-filter: blur(18px);
   -webkit-backdrop-filter: blur(18px);
@@ -491,7 +492,7 @@ main {
 .stat-card {
   padding: 22px 22px 24px;
   border: 1px solid var(--line);
-  border-radius: 20px;
+  border-radius: 0;
   background: rgba(255, 255, 255, 0.82);
   box-shadow: 0 10px 30px rgba(0, 0, 0, 0.06);
 }
@@ -529,7 +530,7 @@ main {
 .story-sticky-inner {
   padding: 28px 28px 32px;
   border: 1px solid var(--line);
-  border-radius: 26px;
+  border-radius: 0;
   background: linear-gradient(
     to bottom,
     rgba(255, 255, 255, 0.82),
@@ -555,7 +556,7 @@ main {
 .story-step {
   padding: 24px 24px 28px;
   border: 1px solid var(--line);
-  border-radius: 24px;
+  border-radius: 0;
   background: rgba(255, 255, 255, 0.72);
   box-shadow: var(--shadow-soft);
 }
@@ -607,7 +608,7 @@ main {
   transform: translateX(-50%);
   width: min(94vw, 1680px);
   height: 340px;
-  border-radius: 34px;
+  border-radius: 0;
   background: linear-gradient(
     to right,
     rgba(17, 17, 17, 0.05),
@@ -644,7 +645,7 @@ main {
   flex-direction: column;
   min-height: 480px;
   border: 1px solid rgba(17, 17, 17, 0.14);
-  border-radius: 26px;
+  border-radius: 0;
   overflow: hidden;
   background: rgba(255, 255, 255, 0.92);
   box-shadow: var(--shadow-card);
@@ -729,12 +730,12 @@ main {
   width: 62%;
   height: 62%;
   border: 1px solid rgba(17, 17, 17, 0.1);
-  border-radius: 30px;
+  border-radius: 0;
   pointer-events: none;
 }
 
 .authority-image img {
-  border-radius: 28px;
+  border-radius: 0;
   box-shadow: var(--shadow-card);
   aspect-ratio: 1 / 1.08;
   object-fit: cover;
@@ -786,7 +787,7 @@ main {
   min-height: 100%;
   padding: 0 0 28px;
   border: 1px solid rgba(17, 17, 17, 0.1);
-  border-radius: 26px;
+  border-radius: 0;
   overflow: hidden;
   background: rgba(255, 255, 255, 0.82);
   box-shadow: var(--shadow-soft);
@@ -900,7 +901,7 @@ main {
   margin: 34px 0 22px;
   padding: clamp(22px, 4vw, 34px);
   border: 1px solid rgba(143, 17, 22, 0.22);
-  border-radius: 28px;
+  border-radius: 0;
   background:
     radial-gradient(circle at 16% 0%, rgba(143, 17, 22, 0.11), transparent 34%),
     linear-gradient(
@@ -917,7 +918,7 @@ main {
   position: absolute;
   inset: 14px;
   border: 1px solid rgba(17, 17, 17, 0.07);
-  border-radius: 20px;
+  border-radius: 0;
   pointer-events: none;
 }
 
@@ -1011,7 +1012,7 @@ main {
   position: relative;
   padding: 16px;
   border: 1px solid rgba(17, 17, 17, 0.1);
-  border-radius: 22px;
+  border-radius: 0;
   background: rgba(248, 246, 242, 0.72);
   box-shadow: 0 22px 48px rgba(0, 0, 0, 0.12);
   transform: none;
@@ -1028,7 +1029,7 @@ main {
 .method-framework-feature__thumb img {
   width: 100%;
   height: auto;
-  border-radius: 14px;
+  border-radius: 0;
   border: 1px solid rgba(17, 17, 17, 0.1);
 }
 
@@ -1245,7 +1246,7 @@ main {
   .hero-caption-panel {
     width: 100%;
     padding: 14px 16px;
-    border-radius: 16px;
+    border-radius: 0;
   }
 
   .hero-caption-title {
@@ -1289,7 +1290,7 @@ main {
   .archive-rail-band {
     top: 150px;
     height: 250px;
-    border-radius: 28px;
+    border-radius: 0;
   }
 
   .archive-rail-band {
@@ -1299,7 +1300,7 @@ main {
   .rail-shell {
     background: rgba(255, 255, 255, 0.72);
     border: 1px solid rgba(17, 17, 17, 0.06);
-    border-radius: 24px;
+    border-radius: 0;
     padding: 18px 18px 20px;
   }
 
@@ -1316,7 +1317,7 @@ main {
   }
   .archive-card {
     min-height: 430px;
-    border-radius: 22px;
+    border-radius: 0;
   }
 
   .archive-card-body {
@@ -1419,7 +1420,7 @@ main {
 .method-hero__panel {
   padding: 24px 24px 26px;
   border: 1px solid var(--line);
-  border-radius: 24px;
+  border-radius: 0;
   background: rgba(255, 255, 255, 0.72);
   box-shadow: var(--shadow-soft);
 }
@@ -1540,7 +1541,7 @@ main {
 .method-side__inner {
   padding: 24px 22px 24px;
   border: 1px solid var(--line);
-  border-radius: 24px;
+  border-radius: 0;
   background: linear-gradient(
     to bottom,
     rgba(255, 255, 255, 0.82),
@@ -1644,7 +1645,7 @@ main {
 .method-card {
   padding: 24px 24px 28px;
   border: 1px solid var(--line);
-  border-radius: 24px;
+  border-radius: 0;
   background: rgba(255, 255, 255, 0.8);
   box-shadow: var(--shadow-soft);
 }
@@ -1742,7 +1743,7 @@ main {
 .service-hero__panel {
   padding: 24px 24px 26px;
   border: 1px solid var(--line);
-  border-radius: 24px;
+  border-radius: 0;
   background: rgba(255, 255, 255, 0.72);
   box-shadow: var(--shadow-soft);
 }
@@ -1818,7 +1819,7 @@ main {
   flex-direction: column;
   min-height: 100%;
   border: 1px solid rgba(17, 17, 17, 0.12);
-  border-radius: 26px;
+  border-radius: 0;
   overflow: hidden;
   background: rgba(255, 255, 255, 0.9);
   box-shadow: var(--shadow-card);
@@ -1916,7 +1917,7 @@ main {
   max-width: 760px;
   padding: 28px 28px 32px;
   border: 1px solid var(--line);
-  border-radius: 26px;
+  border-radius: 0;
   background: linear-gradient(
     to bottom,
     rgba(255, 255, 255, 0.82),

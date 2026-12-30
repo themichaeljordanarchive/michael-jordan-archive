@@ -10,7 +10,7 @@
       name="description"
       content="Explore Michael Jordan’s 1986–87 Chicago Bulls jersey registry, with season-specific dating, garment details and documentation."
     />
-    <link rel="stylesheet" href="season-test.css" />
+    <link rel="stylesheet" href="season-test.css?visual=3" />
     <link
       rel="icon"
       type="image/png"
@@ -53,7 +53,7 @@
         margin-top: 18px;
         padding: 18px;
         border: 1px solid var(--line-color, #e5e0d8);
-        border-radius: 18px;
+        border-radius: 0;
         background: rgba(255, 255, 255, 0.94);
       }
 
@@ -194,10 +194,11 @@
   <link rel="stylesheet" href="footer-social.css" />
 <link rel="stylesheet" href="archive-header.css" />
 <link rel="stylesheet" href="index-return.css" />
-<link rel="stylesheet" href="archive-flow.css" />
-<link rel="stylesheet" href="season-exhibition.css?v=5" />
+<link rel="stylesheet" href="season-exhibition.css?v=5&visual=3" />
   <link rel="stylesheet" href="archive-disclosures.css?v=2" />
-</head>
+  <!-- Shared visual consistency; edit archive-flow.css. -->
+    <link rel="stylesheet" href="archive-flow.css?v=3&visual=3" />
+  </head>
 
   <body class="season-page s-8687 season-exhibition-page">
     <header class="site-header archive-page-header">
@@ -424,7 +425,7 @@
                     </div>
                   </dl>
                   <div class="catalog-sale-links">
-                    <a href="https://sports.ha.com/itm/basketball-collectibles/uniforms/1986-87-michael-jordan-game-worn-chicago-bulls-uniform-definitively-photo-matched-to-five-games-including-56-points-vs-philadelphia-on-3-24/a/50034-53324.s?ic4=GalleryView-Thumbnail-071515" class="external-ref" target="_blank" rel="noopener">View Auction Listing →</a>
+                    <a href="https://sports.ha.com/itm/basketball-collectibles/uniforms/1986-87-michael-jordan-game-worn-chicago-bulls-uniform-definitively-photo-matched-to-five-games-including-56-points-vs-philadelphia-on-3-24/a/50034-53324.s?ic4=GalleryView-Thumbnail-071515" class="external-ref" target="_blank" rel="noopener">View auction listing →</a>
                   </div>
                 </div>
               </section>
@@ -595,7 +596,7 @@
                     </div>
                   </dl>
                   <div class="catalog-sale-links">
-                    <a href="https://sports.ha.com/itm/basketball-collectibles/uniforms/1987-88-michael-jordan-game-worn-uniform-the-1987-1988-season-was-a-defining-one-for-michael-jordan-his-first-three-years-in-the-league/a/704-19225.s?ic4=GalleryView-Thumbnail-071515" class="external-ref" target="_blank" rel="noopener">View Auction Listing →</a>
+                    <a href="https://sports.ha.com/itm/basketball-collectibles/uniforms/1987-88-michael-jordan-game-worn-uniform-the-1987-1988-season-was-a-defining-one-for-michael-jordan-his-first-three-years-in-the-league/a/704-19225.s?ic4=GalleryView-Thumbnail-071515" class="external-ref" target="_blank" rel="noopener">View auction listing →</a>
                   </div>
                 </div>
                 <div class="catalog-transaction">
@@ -615,7 +616,7 @@
                     </div>
                   </dl>
                   <div class="catalog-sale-links">
-                    <a href="https://sports.ha.com/itm/basketball-collectibles/uniforms/1987-88-michael-jordan-game-worn-uniform-the-1987-1988-season-was-a-defining-one-for-michael-jordan-his-first-three-years-in-the-league/a/702-19172.s?ic4=GalleryView-Thumbnail-071515" class="external-ref" target="_blank" rel="noopener">View Auction Listing →</a>
+                    <a href="https://sports.ha.com/itm/basketball-collectibles/uniforms/1987-88-michael-jordan-game-worn-uniform-the-1987-1988-season-was-a-defining-one-for-michael-jordan-his-first-three-years-in-the-league/a/702-19172.s?ic4=GalleryView-Thumbnail-071515" class="external-ref" target="_blank" rel="noopener">View auction listing →</a>
                   </div>
                 </div>
               </section>
@@ -760,5 +761,6 @@
         revealItems.forEach((item) => item.classList.add("is-visible"));
       }
     </script>
+      <script src="registry-state.js?v=3"></script>
   </body>
 </html>

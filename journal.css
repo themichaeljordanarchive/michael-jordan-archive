@@ -1,3 +1,4 @@
+/* Visual consistency: square content containers; interactive rounding and image geometry retained. */
 :root {
   --journal-max: 1240px;
   --journal-line: rgba(17, 17, 17, 0.1);
@@ -105,7 +106,7 @@
   margin: 0 auto;
   padding: 28px 30px 30px;
   border: 1px solid rgba(17, 17, 17, 0.08);
-  border-radius: 26px;
+  border-radius: 0;
   background: rgba(255, 255, 255, 0.84);
   box-shadow: var(--journal-shadow-soft);
   backdrop-filter: blur(10px);
@@ -152,7 +153,7 @@
 ========================================================= */
 
 .feature-card {
-  border-radius: 28px;
+  border-radius: 0;
   background: rgba(255, 255, 255, 0.75);
   border: 1px solid var(--line);
   box-shadow: var(--shadow-soft);
@@ -176,7 +177,7 @@
 .feature-media {
   min-height: 420px;
   overflow: hidden;
-  border-radius: 22px;
+  border-radius: 0;
   background: #e9e4dc;
 }
 
@@ -326,7 +327,7 @@
   flex-direction: column;
   width: 100%;
   border: 1px solid var(--journal-line);
-  border-radius: 26px;
+  border-radius: 0;
   overflow: hidden;
   background: rgba(255, 255, 255, 0.82);
   box-shadow: var(--journal-shadow-soft);
@@ -400,7 +401,7 @@
 
   .feature-media {
     min-height: 320px;
-    border-radius: 18px;
+    border-radius: 0;
   }
 
   .feature-copy {
@@ -428,7 +429,7 @@
 
   .feature-media {
     min-height: 260px;
-    border-radius: 16px;
+    border-radius: 0;
   }
 
   .feature-meta {
@@ -476,7 +477,7 @@
 
   .journal-intro-card {
     padding: 22px 20px 24px;
-    border-radius: 22px;
+    border-radius: 0;
   }
 
   .journal-lead {
@@ -518,7 +519,7 @@
 
   .feature-card {
     border: 1px solid var(--journal-line);
-    border-radius: 22px;
+    border-radius: 0;
     background: rgba(255, 255, 255, 0.76);
     box-shadow: 0 14px 34px rgba(17, 17, 17, 0.06);
     overflow: hidden;

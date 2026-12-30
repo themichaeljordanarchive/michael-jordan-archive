@@ -1,3 +1,4 @@
+/* Visual consistency: square content containers; interactive rounding and image geometry retained. */
 :root{
   --cf-max: 1120px;
   --cf-text: 780px;
@@ -92,7 +93,7 @@
 
 .cf-meta-card{
   border: 1px solid var(--cf-line);
-  border-radius: 24px;
+  border-radius: 0;
   background: var(--cf-surface);
   box-shadow: var(--cf-shadow);
   overflow: hidden;
@@ -183,7 +184,7 @@
 
 .cf-evidence-frame{
   border: 1px solid var(--cf-line);
-  border-radius: 22px;
+  border-radius: 0;
   background: var(--cf-surface-soft);
   box-shadow: var(--cf-shadow);
   overflow: hidden;
@@ -322,7 +323,7 @@
   }
 
   .cf-meta-card{
-    border-radius: 20px;
+    border-radius: 0;
   }
 
   .cf-meta-row{
@@ -346,7 +347,7 @@
   }
 
   .cf-evidence-frame{
-    border-radius: 18px;
+    border-radius: 0;
   }
 
   .cf-body{

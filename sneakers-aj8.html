@@ -9,9 +9,9 @@
       content="Explore Michael Jordan’s 1992–93 Air Jordan VIII registry, with documented pairs, production details, photo-match research and public auction history."
     />
 
-    <link rel="stylesheet" href="styles-test.css?v=1" />
-    <link rel="stylesheet" href="sneaker-models.css" />
-    <link rel="stylesheet" href="ownership-forms.css" />
+    <link rel="stylesheet" href="styles-test.css?v=1&visual=3" />
+    <link rel="stylesheet" href="sneaker-models.css?visual=3" />
+    <link rel="stylesheet" href="ownership-forms.css?visual=3" />
 
     <link
       rel="icon"
@@ -41,9 +41,10 @@
 <link rel="stylesheet" href="archive-header.css" />
 <link rel="stylesheet" href="index-return.css" />
 <link rel="stylesheet" href="season-navigation.css" />
-<link rel="stylesheet" href="archive-flow.css" />
   <link rel="stylesheet" href="archive-disclosures.css?v=2" />
-</head>
+  <!-- Shared visual consistency; edit archive-flow.css. -->
+    <link rel="stylesheet" href="archive-flow.css?v=3&visual=3" />
+  </head>
 
   <body class="archive-model-page">
     <header class="site-header archive-page-header">
@@ -372,24 +373,24 @@
                   <li><strong>Auction House:</strong>Infinite Auctions</li>
                   <li><strong>Sale Date:</strong> November 22, 2025</li>
                   <li><strong>Lot #:</strong> 11</li>
-                  <li><strong>Sale Price:</strong> $21,248</li>
+                  <li><strong>Sale Price:</strong> <span class="sale-price-value">$21,248</span></li>
                 </ul>
 
                 <p class="record-link">
                   <a
                     href="https://www.infiniteauctions.com/LotDetail.aspx?inventoryid=2525"
                   >
-                    View Sale Listing - 2025<span>→</span>
+                    View sale listing - 2025<span>→</span>
                   </a>
                   <a
                     href="https://www.sothebys.com/en/buy/auction/2025/sneakers/michael-jordan-signed-1992-1993-nike-air-jordan"
                   >
-                    View Sale Listing - 2024<span>→</span>
+                    View sale listing - 2024<span>→</span>
                   </a>
                   <a
                     href="https://hugginsandscott.com/auction/2015/November/1354/michael-jordan-april-22-1993-signed-game-worn-shoes-from-his-last-ever-regular-season-game-at-chicago-stadium"
                   >
-                    View Sale Listing - 2015<span>→</span>
+                    View sale listing - 2015<span>→</span>
                   </a>
                 </p>
               </div>
@@ -577,24 +578,24 @@
                   <li><strong>Auction House:</strong>PWCC Market Place</li>
                   <li><strong>Sale Date:</strong> February 18, 2023</li>
                   <li><strong>Lot #:</strong> 2</li>
-                  <li><strong>Sale Price:</strong> $192,000</li>
+                  <li><strong>Sale Price:</strong> <span class="sale-price-value">$192,000</span></li>
                 </ul>
 
                 <p class="record-link">
                   <a
                     href="https://www.fanaticscollect.com/premier/3f953120-9870-11ed-b012-0a58a9feac02"
                   >
-                    View Sale Listing - 2023<span>→</span>
+                    View sale listing - 2023<span>→</span>
                   </a>
                   <a
                     href="https://sports.ha.com/itm/basketball-collectibles/others/1993-michael-jordan-eastern-conference-finals-game-four-worn-and-signed-air-jordan-viii-sneakers-photo-matched-/a/50045-80106.s?ic4=GalleryView-Thumbnail-071515"
                   >
-                    View Sale Listing - 2021<span>→</span>
+                    View sale listing - 2021<span>→</span>
                   </a>
                   <a
                     href="https://sports.ha.com/itm/basketball-collectibles/others/1993-michael-jordan-nba-eastern-conference-finals-worn-and-signed-air-jordan-viii-playoffs-sneakers-from-the-robert-c/a/50031-59627.s?ic4=GalleryView-Thumbnail-071515"
                   >
-                    View Sale Listing - 2020<span>→</span>
+                    View sale listing - 2020<span>→</span>
                   </a>
                 </p>
               </div>
@@ -787,14 +788,14 @@
                   <li><strong>Auction House:</strong>Grey Flannel Auctions</li>
                   <li><strong>Sale Date:</strong> June 14, 2026</li>
                   <li><strong>Lot #:</strong> 4</li>
-                  <li><strong>Sale Price:</strong> $27,318.00</li>
+                  <li><strong>Sale Price:</strong> <span class="sale-price-value">$27,318.00</span></li>
                 </ul>
 
                 <p class="record-link">
                   <a
                     href="https://bid.greyflannelauctions.com/bids/bidplace?itemid=58280"
                   >
-                    View Sale Listing<span>→</span>
+                    View sale listing<span>→</span>
                   </a>
                 </p>
               </div>
@@ -986,14 +987,14 @@
                   <li><strong>Auction House:</strong>Weiss Auctions</li>
                   <li><strong>Sale Date:</strong> May 28, 2026</li>
                   <li><strong>Lot #:</strong> 100</li>
-                  <li><strong>Sale Price:</strong> $436,600</li>
+                  <li><strong>Sale Price:</strong> <span class="sale-price-value">$436,600</span></li>
                 </ul>
 
                 <p class="record-link">
                   <a
                     href="https://weiss.auction/auctions/1832891/lots/50799729"
                   >
-                    View Sale Listing<span>→</span>
+                    View sale listing<span>→</span>
                   </a>
                 </p>
               </div>
@@ -1185,7 +1186,7 @@
                 <ul class="record-list">
                   <li><strong>Auction:</strong>Ebay</li>
                   <li><strong>Sale Date:</strong> September 13, 2023</li>
-                  <li><strong>Sale Price:</strong> $7,800</li>
+                  <li><strong>Sale Price:</strong> <span class="sale-price-value">$7,800</span></li>
                 </ul>
               </div>
 
@@ -1336,6 +1337,6 @@
 
       revealItems.forEach((item) => revealObserver.observe(item));
     </script>
-  <script src="registry-state.js?v=2"></script>
+  <script src="registry-state.js?v=3"></script>
 </body>
 </html>

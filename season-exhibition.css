@@ -1,3 +1,4 @@
+/* Visual consistency: square content containers; interactive rounding and image geometry retained. */
 /*
  * Revised season exhibition pages only.
  * Content, research, dates and transactions remain in each season HTML file.
@@ -32,7 +33,7 @@
   min-width: 0;
   padding: 17px 18px;
   border: 1px solid rgba(17,17,17,.1);
-  border-radius: 13px;
+  border-radius: 0;
   background: rgba(255,255,255,.8);
 }
 .season-exhibition-page .catalog-card-heading {
@@ -126,7 +127,7 @@
 .season-exhibition-page .catalog-visual { grid-area: visual; }
 .season-exhibition-page .catalog-details { grid-area: details; display: grid; min-width: 0; }
 .season-exhibition-page .entry-image { min-width: 0; padding: 0; border: 0; background: none; }
-.season-exhibition-page .entry-image-media { height: auto; padding: 0; border-radius: 12px; overflow: hidden; }
+.season-exhibition-page .entry-image-media { height: auto; padding: 0; border-radius: 0; overflow: hidden; }
 .season-exhibition-page .entry-image img { width: 100%; height: auto; max-height: none; object-fit: contain; }
 .season-exhibition-page .entry-caption { padding: 10px 0 0; background: none; box-shadow: none; font: 12px/1.6 Arial, sans-serif; }
 .season-exhibition-page .catalog-classification { font: 12px/1.65 Arial, sans-serif; color: #68615a; }
@@ -319,7 +320,7 @@
   margin: 0;
   padding: 24px;
   border: 1px solid rgba(17,17,17,.11);
-  border-radius: 12px;
+  border-radius: 0;
   background: rgba(255,255,255,.45);
   scroll-margin-top: 110px;
 }
@@ -490,7 +491,7 @@
   margin: 0;
   padding: 12px 14px;
   border: 1px solid var(--line);
-  border-radius: 12px;
+  border-radius: 0;
   background: var(--surface);
 }
 .registry-refinements .registry-note-section {

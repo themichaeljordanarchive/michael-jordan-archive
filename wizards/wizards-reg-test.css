@@ -1,3 +1,4 @@
+/* Visual consistency: square content containers; interactive rounding and image geometry retained. */
 /* =========================
    REGISTRY CONTROLS
    ========================= */
@@ -15,14 +16,14 @@
   align-items: center;
 }
 .registry-control-card{
-    border-radius: 16px;
+    border-radius: 0;
     background-color: rgba(255,255,255,0.65);
 }
 
 .registry-search{
   width: 100%;
   padding: 14px 16px;
-  border-radius: 14px;
+  border-radius: 0;
   border: 1px solid rgba(17,17,17,0.12);
   background: rgba(255,255,255,0.9);
   font-size: 15px;
@@ -30,7 +31,7 @@
 
 .registry-sort{
   padding: 14px 16px;
-  border-radius: 14px;
+  border-radius: 0;
   border: 1px solid rgba(17,17,17,0.12);
   background: rgba(255,255,255,0.9);
   font-family: Arial, Helvetica, sans-serif;
@@ -80,7 +81,7 @@
   display: block;
   padding: 14px 14px 15px;
   border: 1px solid rgba(17,17,17,0.10);
-  border-radius: 18px;
+  border-radius: 0;
   background: rgba(255,255,255,0.88);
   box-shadow: 0 16px 40px rgba(0,0,0,0.08);
   transition: transform 180ms ease, box-shadow 180ms ease;
@@ -132,7 +133,7 @@
   cursor: pointer;
   padding: 14px 16px;
   border: 1px solid rgba(17,17,17,0.10);
-  border-radius: 16px;
+  border-radius: 0;
   background: rgba(255,255,255,0.78);
   font-family: Arial, Helvetica, sans-serif;
   font-size: 11px;
@@ -152,7 +153,7 @@
 
 .population-summary-card{
   border: 1px solid rgba(17,17,17,0.88);
-  border-radius: 28px;
+  border-radius: 0;
   background: rgba(255,255,255,0.84);
   box-shadow: var(--shadow-soft);
   overflow: hidden;

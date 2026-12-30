@@ -1,3 +1,4 @@
+/* Visual consistency: square content containers; interactive rounding and image geometry retained. */
 /* Individual 1997–98 Bulls and Washington Wizards artifacts only. */
 .jersey-detail-page .jersey-catalog {
   display: grid;
@@ -54,7 +55,7 @@
   width: min(340px, calc(100vw - 40px));
   padding: 16px;
   border: 1px solid rgba(17,17,17,.12);
-  border-radius: 10px;
+  border-radius: 0;
   background: #fffdf9;
   box-shadow: 0 12px 30px rgba(0,0,0,.1);
 }
@@ -66,13 +67,13 @@
   height: auto;
   max-width: 100%;
   object-fit: contain;
-  border-radius: 12px;
+  border-radius: 0;
 }
 .jersey-detail-page .catalog-photo figcaption { margin-top: 10px; font: 12px/1.6 Arial, Helvetica, sans-serif; color: #68615a; }
 .jersey-detail-page .catalog-card {
   padding: 17px 18px;
   border: 1px solid rgba(17,17,17,.1);
-  border-radius: 13px;
+  border-radius: 0;
   background: rgba(255,255,255,.8);
   min-width: 0;
 }
@@ -156,7 +157,7 @@
   display: block;
   margin: 0;
   padding: 16px;
-  border-radius: 13px;
+  border-radius: 0;
 }
 .jersey-detail-page .catalog-details .ownership-actions {
   display: flex;
