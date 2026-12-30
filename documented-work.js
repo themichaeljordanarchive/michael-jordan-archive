@@ -85,6 +85,34 @@
         show(index + (event.key === "ArrowRight" ? 1 : -1), true);
       }
     });
+    // Mobile carousel swipe: preserve vertical page scrolling and desktop behavior.
+    const mobileCarousel = window.matchMedia("(max-width: 800px)");
+    const slideArea = carousel.querySelector(".dw-slides");
+    let touchStart = null;
+    let suppressLinkUntil = 0;
+    slideArea.addEventListener("touchstart", (event) => {
+      if (!mobileCarousel.matches || event.touches.length !== 1) {
+        touchStart = null;
+        return;
+      }
+      touchStart = { x: event.touches[0].clientX, y: event.touches[0].clientY };
+    }, { passive: true });
+    slideArea.addEventListener("touchend", (event) => {
+      if (!touchStart || !mobileCarousel.matches || !event.changedTouches.length) return;
+      const deltaX = event.changedTouches[0].clientX - touchStart.x;
+      const deltaY = event.changedTouches[0].clientY - touchStart.y;
+      touchStart = null;
+      if (Math.abs(deltaX) < 45 || Math.abs(deltaX) <= Math.abs(deltaY) * 1.25) return;
+      suppressLinkUntil = Date.now() + 500;
+      show(index + (deltaX < 0 ? 1 : -1), true);
+    }, { passive: true });
+    slideArea.addEventListener("touchcancel", () => { touchStart = null; }, { passive: true });
+    slideArea.addEventListener("click", (event) => {
+      if (event.detail !== 0 && Date.now() < suppressLinkUntil) {
+        event.preventDefault();
+        event.stopPropagation();
+      }
+    }, true);
     document.addEventListener("visibilitychange", schedule);
     motion.addEventListener("change", () => { if (motion.matches) { playing = false; if (transition) transition(); } schedule(); });
     if ("IntersectionObserver" in window) {
