@@ -1,0 +1,346 @@
+/*
+ * Revised season exhibition pages only.
+ * Content, research, dates and transactions remain in each season HTML file.
+ * Original banner image rules, site navigation, footer and ownership styling
+ * remain in the existing stylesheets and page styles.
+ */
+
+/* Season heading and the two archival measurements. */
+.season-exhibition-page .page-shell {
+  width: min(calc(100% - 48px), 1440px);
+  margin-inline: auto;
+}
+.season-exhibition-page .season-hero { margin: 0; padding: 30px 0 0; }
+.season-exhibition-page .season-hero.reveal { opacity: 1; transform: none; }
+.season-exhibition-page .season-snapshot {
+  display: grid;
+  grid-template-columns: minmax(0, 40fr) minmax(0, 30fr) minmax(0, 30fr);
+  gap: 24px;
+  align-items: stretch;
+  margin-top: 25px;
+}
+.season-exhibition-page .season-snapshot h1 {
+  margin: 0;
+  font-size: clamp(34px, 3.8vw, 56px);
+  line-height: 1.08;
+  font-weight: 500;
+  letter-spacing: -.025em;
+  text-wrap: balance;
+}
+.season-exhibition-page .catalog-card {
+  min-width: 0;
+  padding: 17px 18px;
+  border: 1px solid rgba(17,17,17,.1);
+  border-radius: 13px;
+  background: rgba(255,255,255,.8);
+}
+.season-exhibition-page .catalog-card-heading {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 6px 12px;
+  margin: 0;
+  padding-bottom: 12px;
+  font-size: 22px;
+  line-height: 1.25;
+  font-weight: 500;
+}
+.season-exhibition-page .catalog-card-heading strong {
+  margin-left: auto;
+  font-size: 27px;
+  font-weight: 500;
+  text-align: right;
+}
+.season-exhibition-page .season-snapshot .catalog-card-heading { font-size: 19px; flex-wrap: nowrap; }
+.season-exhibition-page .season-breakdown { margin: 0 0 14px; font: 12px/1.6 Arial, sans-serif; color: #68615a; }
+.season-exhibition-page .catalog-card dl { margin: 0; }
+.season-exhibition-page .season-population-stats {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+  padding-top: 14px;
+  border-top: 1px solid #ddd6cf;
+}
+.season-exhibition-page .season-population-stats dt { font: 11px/1.5 Arial, sans-serif; color: #68615a; }
+.season-exhibition-page .season-population-stats dd { margin: 6px 0 0; font-size: 30px; }
+.season-exhibition-page .season-style-status { list-style: none; padding: 0; margin: 0 0 14px; font: 11px/1.5 Arial, sans-serif; }
+.season-exhibition-page .season-style-status li { display: flex; justify-content: space-between; gap: 10px; margin-top: 5px; }
+.season-exhibition-page .season-style-status li > span:last-child { text-align: right; }
+.season-exhibition-page .table-status { padding: 0; border: 0; font-size: 10px; background: none; }
+.season-exhibition-page .season-coverage-heading { margin: 14px 0 5px; font: 11px/1.5 Arial, sans-serif; letter-spacing: .08em; text-transform: uppercase; }
+.season-exhibition-page .season-known .catalog-field { padding-block: 7px; font-size: 12px; }
+.season-exhibition-page .season-review-link { font-size: 12px; }
+.season-exhibition-page .season-research-status {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 7px 12px;
+  margin-top: 12px;
+  padding-top: 12px;
+  border-top: 1px solid #ddd6cf;
+}
+.season-exhibition-page .season-research-status .season-review-status { font: 10px/1.5 Arial, sans-serif; letter-spacing: .06em; }
+.season-exhibition-page .season-research-status .season-last-updated { margin: 0; padding: 0; border: 0; font: 10px/1.5 Arial, sans-serif; }
+.season-exhibition-page .season-artifact-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 20px;
+  width: min(calc(100% - 48px), 1440px);
+  margin: 24px auto 0;
+}
+.season-exhibition-page .season-artifact-nav a { font: 12px/1.6 Arial, sans-serif; color: #8f1116; text-decoration: underline; text-underline-offset: 4px; }
+
+/* Compact verification, dates and transaction fields. */
+.season-exhibition-page .catalog-field {
+  display: grid;
+  grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr);
+  align-items: baseline;
+  gap: 12px;
+  padding-block: 10px;
+  border-top: 1px solid rgba(17,17,17,.09);
+  font-size: 14px;
+  line-height: 1.5;
+}
+.season-exhibition-page .catalog-field dt { color: #68615a; }
+.season-exhibition-page .catalog-field dd { margin: 0; text-align: right; overflow-wrap: anywhere; }
+.season-exhibition-page .catalog-games-table { width: 100%; border-collapse: collapse; table-layout: fixed; font-size: 14px; line-height: 1.45; }
+.season-exhibition-page .catalog-games-table th:first-child { width: 43%; }
+.season-exhibition-page .catalog-games-table th { font-weight: 500; color: #68615a; }
+.season-exhibition-page .catalog-games-table th,
+.season-exhibition-page .catalog-games-table td { padding: 9px 0; text-align: left; vertical-align: top; border-top: 1px solid rgba(17,17,17,.09); overflow-wrap: break-word; }
+.season-exhibition-page .catalog-games-table th:last-child,
+.season-exhibition-page .catalog-games-table td:last-child { padding-left: 10px; text-align: right; }
+.season-exhibition-page .catalog-sale-links { display: flex; flex-wrap: wrap; gap: 9px 16px; padding-top: 9px; }
+.season-exhibition-page .catalog-sale a,
+.season-exhibition-page .catalog-research a { color: #8f1116; text-decoration: underline; text-underline-offset: 3px; overflow-wrap: anywhere; }
+.season-exhibition-page .catalog-sale-links a { font: 12px/1.5 Arial, sans-serif; }
+.season-exhibition-page .catalog-transaction + .catalog-transaction { margin-top: 15px; padding-top: 15px; border-top: 1px solid #ddd6cf; }
+
+/* Original artifact photography and open research copy. */
+.season-exhibition-page .season-record-grid { border-radius: 0; background: none; box-shadow: none; overflow: visible; scroll-margin-top: 110px; }
+.season-exhibition-page .catalog-identification { grid-area: identification; min-width: 0; }
+.season-exhibition-page .catalog-visual { grid-area: visual; }
+.season-exhibition-page .catalog-details { grid-area: details; display: grid; min-width: 0; }
+.season-exhibition-page .entry-image { min-width: 0; padding: 0; border: 0; background: none; }
+.season-exhibition-page .entry-image-media { height: auto; padding: 0; border-radius: 12px; overflow: hidden; }
+.season-exhibition-page .entry-image img { width: 100%; height: auto; max-height: none; object-fit: contain; }
+.season-exhibition-page .entry-caption { padding: 10px 0 0; background: none; box-shadow: none; font: 12px/1.6 Arial, sans-serif; }
+.season-exhibition-page .catalog-classification { font: 12px/1.65 Arial, sans-serif; color: #68615a; }
+.season-exhibition-page .catalog-usage { font-size: 16px; color: #68615a; }
+.season-exhibition-page .catalog-research { padding: 3px 0 0; border: 0; background: none; }
+.season-exhibition-page .catalog-research .entry-block { margin: 0 0 16px; padding: 0; border: 0; background: none; }
+.season-exhibition-page .catalog-research p,
+.season-exhibition-page .catalog-research li { font-size: 15px; line-height: 1.65; color: #68615a; }
+.season-exhibition-page .catalog-research p { margin: 0 0 13px; }
+.season-exhibition-page .catalog-research p:last-child { margin-bottom: 0; }
+.season-exhibition-page .catalog-research ul { padding-left: 18px; margin: 0 0 15px; }
+.season-exhibition-page .catalog-record-status { font: 11px/1.6 Arial, sans-serif !important; }
+.season-exhibition-page .catalog-related .archive-related { width: 100%; margin: 0; padding: 0; border: 0; background: none; }
+.season-exhibition-page .season-editorial { width: min(calc(100% - 48px), 1440px); margin: 24px auto; color: #68615a; }
+.season-exhibition-page .season-editorial p { font-size: 15px; line-height: 1.65; }
+
+@media (max-width: 900px) {
+  .season-exhibition-page .page-shell,
+  .season-exhibition-page .season-artifact-nav,
+  .season-exhibition-page .season-editorial { width: calc(100% - 28px); }
+  .season-exhibition-page .season-snapshot { grid-template-columns: minmax(0, 1fr); gap: 16px; margin-top: 20px; }
+  .season-exhibition-page .season-snapshot h1 { margin-bottom: 4px; font-size: clamp(32px, 8vw, 44px); }
+  .season-exhibition-page .season-hero { padding-top: 22px; }
+  .season-exhibition-page .catalog-card { padding: 16px; }
+  .season-exhibition-page .season-style-status { font-size: 12px; }
+  .season-exhibition-page .season-style-status li { flex-wrap: wrap; }
+  .season-exhibition-page .season-style-status li > span:last-child { text-align: left; }
+}
+
+/* =============================================================
+   EXHIBITION SECTIONS
+   Original .section-strip images retain season-test.css behavior.
+   Only the neutral band and the spacing around the photograph change.
+   ============================================================= */
+.season-exhibition-page .exhibition-style {
+  margin: 72px 0 0;
+  padding: 0;
+  scroll-margin-top: 106px;
+}
+.season-exhibition-page .exhibition-style:first-of-type { margin-top: 40px; }
+.season-exhibition-page .exhibition-style.reveal { opacity: 1; transform: none; }
+.season-exhibition-page .exhibition-style .section-strip { margin-bottom: 0; }
+.season-exhibition-page .season-style-band {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 24px;
+  padding: 18px 24px;
+  margin-top: 12px;
+  border-block: 1px solid rgba(17,17,17,.13);
+  background: #eae6df;
+}
+.season-exhibition-page .season-style-band h2 {
+  margin: 0;
+  font-size: clamp(30px, 3.2vw, 44px);
+  line-height: 1.1;
+  font-weight: 500;
+  letter-spacing: -.025em;
+}
+.season-exhibition-page .season-style-band dl {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 8px 24px;
+  margin: 0;
+}
+.season-exhibition-page .season-style-band .catalog-field {
+  display: block;
+  padding: 0;
+  border: 0;
+  font: 11px/1.6 Arial, Helvetica, sans-serif;
+}
+.season-exhibition-page .season-style-band dt { color: #68615a; }
+.season-exhibition-page .season-style-band dd { text-align: left; margin-top: 2px; color: #111; font-size: 14px; }
+
+/* =============================================================
+   PHYSICAL ARTIFACTS
+   Heading and metadata move around the original image on mobile.
+   Ownership remains an original, full-width card outside both columns.
+   ============================================================= */
+.season-exhibition-page .season-record-grid {
+  width: 100%;
+  margin: 32px 0 0;
+  padding: 0;
+  border: 0;
+  display: grid;
+  grid-template-columns: minmax(0, 63fr) minmax(0, 37fr);
+  grid-template-areas:
+    "visual identification"
+    "visual metadata"
+    "visual details"
+    "related related"
+    "ownership ownership";
+  grid-template-rows: auto auto 1fr auto auto;
+  gap: 16px 36px;
+  align-items: start;
+}
+.season-exhibition-page .season-record-grid + .season-record-grid,
+.season-exhibition-page .season-record-grid + .season-research-record,
+.season-exhibition-page .season-research-record + .season-record-grid,
+.season-exhibition-page .season-research-record + .season-research-record {
+  margin-top: 24px;
+  padding-top: 24px;
+  border-top: 1px solid rgba(17,17,17,.16);
+}
+.season-exhibition-page .catalog-identification h3 {
+  margin: 0;
+  font-size: clamp(27px, 2.4vw, 36px);
+  line-height: 1.15;
+  letter-spacing: -.02em;
+  font-weight: 500;
+}
+.season-exhibition-page .catalog-metadata { grid-area: metadata; min-width: 0; }
+.season-exhibition-page .catalog-classification { margin: 0; }
+.season-exhibition-page .catalog-usage { margin-top: 6px; }
+.season-exhibition-page .catalog-details { gap: 18px; }
+.season-exhibition-page .catalog-visual { min-width: 0; }
+.season-exhibition-page .catalog-related {
+  grid-area: related;
+  margin: 0;
+  padding: 14px 0 0;
+  border-top: 1px solid rgba(17,17,17,.1);
+}
+.season-exhibition-page .catalog-related h2 { font-size: 21px; margin-bottom: 10px; }
+.season-exhibition-page .catalog-related a { font-size: 13px; }
+.season-exhibition-page .season-record-grid > .ownership-status-card {
+  grid-area: ownership;
+}
+/* No overrides of ownership card backgrounds, type, icons, buttons or breakpoints. */
+.season-exhibition-page .catalog-research h4 {
+  margin: 0 0 12px;
+  font-size: 23px;
+  line-height: 1.2;
+  font-weight: 500;
+}
+.season-exhibition-page .catalog-verification-note {
+  margin: 10px 0 0;
+  font-size: 13px;
+  color: #68615a;
+  line-height: 1.55;
+}
+.season-exhibition-page .catalog-transaction h5 { margin: 0; font-size: 20px; font-weight: 500; }
+.season-exhibition-page .catalog-documentation,
+.season-exhibition-page .catalog-details .doc-collapse {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-block: 1px solid rgba(17,17,17,.12);
+  border-radius: 0;
+  background: none;
+}
+.season-exhibition-page .catalog-documentation summary,
+.season-exhibition-page .catalog-details .doc-collapse summary {
+  cursor: pointer;
+  padding: 13px 0;
+  font: 12px/1.6 Arial, Helvetica, sans-serif;
+  letter-spacing: .03em;
+  color: #8f1116;
+}
+.season-exhibition-page .catalog-documentation summary:focus-visible,
+.season-exhibition-page .catalog-details .doc-collapse summary:focus-visible {
+  outline: 2px solid #8f1116;
+  outline-offset: 4px;
+}
+.season-exhibition-page .doc-inner { padding: 0 0 14px; }
+.season-exhibition-page .doc-inner ul { margin: 0; padding-left: 18px; }
+.season-exhibition-page .doc-inner li { font-size: 14px; line-height: 1.6; }
+
+/* Research entries keep the garment record and remove only stand-in imagery. */
+.season-exhibition-page .season-research-record {
+  margin: 32px 0 0;
+  scroll-margin-top: 110px;
+}
+.season-exhibition-page .season-research-record > .ownership-status-card { width: 100%; }
+.season-exhibition-page .season-research-card {
+  width: 100%;
+  margin: 0;
+  padding: 24px;
+  border: 1px solid rgba(17,17,17,.11);
+  border-radius: 12px;
+  background: rgba(255,255,255,.45);
+  scroll-margin-top: 110px;
+}
+.season-exhibition-page .season-research-card .catalog-metadata { margin-top: 12px; }
+.season-exhibition-page .catalog-availability {
+  margin: 14px 0;
+  font: 12px/1.6 Arial, Helvetica, sans-serif;
+  color: #68615a;
+}
+.season-exhibition-page .season-research-card .catalog-research { max-width: 1000px; }
+.season-exhibition-page .season-research-card .catalog-research h4 { font-size: 19px; }
+.season-exhibition-page .season-research-card .catalog-research p:last-child { margin-bottom: 0; }
+.season-exhibition-page .season-research-card .catalog-related { margin-top: 18px; }
+
+@media (max-width: 900px) {
+  .season-exhibition-page .exhibition-style { margin-top: 46px; }
+  .season-exhibition-page .season-style-band { padding: 16px; gap: 16px; align-items: flex-start; }
+  .season-exhibition-page .season-style-band h2 { font-size: 32px; }
+  .season-exhibition-page .season-style-band dl { gap: 8px 18px; }
+  .season-exhibition-page .season-record-grid {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas: "identification" "visual" "metadata" "details" "related" "ownership";
+    grid-template-rows: auto;
+    gap: 18px;
+    margin-top: 26px;
+  }
+  .season-exhibition-page .catalog-visual { display: block; grid-area: visual; }
+  .season-exhibition-page .season-record-grid + .season-record-grid,
+  .season-exhibition-page .season-record-grid + .season-research-record,
+  .season-exhibition-page .season-research-record + .season-record-grid,
+  .season-exhibition-page .season-research-record + .season-research-record { margin-top: 16px; padding-top: 16px; }
+  .season-exhibition-page .season-research-record { margin-top: 26px; }
+  .season-exhibition-page .season-research-card { padding: 20px; }
+  .season-exhibition-page .catalog-identification h3 { font-size: 27px; }
+}
+@media (max-width: 550px) {
+  .season-exhibition-page .season-style-band { flex-direction: column; }
+  .season-exhibition-page .season-style-band dl { justify-content: flex-start; width: 100%; gap: 12px 22px; }
+  .season-exhibition-page .season-style-band h2 { font-size: 30px; }
+}
