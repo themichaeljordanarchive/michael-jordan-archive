@@ -1574,3 +1574,66 @@ section.artifact-record[data-reference="F"]
   .aj1-redesign .aj1-model-summary .aj1-card-heading { flex-wrap: nowrap; }
   .aj1-redesign .artifact-card > .ownership-status-card { margin-top: 20px; }
 }
+
+
+/* Air Jordan I final refinements: compact registry controls and identification. */
+.aj1-redesign .aj1-registry-introduction {
+  margin: 24px 0;
+  padding-top: 20px;
+  border-top: 1px solid var(--line);
+}
+.aj1-redesign .aj1-registry-introduction .method-nav__strip { margin-top: 0; }
+.aj1-redesign .aj1-result-count[hidden] { display: none; }
+.aj1-redesign .aj1-result-count { margin: 0 0 12px; }
+.archive-model-page.aj1-redesign .archive-controls {
+  grid-template-columns: minmax(0, 1fr) minmax(290px, .8fr);
+  align-items: end;
+}
+.archive-model-page.aj1-redesign .aj1-search input,
+.archive-model-page.aj1-redesign .aj1-sort select {
+  height: 48px;
+  padding: 12px 14px;
+  border: 1px solid rgba(17, 17, 17, .12);
+  border-radius: 14px;
+  background: rgba(255, 255, 255, .9);
+  font: 14px/1.4 Arial, Helvetica, sans-serif;
+  letter-spacing: normal;
+  text-transform: none;
+}
+.archive-model-page.aj1-redesign .aj1-sort select { padding-right: 30px; }
+.aj1-redesign .record-meta-strip {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0;
+  padding: 12px 0;
+  background: #eae6df;
+  border-radius: 0;
+}
+.aj1-redesign .record-meta-strip > div {
+  flex: 1 1 110px;
+  padding: 0 12px;
+  border-left: 1px solid rgba(17, 17, 17, .14);
+}
+.aj1-redesign .record-meta-strip > div:first-child { border-left: 0; }
+.aj1-redesign .record-meta-strip > div:nth-child(n+4) {
+  flex-basis: 100%;
+  margin-top: 10px;
+  padding-top: 10px;
+  border-left: 0;
+  border-top: 1px solid rgba(17, 17, 17, .14);
+}
+.aj1-redesign .record-meta-strip .meta-label { display: block; margin-bottom: 5px; color: #68615a; }
+.aj1-redesign .record-meta-strip .meta-value { display: block; font-size: 14px; line-height: 1.4; }
+.aj1-redesign .aj1-related-research { margin-top: 12px; }
+.aj1-redesign .aj1-related-research h4 { margin: 0 0 7px; font: 11px/1.5 Arial, sans-serif; color: var(--muted); }
+.aj1-redesign .aj1-related-research ul { margin: 0; padding: 0; list-style: none; }
+.aj1-redesign .aj1-related-research a,
+.aj1-redesign .aj1-research > a { color: var(--accent); font-size: 13px; line-height: 1.6; }
+.aj1-redesign .aj1-research > a { display: block; margin-top: 8px; }
+.aj1-redesign .artifact-record + .artifact-record { padding-top: 24px; border-top: 1px solid var(--line); }
+.aj1-redesign .artifact-record__divider { display: none; }
+@media (max-width: 700px) {
+  .archive-model-page.aj1-redesign .archive-controls { grid-template-columns: minmax(0, 1fr); }
+  .aj1-redesign .record-meta-strip > div { flex-basis: 100%; border-left: 0; }
+  .aj1-redesign .record-meta-strip > div + div { margin-top: 9px; padding-top: 9px; border-top: 1px solid rgba(17, 17, 17, .14); }
+}
