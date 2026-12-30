@@ -10,7 +10,7 @@
     />
 
     <link rel="stylesheet" href="styles-test.css?v=1" />
-    <link rel="stylesheet" href="sneaker-models.css" />
+    <link rel="stylesheet" href="sneaker-models.css?v=2" />
 
     <link
       rel="icon"
@@ -186,7 +186,7 @@
   <link rel="stylesheet" href="archive-disclosures.css?v=2" />
 </head>
 
-  <body class="archive-model-page">
+  <body class="archive-model-page aj1-redesign">
     <header class="site-header archive-page-header">
       <div class="brand">
         <a href="index.html" aria-label="Michael Jordan Archive home">
@@ -219,47 +219,13 @@
          HERO / MODEL INTRO
     ========================================================== -->
 
+      <!-- Air Jordan I model introduction and compact documentation summaries. -->
       <section class="model-hero">
         <nav class="season-navigation-top model-sequence-top" aria-label="Sneaker model navigation, introduction">
           <a class="season-navigation-top-link season-navigation-top-previous" href="sneakers-nike-airship.html" rel="prev"><span class="season-navigation-label">← Previous</span><span class="season-navigation-title">Nike Air Ship</span></a>
           <a class="season-navigation-top-link season-navigation-top-next" href="sneakers-aj2.html" rel="next"><span class="season-navigation-label">Next →</span><span class="season-navigation-title">Air Jordan II</span></a>
         </nav>
-        <div class="model-hero__intro">
-          <div class="model-heading">
-            <h1 class="model-heading__title">Air Jordan I</h1>
-            <div
-              class="method-nav__strip"
-              role="group"
-              aria-label="Filter pairs by season"
-            >
-              <a
-                href="#aj1-records"
-                role="button"
-                data-season-filter="all"
-                aria-pressed="true"
-                aria-controls="aj1-records"
-                >All Pairs</a
-              >
-              <a
-                href="#aj1-records"
-                role="button"
-                data-season-filter="1984-85"
-                aria-pressed="false"
-                aria-controls="aj1-records"
-                >1984–85</a
-              >
-              <a
-                href="#aj1-records"
-                role="button"
-                data-season-filter="1985-86"
-                aria-pressed="false"
-                aria-controls="aj1-records"
-                >1985–86</a
-              >
-            </div>
-          </div>
-        </div>
-
+        <div class="model-hero__intro"><div class="model-heading"><h1 class="model-heading__title">Air Jordan I</h1></div></div>
         <div class="model-hero-card">
           <div class="model-hero-card__media">
             <figure class="hero-figure">
@@ -269,85 +235,30 @@
               />
             </figure>
           </div>
-
-          <div class="model-hero-card__body">
-            <div class="hero-copy">
-              <p>
-                Air Jordan I, designed by Peter Moore, was introduced in late
-                1984 and worn by Michael Jordan during the 1984–85 NBA season.
-                Internal coding on early pairs indicates production dating to
-                mid-October 1984, preceding the November promotional
-                photography. These early images document prototype and sample
-                pairs prior to retail standardization, including mismatched
-                configurations and incomplete sets.
-              </p>
-
-              <p>
-                Among early examples are two known pre-Wings pairs featuring
-                “Air Jordan” text branding. One corresponds to the pair
-                documented within this archive, while a second Black Toe
-                variation was used in the November 1984 photoshoot that produced
-                the Jumpman image and is known to survive in private hands.
-              </p>
-
-              <p>
-                Jordan first wore the Air Jordan I in game action on November
-                17, 1984, with rotation increasing beginning December 22. Early
-                game-worn examples from December through early 1985 exhibit
-                variation in color blocking and construction, consistent with
-                sample pairs rather than finalized retail models. Standardized
-                Chicago colorway usage appears to stabilize later in the season
-                as production became more uniform.
-              </p>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- =========================================================
-         MODEL SUMMARY
-    ========================================================== -->
-
-      <section class="model-summary">
-        <div class="summary-shell">
-          <div class="summary-shell__primary">
-            <div class="summary-card">
-              <div class="summary-card__header">
-                <div>
-                  <div class="section-kicker">Model Summary</div>
-                  <h2 class="section-title">Air Jordan I</h2>
-                </div>
-
-                <div class="status-badge status-badge--progress">
-                  Audit in Progress
-                </div>
-              </div>
-
-              <div class="stat-list">
-                <div class="stat-row">
-                  <div class="stat-label">Total Documented Examples</div>
-                  <div class="stat-value stat-value--primary">23</div>
-                </div>
-
-                <div class="stat-row">
-                  <div class="stat-label">Publicly Sold Examples</div>
-                  <div class="stat-value">16</div>
-                </div>
-
-                <div class="stat-row">
-                  <div class="stat-label">Privately Held Examples</div>
-                  <div class="stat-value">7</div>
-                </div>
-              </div>
-
-              <div class="summary-update">
-                <span>Archive Updated</span>
-                <strong>November 19, 2026</strong>
-              </div>
-            </div>
-          </div>
-
-          <div class="summary-shell__secondary">
+          <div class="model-hero-card__body aj1-model-overview">
+            <section class="summary-card aj1-model-summary" aria-label="Model documentation summary">
+                  <h2 class="aj1-card-heading">Total Documented Examples <strong>23</strong>
+                  </h2>
+                  <dl class="aj1-summary-split">
+                    <div>
+                      <dt>Publicly Sold Examples</dt>
+                      <dd>16</dd>
+                    </div>
+                    <div>
+                      <dt>Privately Held Examples</dt>
+                      <dd>7</dd>
+                    </div>
+                  </dl>
+                  <div class="aj1-summary-footer">
+                    <div class="status-badge status-badge--progress">
+                      Audit in Progress
+                    </div>
+                    <div class="summary-update">
+                      <span>Archive Updated</span>
+                      <strong>November 19, 2026</strong>
+                    </div>
+                  </div>
+                </section>
             <aside class="verification-card">
               <h3>Verification Summary</h3>
 
@@ -393,18 +304,36 @@
                 of verification rather than population accounting.
               </p>
             </aside>
-          </div>
-        </div>
-      </section>
+            <details class="archive-disclosure mja-disclosure aj1-disclosure "><summary class="mja-disclosure-summary">Model History<span class="mja-disclosure-indicator" aria-hidden="true"></span></summary><div class="archive-disclosure__body">
+              <p>
+                Air Jordan I, designed by Peter Moore, was introduced in late
+                1984 and worn by Michael Jordan during the 1984–85 NBA season.
+                Internal coding on early pairs indicates production dating to
+                mid-October 1984, preceding the November promotional
+                photography. These early images document prototype and sample
+                pairs prior to retail standardization, including mismatched
+                configurations and incomplete sets.
+              </p>
 
-      <!-- =========================================================
-         METHODOLOGY
-    ========================================================== -->
+              <p>
+                Among early examples are two known pre-Wings pairs featuring
+                “Air Jordan” text branding. One corresponds to the pair
+                documented within this archive, while a second Black Toe
+                variation was used in the November 1984 photoshoot that produced
+                the Jumpman image and is known to survive in private hands.
+              </p>
 
-      <section class="model-methodology">
-        <details class="archive-disclosure mja-disclosure">
-          <summary class="mja-disclosure-summary">Methodology & Identification<span class="mja-disclosure-indicator" aria-hidden="true"></span></summary>
-          <div class="archive-disclosure__body">
+              <p>
+                Jordan first wore the Air Jordan I in game action on November
+                17, 1984, with rotation increasing beginning December 22. Early
+                game-worn examples from December through early 1985 exhibit
+                variation in color blocking and construction, consistent with
+                sample pairs rather than finalized retail models. Standardized
+                Chicago colorway usage appears to stabilize later in the season
+                as production became more uniform.
+              </p>
+            </div></details>
+            <details class="archive-disclosure mja-disclosure aj1-disclosure "><summary class="mja-disclosure-summary">Methodology &amp; Identification<span class="mja-disclosure-indicator" aria-hidden="true"></span></summary><div class="archive-disclosure__body">
             <p>
               Footwear identification within the archive extends beyond direct
               visual comparison. Analysis incorporates model chronology,
@@ -423,33 +352,61 @@
               Final identification is determined through the convergence of
               these characteristics rather than any single matching detail.
             </p>
-          </div>
-        </details>
-      </section>
-
-      <!-- =========================================================
-         DOCUMENTED EXAMPLES INTRO
-    ========================================================== -->
-
-      <section class="examples-intro">
-        <div class="examples-intro__card">
-          <div class="section-kicker">Documented Examples</div>
-          <h2 class="section-title">Known Air Jordan I Record</h2>
           <p>
             The following entries represent documented Air Jordan I examples
             associated with Michael Jordan across the early development,
             promotional, charitable, and competitive use phases of the model.
             Each record combines construction details, sale history, and archive
             research.
-          </p>
+          </p></div></details>
+          </div>
         </div>
       </section>
-
-      <!-- =========================================================
-         SORT CONTROL
-    ========================================================== -->
-
-      <div class="archive-controls">
+      <!-- Registry filters and existing search/sort controls share one section. -->
+      <section class="aj1-registry-introduction" aria-labelledby="aj1-examples-title">
+        <div class="aj1-examples-heading">
+          <h2 class="section-title" id="aj1-examples-title">Documented Examples</h2>
+          <p
+          id="aj1-result-count"
+          class="aj1-result-count"
+          role="status"
+          aria-live="polite"
+          aria-atomic="true"
+        >
+          23 of 23 records
+        </p>
+        </div>
+        <div
+              class="method-nav__strip"
+              role="group"
+              aria-label="Filter pairs by season"
+            >
+              <a
+                href="#aj1-records"
+                role="button"
+                data-season-filter="all"
+                aria-pressed="true"
+                aria-controls="aj1-records"
+                >All Pairs</a
+              >
+              <a
+                href="#aj1-records"
+                role="button"
+                data-season-filter="1984-85"
+                aria-pressed="false"
+                aria-controls="aj1-records"
+                >1984–85</a
+              >
+              <a
+                href="#aj1-records"
+                role="button"
+                data-season-filter="1985-86"
+                aria-pressed="false"
+                aria-controls="aj1-records"
+                >1985–86</a
+              >
+            </div>
+        <div class="archive-controls">
         <div
           class="aj1-search"
           role="search"
@@ -481,16 +438,9 @@
             <option value="photo-matched">Photo Matched</option>
           </select>
         </div>
-        <p
-          id="aj1-result-count"
-          class="aj1-result-count"
-          role="status"
-          aria-live="polite"
-          aria-atomic="true"
-        >
-          21 of 21 records
-        </p>
+
       </div>
+      </section>
       <div id="aj1-empty" class="aj1-empty" hidden>
         <h3>No matching records</h3>
         <p>
@@ -513,43 +463,10 @@
           data-verification="photo-matched"
          id="pair-a">
           <div class="artifact-record__divider"></div>
-
-          <header class="artifact-record__header">
-            <h2 class="artifact-record__title">
+          <header class="artifact-record__header"><h2 class="artifact-record__title">
               1984 Air Jordan I - Prototype
-            </h2>
-
-            <div class="artifact-summary-bar">
-              <div class="artifact-summary-bar__grid">
-                <div>
-                  <span class="meta-label">Game Date</span
-                  ><span class="meta-value">None</span>
-                </div>
-                <div>
-                  <span class="meta-label">Opponent</span
-                  ><span class="meta-value">None</span>
-                </div>
-                <div>
-                  <span class="meta-label">Usage</span
-                  ><span class="meta-value">Promotional</span>
-                </div>
-                <div>
-                  <span class="meta-label">Verification</span
-                  ><span class="verification-badge photo-matched"
-                    >Photo Matched</span
-                  >
-                </div>
-                <div>
-                  <span class="meta-label">Public Example</span
-                  ><span class="meta-value">Yes</span>
-                </div>
-              </div>
-            </div>
-          </header>
-
-          <article class="artifact-card">
-            <div class="artifact-card__grid">
-              <div class="artifact-card__media">
+            </h2><p class="aj1-usage">Promotional</p></header>
+          <article class="artifact-card"><div class="artifact-card__grid"><div class="artifact-card__media">
                 <div class="entry-image-media is-carousel">
                   <div class="carousel-track">
                     <figure class="carousel-slide">
@@ -581,14 +498,8 @@
                   </div>
                 </div>
 
-                <p class="artifact-caption">
-                  The first known Air Jordan prototype, photo-matched to
-                  multiple early promotional campaigns.
-                </p>
-              </div>
-
-              <div class="artifact-card__content">
-                <div class="record-meta-strip">
+                <p class="artifact-caption">Publicly documented example.</p>
+              </div><div class="artifact-card__content"><div class="record-meta-strip">
                   <div>
                     <span class="meta-label">Archive Reference</span
                     ><span class="meta-value">Pair A</span>
@@ -601,65 +512,51 @@
                     <span class="meta-label">Size</span
                     ><span class="meta-value">13 L / 13.5 R</span>
                   </div>
-                </div>
-
-                <div class="record-callout">
-                  The first documented Nike Air Jordan used on multiple Nike
-                  promotional images in October 1984.
-                </div>
-
-                <div class="record-block">
-                  <h3>Public Sale</h3>
-                  <ul class="record-list">
-                    <li>
-                      <strong>Auction House:</strong> Grey Flannel Auctions
-                    </li>
-                    <li><strong>Sale Date:</strong> June 10, 2024</li>
-                    <li><strong>Lot #:</strong> 2</li>
-                    <li><strong>Sale Price:</strong> $325,000</li>
-                  </ul>
-
-                  <p class="record-link">
-                    <a
-                      href="https://greyflannelauctions.com/lot/1984-michael-jordan-player-sample-prototype-banned-nike-air-jordan-black-red-1-shoes/"
-                    >
-                      View Sale Listing <span>→</span>
-                    </a>
-                  </p>
-                </div>
-
-                <div class="record-block">
-                  <h3>Owner</h3>
-                  <ul class="record-list">
-                    <li>
-                      <strong>Instagram:</strong>
-                      <a
-                        href="https://www.instagram.com/collector10012?igsh=MWk4a2g5Znl6OTB4aA%3D%3D"
-                        >collector10012</a
-                      >
-                    </li>
-                  </ul>
-                </div>
-
-                <div class="record-block">
-                  <h3>Photo Match Details</h3>
-                  <ul class="record-list">
-                    <li><strong>Photo-Matched:</strong> Yes</li>
-                    <li><strong>Games Photo-Matched:</strong> 1</li>
-                    <li><strong>Photo-Matched By:</strong> SIA &amp; MJA</li>
-                  </ul>
-
-                  <p class="record-link">
+                </div><section class="verification-card aj1-verification-card">
+                  <h3 class="aj1-card-heading">Promotional Photo Match</h3>
+                  <dl>
+                    <div class="aj1-field">
+                      <dt>Photo Matched By</dt>
+                      <dd>SIA, MJA</dd>
+                    </div>
+                  </dl>
+                  <p class="aj1-verification-note">Promotional photographs; no verified game-use count.</p>
+                  <div class="aj1-card-links">
                     <a
                       href="https://www.instagram.com/p/C__OlmdR23S/?igsh=djI2YXN2NTczd2Q5"
-                    >
-                      Match Research: themichaeljordanarchive <span>→</span>
-                    </a>
-                  </p>
-                </div>
-
-                <details class="archive-disclosure archive-disclosure--nested mja-disclosure">
-                  <summary class="mja-disclosure-summary">Research &amp; Provenance<span class="mja-disclosure-indicator" aria-hidden="true"></span></summary>
+                      >View Match Research →</a>
+                    </div>
+                  </section><section class="summary-card aj1-sale-card">
+                  <h3 class="aj1-card-heading">Sale Price<strong>$325,000</strong>
+                  </h3>
+                  <div class="aj1-sale-transaction">
+                    <dl>
+                      <div class="aj1-field">
+                        <dt>Sale Date</dt>
+                        <dd>June 10, 2024</dd>
+                      </div>
+                      <div class="aj1-field">
+                        <dt>Auction House</dt>
+                        <dd>Grey Flannel Auctions</dd>
+                      </div>
+                      <div class="aj1-field">
+                        <dt>Lot #</dt>
+                        <dd>2</dd>
+                      </div>
+                    </dl>
+                    <div class="aj1-card-links">
+                      <a
+                        href="https://greyflannelauctions.com/lot/1984-michael-jordan-player-sample-prototype-banned-nike-air-jordan-black-red-1-shoes/"
+                        >View Sale Listing →</a>
+                      </div>
+                    </div>
+                  </section><section class="aj1-research">
+                  <h3>Research &amp; Provenance</h3>
+                  <p>The first known Air Jordan prototype, featuring pre-Wings “Air Jordan” branding, photo-matched to multiple Nike promotional photographs from October 1984.</p>
+                  <details class="archive-disclosure mja-disclosure aj1-disclosure aj1-additional-research">
+                    <summary class="mja-disclosure-summary">Additional Research<span class="mja-disclosure-indicator" aria-hidden="true">
+                    </span>
+                  </summary>
                   <div class="archive-disclosure__body">
                     <ul class="provenance-list">
                       <li>
@@ -677,9 +574,18 @@
                     </ul>
                   </div>
                 </details>
-              </div>
-            </div>
-            <section
+                </section><div class="record-block">
+                  <h3>Owner</h3>
+                  <ul class="record-list">
+                    <li>
+                      <strong>Instagram:</strong>
+                      <a
+                        href="https://www.instagram.com/collector10012?igsh=MWk4a2g5Znl6OTB4aA%3D%3D"
+                        >collector10012</a
+                      >
+                    </li>
+                  </ul>
+                </div><aside class="archive-related archive-related--record" aria-label="Related research"><h2>Related Research</h2><ul><li><a href="documented-work.html#portfolio-1984-air-jordan-i-pair-a">Client Portfolio: 1984 Air Jordan I Prototype <span aria-hidden="true">→</span></a></li></ul></aside></div></div><section
               class="ownership-status-card ownership-status-card--unverified"
             >
               <div class="ownership-main">
@@ -717,10 +623,8 @@
                 publicly. Ownership changes should be reported directly to the
                 Archive and are recorded only after reverification.
               </p>
-            </section>
-          </article>
-        <aside class="archive-related archive-related--record" aria-label="Related research"><h2>Related Research</h2><ul><li><a href="documented-work.html#portfolio-1984-air-jordan-i-pair-a">Client Portfolio: 1984 Air Jordan I Prototype <span aria-hidden="true">→</span></a></li></ul></aside>
-</section>
+            </section></article>
+        </section>
 
         <!-- =========================================================
          EXAMPLE B
@@ -735,41 +639,10 @@
           data-verification="coded"
          id="pair-b">
           <div class="artifact-record__divider"></div>
-
-          <header class="artifact-record__header">
-            <h2 class="artifact-record__title">
+          <header class="artifact-record__header"><h2 class="artifact-record__title">
               1984 Air Jordan I - “Black Toe”
-            </h2>
-
-            <div class="artifact-summary-bar">
-              <div class="artifact-summary-bar__grid">
-                <div>
-                  <span class="meta-label">Game Date</span
-                  ><span class="meta-value">None</span>
-                </div>
-                <div>
-                  <span class="meta-label">Opponent</span
-                  ><span class="meta-value">None</span>
-                </div>
-                <div>
-                  <span class="meta-label">Usage</span
-                  ><span class="meta-value">Test / Sample</span>
-                </div>
-                <div>
-                  <span class="meta-label">Verification</span
-                  ><span class="verification-badge coded">Verified Code</span>
-                </div>
-                <div>
-                  <span class="meta-label">Public Example</span
-                  ><span class="meta-value">Yes</span>
-                </div>
-              </div>
-            </div>
-          </header>
-
-          <article class="artifact-card">
-            <div class="artifact-card__grid">
-              <div class="artifact-card__media">
+            </h2><p class="aj1-usage">Test / Sample</p></header>
+          <article class="artifact-card"><div class="artifact-card__grid"><div class="artifact-card__media">
                 <div class="entry-image-media is-carousel">
                   <div class="carousel-track">
                     <figure class="carousel-slide">
@@ -793,14 +666,8 @@
                   </div>
                 </div>
 
-                <p class="artifact-caption">
-                  A sample pair produced in November 1984 and later associated
-                  with Nike internal use.
-                </p>
-              </div>
-
-              <div class="artifact-card__content">
-                <div class="record-meta-strip">
+                <p class="artifact-caption">Publicly documented example.</p>
+              </div><div class="artifact-card__content"><div class="record-meta-strip">
                   <div>
                     <span class="meta-label">Archive Reference</span
                     ><span class="meta-value">Pair B</span>
@@ -819,34 +686,39 @@
                       >Rookie Era - Dual Autographs</span
                     >
                   </div>
-                </div>
-
-                <div class="record-callout">
-                  This pair reflects an early Black Toe sample configuration
-                  believed to precede Jordan’s preference for the revised red
-                  toe and lace-stay arrangement.
-                </div>
-
-                <div class="record-block">
-                  <h3>Public Sale</h3>
-                  <ul class="record-list">
-                    <li><strong>Auction House:</strong> Goldin</li>
-                    <li><strong>Sale Date:</strong> June 14, 2025</li>
-                    <li><strong>Lot #:</strong> 80</li>
-                    <li><strong>Sale Price:</strong> $142,000</li>
-                  </ul>
-
-                  <p class="record-link">
-                    <a
-                      href="https://goldin.co/item/nov-17-1984-michael-jordan-photo-shoot-worn-signed-original-nike-air-jsdl2f?queryId=eyJxdWVyeUlkIjoiMjA2ODAwMWQ0MjY5NTUwODBhNDUxYjI4ODJkYWE3OGUiLCJjYXJkSW5kZXgiOjE5LCJldmVudEluZGV4IjoibG90cy1wcm9kLWhpZ2hlc3RfYmlkc19kZXNjIn0%3D"
-                    >
-                      View Sale Listing <span>→</span>
-                    </a>
-                  </p>
-                </div>
-
-                <details class="archive-disclosure archive-disclosure--nested mja-disclosure">
-                  <summary class="mja-disclosure-summary">Research &amp; Provenance<span class="mja-disclosure-indicator" aria-hidden="true"></span></summary>
+                </div><section class="verification-card aj1-verification-card">
+                  <h3 class="aj1-card-heading">Coding Verified</h3>
+                </section><section class="summary-card aj1-sale-card">
+                  <h3 class="aj1-card-heading">Sale Price<strong>$142,000</strong>
+                  </h3>
+                  <div class="aj1-sale-transaction">
+                    <dl>
+                      <div class="aj1-field">
+                        <dt>Sale Date</dt>
+                        <dd>June 14, 2025</dd>
+                      </div>
+                      <div class="aj1-field">
+                        <dt>Auction House</dt>
+                        <dd>Goldin</dd>
+                      </div>
+                      <div class="aj1-field">
+                        <dt>Lot #</dt>
+                        <dd>80</dd>
+                      </div>
+                    </dl>
+                    <div class="aj1-card-links">
+                      <a
+                        href="https://goldin.co/item/nov-17-1984-michael-jordan-photo-shoot-worn-signed-original-nike-air-jsdl2f?queryId=eyJxdWVyeUlkIjoiMjA2ODAwMWQ0MjY5NTUwODBhNDUxYjI4ODJkYWE3OGUiLCJjYXJkSW5kZXgiOjE5LCJldmVudEluZGV4IjoibG90cy1wcm9kLWhpZ2hlc3RfYmlkc19kZXNjIn0%3D"
+                        >View Sale Listing →</a>
+                      </div>
+                    </div>
+                  </section><section class="aj1-research">
+                  <h3>Research &amp; Provenance</h3>
+                  <p>A Black Toe sample produced in November 1984 and associated with Nike internal use. Its early configuration is believed to precede Jordan’s preference for the revised red toe and lace-stay arrangement.</p>
+                  <details class="archive-disclosure mja-disclosure aj1-disclosure aj1-additional-research">
+                    <summary class="mja-disclosure-summary">Additional Research<span class="mja-disclosure-indicator" aria-hidden="true">
+                    </span>
+                  </summary>
                   <div class="archive-disclosure__body">
                     <ul class="provenance-list">
                       <li>
@@ -859,9 +731,7 @@
                     </ul>
                   </div>
                 </details>
-              </div>
-            </div>
-            <section
+                </section></div></div><section
               class="ownership-status-card ownership-status-card--unverified"
             >
               <div class="ownership-main">
@@ -899,8 +769,7 @@
                 publicly. Ownership changes should be reported directly to the
                 Archive and are recorded only after reverification.
               </p>
-            </section>
-          </article>
+            </section></article>
         </section>
 
         <!-- =========================================================
@@ -916,43 +785,10 @@
           data-verification="photo-matched"
          id="pair-c">
           <div class="artifact-record__divider"></div>
-
-          <header class="artifact-record__header">
-            <h2 class="artifact-record__title">
+          <header class="artifact-record__header"><h2 class="artifact-record__title">
               1985 Air Jordan I - “Shattered Backboard”
-            </h2>
-
-            <div class="artifact-summary-bar">
-              <div class="artifact-summary-bar__grid">
-                <div>
-                  <span class="meta-label">Game Date</span
-                  ><span class="meta-value">August 26, 1985</span>
-                </div>
-                <div>
-                  <span class="meta-label">Opponent</span
-                  ><span class="meta-value">Juve Caserta</span>
-                </div>
-                <div>
-                  <span class="meta-label">Usage</span
-                  ><span class="meta-value">Charity Game</span>
-                </div>
-                <div>
-                  <span class="meta-label">Verification</span
-                  ><span class="verification-badge photo-matched"
-                    >Photo Matched</span
-                  >
-                </div>
-                <div>
-                  <span class="meta-label">Public Example</span
-                  ><span class="meta-value">Yes</span>
-                </div>
-              </div>
-            </div>
-          </header>
-
-          <article class="artifact-card">
-            <div class="artifact-card__grid">
-              <div class="artifact-card__media">
+            </h2><p class="aj1-usage">Charity Game</p></header>
+          <article class="artifact-card"><div class="artifact-card__grid"><div class="artifact-card__media">
                 <div class="entry-image-media is-carousel">
                   <div class="carousel-track">
                     <figure class="carousel-slide">
@@ -984,14 +820,8 @@
                   </div>
                 </div>
 
-                <p class="artifact-caption">
-                  A rare general-release pair worn by Michael Jordan during the
-                  famed Italian exhibition game.
-                </p>
-              </div>
-
-              <div class="artifact-card__content">
-                <div class="record-meta-strip">
+                <p class="artifact-caption">Publicly documented example.</p>
+              </div><div class="artifact-card__content"><div class="record-meta-strip">
                   <div>
                     <span class="meta-label">Archive Reference</span
                     ><span class="meta-value">Pair C</span>
@@ -1010,42 +840,54 @@
                       >Rookie Era - Dual Autographs</span
                     >
                   </div>
-                </div>
-
-                <div class="record-callout">
-                  Worn during the famous “Shattered Backboard” game, with
-                  remnants of glass reportedly still affixed to the outsole.
-                </div>
-
-                <div class="record-block">
-                  <h3>Public Sale</h3>
-                  <ul class="record-list">
-                    <li><strong>Auction House:</strong> Goldin</li>
-                    <li><strong>Sale Date:</strong> June 1, 2024</li>
-                    <li><strong>Lot #:</strong> 4</li>
-                    <li><strong>Sale Price:</strong> $444,080</li>
-                  </ul>
-
-                  <p class="record-link">
-                    <a
-                      href="https://goldin.co/item/michael-jordan-real-shattered-backboard-game-used-twice-signed-signedqix8n?queryId=eyJxdWVyeUlkIjoiNDRkY2EwZWI0NzE2MmYwNzJlNjE0NDFjMTgxYjUyMzMiLCJjYXJkSW5kZXgiOjMsImV2ZW50SW5kZXgiOiJsb3RzLXByb2QtaGlnaGVzdF9iaWRzX2Rlc2MifQ%3D%3D"
-                    >
-                      View Sale Listing <span>→</span>
-                    </a>
-                  </p>
-                </div>
-
-                <div class="record-block">
-                  <h3>Photo Match Details</h3>
-                  <ul class="record-list">
-                    <li><strong>Photo-Matched:</strong> Yes</li>
-                    <li><strong>Games Photo-Matched:</strong> 1</li>
-                    <li><strong>Photo-Matched By:</strong> SIA</li>
-                  </ul>
-                </div>
-
-                <details class="archive-disclosure archive-disclosure--nested mja-disclosure">
-                  <summary class="mja-disclosure-summary">Research &amp; Provenance<span class="mja-disclosure-indicator" aria-hidden="true"></span></summary>
+                </div><section class="verification-card aj1-verification-card">
+                  <h3 class="aj1-card-heading">Verified Games<strong>1</strong>
+                  </h3>
+                  <dl>
+                    <div class="aj1-field">
+                      <dt>Photo Matched By</dt>
+                      <dd>SIA</dd>
+                    </div>
+                    <div class="aj1-field">
+                      <dt>Game Date</dt>
+                      <dd>August 26, 1985</dd>
+                    </div>
+                    <div class="aj1-field">
+                      <dt>Opponent</dt>
+                      <dd>Juve Caserta</dd>
+                    </div>
+                  </dl>
+                </section><section class="summary-card aj1-sale-card">
+                  <h3 class="aj1-card-heading">Sale Price<strong>$444,080</strong>
+                  </h3>
+                  <div class="aj1-sale-transaction">
+                    <dl>
+                      <div class="aj1-field">
+                        <dt>Sale Date</dt>
+                        <dd>June 1, 2024</dd>
+                      </div>
+                      <div class="aj1-field">
+                        <dt>Auction House</dt>
+                        <dd>Goldin</dd>
+                      </div>
+                      <div class="aj1-field">
+                        <dt>Lot #</dt>
+                        <dd>4</dd>
+                      </div>
+                    </dl>
+                    <div class="aj1-card-links">
+                      <a
+                        href="https://goldin.co/item/michael-jordan-real-shattered-backboard-game-used-twice-signed-signedqix8n?queryId=eyJxdWVyeUlkIjoiNDRkY2EwZWI0NzE2MmYwNzJlNjE0NDFjMTgxYjUyMzMiLCJjYXJkSW5kZXgiOjMsImV2ZW50SW5kZXgiOiJsb3RzLXByb2QtaGlnaGVzdF9iaWRzX2Rlc2MifQ%3D%3D"
+                        >View Sale Listing →</a>
+                      </div>
+                    </div>
+                  </section><section class="aj1-research">
+                  <h3>Research &amp; Provenance</h3>
+                  <p>A rare general-release pair worn during the August 26, 1985 Italian exhibition known as the “Shattered Backboard” game, with remnants of glass reportedly still affixed to the outsole.</p>
+                  <details class="archive-disclosure mja-disclosure aj1-disclosure aj1-additional-research">
+                    <summary class="mja-disclosure-summary">Additional Research<span class="mja-disclosure-indicator" aria-hidden="true">
+                    </span>
+                  </summary>
                   <div class="archive-disclosure__body">
                     <ul class="provenance-list">
                       <li>
@@ -1059,9 +901,7 @@
                     </ul>
                   </div>
                 </details>
-              </div>
-            </div>
-            <section
+                </section></div></div><section
               class="ownership-status-card ownership-status-card--unverified"
             >
               <div class="ownership-main">
@@ -1099,8 +939,7 @@
                 publicly. Ownership changes should be reported directly to the
                 Archive and are recorded only after reverification.
               </p>
-            </section>
-          </article>
+            </section></article>
         </section>
 
         <!-- =========================================================
@@ -1116,43 +955,10 @@
           data-verification="photo-matched"
          id="pair-d">
           <div class="artifact-record__divider"></div>
-
-          <header class="artifact-record__header">
-            <h2 class="artifact-record__title">
+          <header class="artifact-record__header"><h2 class="artifact-record__title">
               1985 Air Jordan I - “Ankle Strap”
-            </h2>
-
-            <div class="artifact-summary-bar">
-              <div class="artifact-summary-bar__grid">
-                <div>
-                  <span class="meta-label">Game Date</span
-                  ><span class="meta-value">March 21, 1986</span>
-                </div>
-                <div>
-                  <span class="meta-label">Opponent</span
-                  ><span class="meta-value">Boston Celtics</span>
-                </div>
-                <div>
-                  <span class="meta-label">Usage</span
-                  ><span class="meta-value">1985-86 Season</span>
-                </div>
-                <div>
-                  <span class="meta-label">Verification</span
-                  ><span class="verification-badge photo-matched"
-                    >Photo Matched</span
-                  >
-                </div>
-                <div>
-                  <span class="meta-label">Public Example</span
-                  ><span class="meta-value">Yes</span>
-                </div>
-              </div>
-            </div>
-          </header>
-
-          <article class="artifact-card">
-            <div class="artifact-card__grid">
-              <div class="artifact-card__media">
+            </h2><p class="aj1-usage">1985-86 Season</p></header>
+          <article class="artifact-card"><div class="artifact-card__grid"><div class="artifact-card__media">
                 <div class="entry-image-media is-carousel">
                   <div class="carousel-track">
                     <figure class="carousel-slide">
@@ -1184,14 +990,8 @@
                   </div>
                 </div>
 
-                <p class="artifact-caption">
-                  A modified pair worn by Michael Jordan following his return
-                  from injury in 1986.
-                </p>
-              </div>
-
-              <div class="artifact-card__content">
-                <div class="record-meta-strip">
+                <p class="artifact-caption">Publicly documented example.</p>
+              </div><div class="artifact-card__content"><div class="record-meta-strip">
                   <div>
                     <span class="meta-label">Archive Reference</span
                     ><span class="meta-value">Pair D</span>
@@ -1210,44 +1010,58 @@
                       >Rookie Era - Dual Autographs</span
                     >
                   </div>
-                </div>
-
-                <div class="record-callout">
-                  Worn during Michael Jordan’s return from injury, with Nike
-                  modifications intended to provide added support during
-                  recovery.
-                </div>
-
-                <div class="record-block">
-                  <h3>Public Sale</h3>
-                  <ul class="record-list">
-                    <li><strong>Auction House:</strong> Goldin</li>
-                    <li><strong>Sale Date:</strong> September 20, 2025</li>
-                    <li><strong>Lot #:</strong> 3</li>
-                    <li><strong>Sale Price:</strong> $579,500</li>
-                  </ul>
-
-                  <p class="record-link">
-                    <a
-                      href="https://goldin.co/item/1985-86-michael-jordan-game-used-apparent-photo-matched-twice-signed-nwd7s1?queryId=eyJxdWVyeUlkIjoiNzI4NWE0MjhlYmYyZjEzODFjOTFlMGQyMDliYzRjNDQiLCJjYXJkSW5kZXgiOjEsImV2ZW50SW5kZXgiOiJsb3RzLXByb2QtaGlnaGVzdF9iaWRzX2Rlc2MifQ%3D%3D"
-                    >
-                      View Sale Listing <span>→</span>
-                    </a>
-                  </p>
-                </div>
-
-                <div class="record-block">
-                  <h3>Photo Match Details</h3>
-                  <ul class="record-list">
-                    <li><strong>Photo-Matched:</strong> Yes</li>
-                    <li><strong>Games Photo-Matched:</strong> 1</li>
-                    <li><strong>Apparent Photo-Match By:</strong> SIA</li>
-                    <li><strong>Photo-Matched By:</strong> MJA</li>
-                  </ul>
-                </div>
-
-                <details class="archive-disclosure archive-disclosure--nested mja-disclosure">
-                  <summary class="mja-disclosure-summary">Research &amp; Provenance<span class="mja-disclosure-indicator" aria-hidden="true"></span></summary>
+                </div><section class="verification-card aj1-verification-card">
+                  <h3 class="aj1-card-heading">Verified Games<strong>1</strong>
+                  </h3>
+                  <dl>
+                    <div class="aj1-field">
+                      <dt>Photo Matched By</dt>
+                      <dd>MJA</dd>
+                    </div>
+                    <div class="aj1-field">
+                      <dt>Earlier Apparent Match By</dt>
+                      <dd>SIA</dd>
+                    </div>
+                    <div class="aj1-field">
+                      <dt>Game Date</dt>
+                      <dd>March 21, 1986</dd>
+                    </div>
+                    <div class="aj1-field">
+                      <dt>Opponent</dt>
+                      <dd>Boston Celtics</dd>
+                    </div>
+                  </dl>
+                </section><section class="summary-card aj1-sale-card">
+                  <h3 class="aj1-card-heading">Sale Price<strong>$579,500</strong>
+                  </h3>
+                  <div class="aj1-sale-transaction">
+                    <dl>
+                      <div class="aj1-field">
+                        <dt>Sale Date</dt>
+                        <dd>September 20, 2025</dd>
+                      </div>
+                      <div class="aj1-field">
+                        <dt>Auction House</dt>
+                        <dd>Goldin</dd>
+                      </div>
+                      <div class="aj1-field">
+                        <dt>Lot #</dt>
+                        <dd>3</dd>
+                      </div>
+                    </dl>
+                    <div class="aj1-card-links">
+                      <a
+                        href="https://goldin.co/item/1985-86-michael-jordan-game-used-apparent-photo-matched-twice-signed-nwd7s1?queryId=eyJxdWVyeUlkIjoiNzI4NWE0MjhlYmYyZjEzODFjOTFlMGQyMDliYzRjNDQiLCJjYXJkSW5kZXgiOjEsImV2ZW50SW5kZXgiOiJsb3RzLXByb2QtaGlnaGVzdF9iaWRzX2Rlc2MifQ%3D%3D"
+                        >View Sale Listing →</a>
+                      </div>
+                    </div>
+                  </section><section class="aj1-research">
+                  <h3>Research &amp; Provenance</h3>
+                  <p>A modified pair worn following Jordan’s return from injury in 1986, with Nike modifications intended to provide added support during recovery.</p>
+                  <details class="archive-disclosure mja-disclosure aj1-disclosure aj1-additional-research">
+                    <summary class="mja-disclosure-summary">Additional Research<span class="mja-disclosure-indicator" aria-hidden="true">
+                    </span>
+                  </summary>
                   <div class="archive-disclosure__body">
                     <ul class="provenance-list">
                       <li>
@@ -1268,9 +1082,7 @@
                     </ul>
                   </div>
                 </details>
-              </div>
-            </div>
-            <section
+                </section></div></div><section
               class="ownership-status-card ownership-status-card--unverified"
             >
               <div class="ownership-main">
@@ -1308,8 +1120,7 @@
                 publicly. Ownership changes should be reported directly to the
                 Archive and are recorded only after reverification.
               </p>
-            </section>
-          </article>
+            </section></article>
         </section>
 
         <!-- =========================================================
@@ -1325,43 +1136,10 @@
           data-verification="photo-matched"
          id="pair-e">
           <div class="artifact-record__divider"></div>
-
-          <header class="artifact-record__header">
-            <h2 class="artifact-record__title">
+          <header class="artifact-record__header"><h2 class="artifact-record__title">
               1985 Air Jordan I - “Red Liner”
-            </h2>
-
-            <div class="artifact-summary-bar">
-              <div class="artifact-summary-bar__grid">
-                <div>
-                  <span class="meta-label">Game Date</span
-                  ><span class="meta-value">None</span>
-                </div>
-                <div>
-                  <span class="meta-label">Opponent</span
-                  ><span class="meta-value">None</span>
-                </div>
-                <div>
-                  <span class="meta-label">Usage</span
-                  ><span class="meta-value">Test / Sample</span>
-                </div>
-                <div>
-                  <span class="meta-label">Verification</span
-                  ><span class="verification-badge photo-matched"
-                    >Photo Matched</span
-                  >
-                </div>
-                <div>
-                  <span class="meta-label">Public Example</span
-                  ><span class="meta-value">Yes</span>
-                </div>
-              </div>
-            </div>
-          </header>
-
-          <article class="artifact-card">
-            <div class="artifact-card__grid">
-              <div class="artifact-card__media">
+            </h2><p class="aj1-usage">Test / Sample</p></header>
+          <article class="artifact-card"><div class="artifact-card__grid"><div class="artifact-card__media">
                 <div class="entry-image-media is-carousel">
                   <div class="carousel-track">
                     <figure class="carousel-slide">
@@ -1393,13 +1171,8 @@
                   </div>
                 </div>
 
-                <p class="artifact-caption">
-                  An early Air Jordan I - red liner sample.
-                </p>
-              </div>
-
-              <div class="artifact-card__content">
-                <div class="record-meta-strip">
+                <p class="artifact-caption">Publicly documented example.</p>
+              </div><div class="artifact-card__content"><div class="record-meta-strip">
                   <div>
                     <span class="meta-label">Archive Reference</span
                     ><span class="meta-value">Pair E</span>
@@ -1418,42 +1191,46 @@
                       >Rookie Era - Dual Autographs</span
                     >
                   </div>
-                </div>
-
-                <div class="record-callout">
-                  Early sample made during the first few days/weeks of testing
-                  for Jordan.
-                </div>
-
-                <div class="record-block">
-                  <h3>Public Sale</h3>
-                  <ul class="record-list">
-                    <li><strong>Auction House:</strong> SCP Auctions</li>
-                    <li><strong>Sale Date:</strong> November, 2013</li>
-                    <li><strong>Lot #:</strong> 619</li>
-                    <li><strong>Sale Price:</strong> $11,595</li>
-                  </ul>
-
-                  <p class="record-link">
-                    <a
-                      href="https://catalogs.scpauctions.com/online-auctions/scp-auctions-inc/michael-jordan-signed-rookie-era-nike-air-jordan-shoes-with-inscriptions-best-wishes-and-my-very-best-ficke-loa-5960036"
-                    >
-                      View Sale Listing <span>→</span>
-                    </a>
-                  </p>
-                </div>
-
-                <div class="record-block">
-                  <h3>Photo Match Details</h3>
-                  <ul class="record-list">
-                    <li><strong>Photo-Matched:</strong> Yes</li>
-                    <li><strong>Games Photo-Matched:</strong> Private</li>
-                    <li><strong>Photo-Matched By:</strong> MJA</li>
-                  </ul>
-                </div>
-
-                <details class="archive-disclosure archive-disclosure--nested mja-disclosure">
-                  <summary class="mja-disclosure-summary">Research &amp; Provenance<span class="mja-disclosure-indicator" aria-hidden="true"></span></summary>
+                </div><section class="verification-card aj1-verification-card">
+                  <h3 class="aj1-card-heading">Sample Photo Match</h3>
+                  <dl>
+                    <div class="aj1-field">
+                      <dt>Photo Matched By</dt>
+                      <dd>MJA</dd>
+                    </div>
+                  </dl>
+                  <p class="aj1-verification-note">Sample photo-match evidence is private; no verified game count is established.</p>
+                </section><section class="summary-card aj1-sale-card">
+                  <h3 class="aj1-card-heading">Sale Price<strong>$11,595</strong>
+                  </h3>
+                  <div class="aj1-sale-transaction">
+                    <dl>
+                      <div class="aj1-field">
+                        <dt>Sale Date</dt>
+                        <dd>November, 2013</dd>
+                      </div>
+                      <div class="aj1-field">
+                        <dt>Auction House</dt>
+                        <dd>SCP Auctions</dd>
+                      </div>
+                      <div class="aj1-field">
+                        <dt>Lot #</dt>
+                        <dd>619</dd>
+                      </div>
+                    </dl>
+                    <div class="aj1-card-links">
+                      <a
+                        href="https://catalogs.scpauctions.com/online-auctions/scp-auctions-inc/michael-jordan-signed-rookie-era-nike-air-jordan-shoes-with-inscriptions-best-wishes-and-my-very-best-ficke-loa-5960036"
+                        >View Sale Listing →</a>
+                      </div>
+                    </div>
+                  </section><section class="aj1-research">
+                  <h3>Research &amp; Provenance</h3>
+                  <p>An early red-liner sample made during the first days or weeks of testing, retaining red collars later dropped for production. The pair appears to have been worn or tested and is not documented as game-worn.</p>
+                  <details class="archive-disclosure mja-disclosure aj1-disclosure aj1-additional-research">
+                    <summary class="mja-disclosure-summary">Additional Research<span class="mja-disclosure-indicator" aria-hidden="true">
+                    </span>
+                  </summary>
                   <div class="archive-disclosure__body">
                     <ul class="provenance-list">
                       <li>
@@ -1477,9 +1254,7 @@
                     </ul>
                   </div>
                 </details>
-              </div>
-            </div>
-            <section
+                </section></div></div><section
               class="ownership-status-card ownership-status-card--unverified"
             >
               <div class="ownership-main">
@@ -1517,8 +1292,7 @@
                 publicly. Ownership changes should be reported directly to the
                 Archive and are recorded only after reverification.
               </p>
-            </section>
-          </article>
+            </section></article>
         </section>
 
         <!-- =========================================================
@@ -1534,43 +1308,10 @@
           data-verification="photo-matched"
          id="pair-f">
           <div class="artifact-record__divider"></div>
-
-          <header class="artifact-record__header">
-            <h2 class="artifact-record__title">
+          <header class="artifact-record__header"><h2 class="artifact-record__title">
               1986 Air Jordan I - “Double Lace”
-            </h2>
-
-            <div class="artifact-summary-bar">
-              <div class="artifact-summary-bar__grid">
-                <div>
-                  <span class="meta-label">Game Date</span
-                  ><span class="meta-value">October 26, 1985</span>
-                </div>
-                <div>
-                  <span class="meta-label">Opponent</span
-                  ><span class="meta-value">Detroit Pistons</span>
-                </div>
-                <div>
-                  <span class="meta-label">Usage</span
-                  ><span class="meta-value">1985-86 Season</span>
-                </div>
-                <div>
-                  <span class="meta-label">Verification</span
-                  ><span class="verification-badge photo-matched"
-                    >Photo Matched</span
-                  >
-                </div>
-                <div>
-                  <span class="meta-label">Public Example</span
-                  ><span class="meta-value">Yes</span>
-                </div>
-              </div>
-            </div>
-          </header>
-
-          <article class="artifact-card">
-            <div class="artifact-card__grid">
-              <div class="artifact-card__media">
+            </h2><p class="aj1-usage">1985-86 Season</p></header>
+          <article class="artifact-card"><div class="artifact-card__grid"><div class="artifact-card__media">
                 <div class="entry-image-media is-carousel">
                   <div class="carousel-track">
                     <figure class="carousel-slide">
@@ -1602,14 +1343,8 @@
                   </div>
                 </div>
 
-                <p class="artifact-caption">
-                  A rare pair of Air Jordan 1's from the start of 1985-86
-                  season.
-                </p>
-              </div>
-
-              <div class="artifact-card__content">
-                <div class="record-meta-strip">
+                <p class="artifact-caption">Publicly documented example.</p>
+              </div><div class="artifact-card__content"><div class="record-meta-strip">
                   <div>
                     <span class="meta-label">Archive Reference</span
                     ><span class="meta-value">Pair F</span>
@@ -1628,44 +1363,54 @@
                       >Rookie Era - Dual Autographs</span
                     >
                   </div>
-                </div>
-
-                <div class="record-callout">
-                  Worn during the start of the 1985-86 season pre injury, double
-                  laced with red and black laces.
-                </div>
-
-                <div class="record-block">
-                  <h3>Public Sale</h3>
-                  <ul class="record-list">
-                    <li>
-                      <strong>Auction House:</strong> Grey Flannel Auctions
-                    </li>
-                    <li><strong>Sale Date:</strong> November 16, 2025</li>
-                    <li><strong>Lot #:</strong> 123</li>
-                    <li><strong>Sale Price:</strong> $205,118</li>
-                  </ul>
-
-                  <p class="record-link">
-                    <a
-                      href="https://bid.greyflannelauctions.com/bids/bidplace?itemid=57264"
-                    >
-                      View Sale Listing <span>→</span>
-                    </a>
-                  </p>
-                </div>
-
-                <div class="record-block">
-                  <h3>Photo Match Details</h3>
-                  <ul class="record-list">
-                    <li><strong>Photo-Matched:</strong> Yes</li>
-                    <li><strong>Games Photo-Matched:</strong> 1</li>
-                    <li><strong>Photo-Matched By:</strong> MJA, SIA</li>
-                  </ul>
-                </div>
-
-                <details class="archive-disclosure archive-disclosure--nested mja-disclosure">
-                  <summary class="mja-disclosure-summary">Research &amp; Provenance<span class="mja-disclosure-indicator" aria-hidden="true"></span></summary>
+                </div><section class="verification-card aj1-verification-card">
+                  <h3 class="aj1-card-heading">Verified Games<strong>1</strong>
+                  </h3>
+                  <dl>
+                    <div class="aj1-field">
+                      <dt>Photo Matched By</dt>
+                      <dd>MJA, SIA</dd>
+                    </div>
+                    <div class="aj1-field">
+                      <dt>Game Date</dt>
+                      <dd>October 26, 1985</dd>
+                    </div>
+                    <div class="aj1-field">
+                      <dt>Opponent</dt>
+                      <dd>Detroit Pistons</dd>
+                    </div>
+                  </dl>
+                </section><section class="summary-card aj1-sale-card">
+                  <h3 class="aj1-card-heading">Sale Price<strong>$205,118</strong>
+                  </h3>
+                  <div class="aj1-sale-transaction">
+                    <dl>
+                      <div class="aj1-field">
+                        <dt>Sale Date</dt>
+                        <dd>November 16, 2025</dd>
+                      </div>
+                      <div class="aj1-field">
+                        <dt>Auction House</dt>
+                        <dd>Grey Flannel Auctions</dd>
+                      </div>
+                      <div class="aj1-field">
+                        <dt>Lot #</dt>
+                        <dd>123</dd>
+                      </div>
+                    </dl>
+                    <div class="aj1-card-links">
+                      <a
+                        href="https://bid.greyflannelauctions.com/bids/bidplace?itemid=57264"
+                        >View Sale Listing →</a>
+                      </div>
+                    </div>
+                  </section><section class="aj1-research">
+                  <h3>Research &amp; Provenance</h3>
+                  <p>A rare pair worn at the start of the 1985–86 season before Jordan’s injury, double-laced with red and black laces.</p>
+                  <details class="archive-disclosure mja-disclosure aj1-disclosure aj1-additional-research">
+                    <summary class="mja-disclosure-summary">Additional Research<span class="mja-disclosure-indicator" aria-hidden="true">
+                    </span>
+                  </summary>
                   <div class="archive-disclosure__body">
                     <ul class="provenance-list">
                       <li>
@@ -1680,9 +1425,7 @@
                     </ul>
                   </div>
                 </details>
-              </div>
-            </div>
-            <section
+                </section></div></div><section
               class="ownership-status-card ownership-status-card--unverified"
             >
               <div class="ownership-main">
@@ -1720,8 +1463,7 @@
                 publicly. Ownership changes should be reported directly to the
                 Archive and are recorded only after reverification.
               </p>
-            </section>
-          </article>
+            </section></article>
         </section>
 
         <!-- =========================================================
@@ -1737,43 +1479,10 @@
           data-verification="photo-matched"
          id="pair-g">
           <div class="artifact-record__divider"></div>
-
-          <header class="artifact-record__header">
-            <h2 class="artifact-record__title">
+          <header class="artifact-record__header"><h2 class="artifact-record__title">
               1986 Air Jordan I - “Dunk Sole Dual Logo”
-            </h2>
-
-            <div class="artifact-summary-bar">
-              <div class="artifact-summary-bar__grid">
-                <div>
-                  <span class="meta-label">Game Date</span
-                  ><span class="meta-value">April 1, 1986</span>
-                </div>
-                <div>
-                  <span class="meta-label">Opponent</span
-                  ><span class="meta-value">Milwaukee Bucks</span>
-                </div>
-                <div>
-                  <span class="meta-label">Usage</span
-                  ><span class="meta-value">1985-86 Season</span>
-                </div>
-                <div>
-                  <span class="meta-label">Verification</span
-                  ><span class="verification-badge photo-matched"
-                    >Photo Matched</span
-                  >
-                </div>
-                <div>
-                  <span class="meta-label">Public Example</span
-                  ><span class="meta-value">Yes</span>
-                </div>
-              </div>
-            </div>
-          </header>
-
-          <article class="artifact-card">
-            <div class="artifact-card__grid">
-              <div class="artifact-card__media">
+            </h2><p class="aj1-usage">1985-86 Season</p></header>
+          <article class="artifact-card"><div class="artifact-card__grid"><div class="artifact-card__media">
                 <div class="entry-image-media is-carousel">
                   <div class="carousel-track">
                     <figure class="carousel-slide">
@@ -1805,13 +1514,8 @@
                   </div>
                 </div>
 
-                <p class="artifact-caption">
-                  A modified Air Jordan with double logos and Nike Dunk soles.
-                </p>
-              </div>
-
-              <div class="artifact-card__content">
-                <div class="record-meta-strip">
+                <p class="artifact-caption">Publicly documented example.</p>
+              </div><div class="artifact-card__content"><div class="record-meta-strip">
                   <div>
                     <span class="meta-label">Archive Reference</span
                     ><span class="meta-value">Pair G</span>
@@ -1828,51 +1532,63 @@
                     <span class="meta-label">Signature</span
                     ><span class="meta-value">Rookie Era - Autograph</span>
                   </div>
-                </div>
-
-                <div class="record-callout">
-                  A modified pair worn post injury in 1986, during Jordan's come
-                  back.
-                </div>
-
-                <div class="record-block">
-                  <h3>Public Sale</h3>
-                  <ul class="record-list">
-                    <li><strong>Auction House:</strong> Heritage Auctions</li>
-                    <li><strong>Sale Date:</strong> February 26, 2022</li>
-                    <li><strong>Lot #:</strong> 80099</li>
-                    <li><strong>Sale Price:</strong> $675,000</li>
-                  </ul>
-
-                  <p class="record-link">
-                    <a
-                      href="https://sports.ha.com/itm/basketball/1986-michael-jordan-game-worn-and-signed-nike-air-jordan-1-sneakers-photo-matched-/a/50052-80099.s#"
-                    >
-                      View Sale Listing 2<span>→</span>
-                    </a>
-                  </p>
-                  <p class="record-link">
-                    <a
-                      href="https://www.sothebys.com/en/buy/auction/2020/sothebys-goldin-auctions-present-a-century-of-champions/1985-86-michael-jordan-game-used-signed-air-jordan?locale=en"
-                    >
-                      View Sale Listing 1<span>→</span>
-                    </a>
-                  </p>
-                </div>
-
-                <div class="record-block">
-                  <h3>Photo Match Details</h3>
-                  <ul class="record-list">
-                    <li><strong>Photo-Matched:</strong> Yes</li>
-                    <li><strong>Games Photo-Matched:</strong> 1</li>
-                    <li>
-                      <strong>Photo-Matched By:</strong> SIA, Photo-Match.com
-                    </li>
-                  </ul>
-                </div>
-
-                <details class="archive-disclosure archive-disclosure--nested mja-disclosure">
-                  <summary class="mja-disclosure-summary">Research &amp; Provenance<span class="mja-disclosure-indicator" aria-hidden="true"></span></summary>
+                </div><section class="verification-card aj1-verification-card">
+                  <h3 class="aj1-card-heading">Verified Games<strong>1</strong>
+                  </h3>
+                  <dl>
+                    <div class="aj1-field">
+                      <dt>Photo Matched By</dt>
+                      <dd>SIA, Photo-Match.com</dd>
+                    </div>
+                    <div class="aj1-field">
+                      <dt>Game Date</dt>
+                      <dd>April 1, 1986</dd>
+                    </div>
+                    <div class="aj1-field">
+                      <dt>Opponent</dt>
+                      <dd>Milwaukee Bucks</dd>
+                    </div>
+                  </dl>
+                </section><section class="summary-card aj1-sale-card">
+                  <h3 class="aj1-card-heading">Sale History</h3>
+                  <div class="aj1-sale-transaction">
+                    <h4 class="aj1-card-heading">Sale Price<strong>$675,000</strong>
+                    </h4>
+                    <dl>
+                      <div class="aj1-field">
+                        <dt>Sale Date</dt>
+                        <dd>February 26, 2022</dd>
+                      </div>
+                      <div class="aj1-field">
+                        <dt>Auction House</dt>
+                        <dd>Heritage Auctions</dd>
+                      </div>
+                      <div class="aj1-field">
+                        <dt>Lot #</dt>
+                        <dd>80099</dd>
+                      </div>
+                    </dl>
+                    <div class="aj1-card-links">
+                      <a
+                        href="https://sports.ha.com/itm/basketball/1986-michael-jordan-game-worn-and-signed-nike-air-jordan-1-sneakers-photo-matched-/a/50052-80099.s#"
+                        >View Sale Listing →</a>
+                      </div>
+                    </div>
+                    <div class="aj1-sale-transaction">
+                      <h4>Additional Sale Listing</h4>
+                      <div class="aj1-card-links">
+                        <a
+                          href="https://www.sothebys.com/en/buy/auction/2020/sothebys-goldin-auctions-present-a-century-of-champions/1985-86-michael-jordan-game-used-signed-air-jordan?locale=en"
+                          >View Sale Listing →</a>
+                        </div>
+                      </div>
+                    </section><section class="aj1-research">
+                  <h3>Research &amp; Provenance</h3>
+                  <p>A modified Air Jordan I with double Wings logos and Nike Dunk soles, worn during Jordan’s post-injury comeback in 1986.</p>
+                  <details class="archive-disclosure mja-disclosure aj1-disclosure aj1-additional-research">
+                    <summary class="mja-disclosure-summary">Additional Research<span class="mja-disclosure-indicator" aria-hidden="true">
+                    </span>
+                  </summary>
                   <div class="archive-disclosure__body">
                     <ul class="provenance-list">
                       <li>
@@ -1891,9 +1607,7 @@
                     </ul>
                   </div>
                 </details>
-              </div>
-            </div>
-            <section
+                </section></div></div><section
               class="ownership-status-card ownership-status-card--unverified"
             >
               <div class="ownership-main">
@@ -1931,8 +1645,7 @@
                 publicly. Ownership changes should be reported directly to the
                 Archive and are recorded only after reverification.
               </p>
-            </section>
-          </article>
+            </section></article>
         </section>
 
         <!-- =========================================================
@@ -1948,43 +1661,10 @@
           data-verification="photo-matched"
          id="pair-h">
           <div class="artifact-record__divider"></div>
-
-          <header class="artifact-record__header">
-            <h2 class="artifact-record__title">
+          <header class="artifact-record__header"><h2 class="artifact-record__title">
               1986 Air Jordan I - “Dunk Sole Dual Logo - 63 Points”
-            </h2>
-
-            <div class="artifact-summary-bar">
-              <div class="artifact-summary-bar__grid">
-                <div>
-                  <span class="meta-label">Game Date</span
-                  ><span class="meta-value">April 20, 1986</span>
-                </div>
-                <div>
-                  <span class="meta-label">Opponent</span
-                  ><span class="meta-value">Boston Celtics</span>
-                </div>
-                <div>
-                  <span class="meta-label">Usage</span
-                  ><span class="meta-value">1985-86 PostSeason</span>
-                </div>
-                <div>
-                  <span class="meta-label">Verification</span
-                  ><span class="verification-badge photo-matched"
-                    >Photo Matched</span
-                  >
-                </div>
-                <div>
-                  <span class="meta-label">Public Example</span
-                  ><span class="meta-value">Yes</span>
-                </div>
-              </div>
-            </div>
-          </header>
-
-          <article class="artifact-card">
-            <div class="artifact-card__grid">
-              <div class="artifact-card__media">
+            </h2><p class="aj1-usage">1985-86 PostSeason</p></header>
+          <article class="artifact-card"><div class="artifact-card__grid"><div class="artifact-card__media">
                 <div class="entry-image-media is-carousel">
                   <div class="carousel-track">
                     <figure class="carousel-slide">
@@ -2016,14 +1696,8 @@
                   </div>
                 </div>
 
-                <p class="artifact-caption">
-                  Air Jordan, double logos and Nike Dunk soles - worn in game 2
-                  of the playoffs.
-                </p>
-              </div>
-
-              <div class="artifact-card__content">
-                <div class="record-meta-strip">
+                <p class="artifact-caption">Publicly documented example.</p>
+              </div><div class="artifact-card__content"><div class="record-meta-strip">
                   <div>
                     <span class="meta-label">Archive Reference</span
                     ><span class="meta-value">Pair H</span>
@@ -2042,28 +1716,30 @@
                       >Rookie Era - Dual Autographs</span
                     >
                   </div>
-                </div>
-
-                <div class="record-callout">
-                  Worn during Jordan's massive show of 63 points at the Boston
-                  Garden in a double overtime thriller.
-                </div>
-
-                <div class="record-block">
-                  <h3>Privately Held</h3>
-                </div>
-
-                <div class="record-block">
-                  <h3>Photo Match Details</h3>
-                  <ul class="record-list">
-                    <li><strong>Photo-Matched:</strong> Yes</li>
-                    <li><strong>Games Photo-Matched:</strong> 1</li>
-                    <li><strong>Photo-Matched By:</strong> MJA</li>
-                  </ul>
-                </div>
-
-                <details class="archive-disclosure archive-disclosure--nested mja-disclosure">
-                  <summary class="mja-disclosure-summary">Research &amp; Provenance<span class="mja-disclosure-indicator" aria-hidden="true"></span></summary>
+                </div><section class="verification-card aj1-verification-card">
+                  <h3 class="aj1-card-heading">Verified Games<strong>1</strong>
+                  </h3>
+                  <dl>
+                    <div class="aj1-field">
+                      <dt>Photo Matched By</dt>
+                      <dd>MJA</dd>
+                    </div>
+                    <div class="aj1-field">
+                      <dt>Game Date</dt>
+                      <dd>April 20, 1986</dd>
+                    </div>
+                    <div class="aj1-field">
+                      <dt>Opponent</dt>
+                      <dd>Boston Celtics</dd>
+                    </div>
+                  </dl>
+                </section><section class="aj1-research">
+                  <h3>Research &amp; Provenance</h3>
+                  <p>A double-logo, Nike Dunk-soled pair worn in Game 2 of the 1986 playoffs, when Jordan scored 63 points at Boston Garden in double overtime.</p>
+                  <details class="archive-disclosure mja-disclosure aj1-disclosure aj1-additional-research">
+                    <summary class="mja-disclosure-summary">Additional Research<span class="mja-disclosure-indicator" aria-hidden="true">
+                    </span>
+                  </summary>
                   <div class="archive-disclosure__body">
                     <ul class="provenance-list">
                       <li>
@@ -2087,9 +1763,9 @@
                     </ul>
                   </div>
                 </details>
-              </div>
-            </div>
-            <section
+                </section><div class="record-block">
+                  <h3>Privately Held</h3>
+                </div></div></div><section
               class="ownership-status-card ownership-status-card--unverified"
             >
               <div class="ownership-main">
@@ -2127,8 +1803,7 @@
                 publicly. Ownership changes should be reported directly to the
                 Archive and are recorded only after reverification.
               </p>
-            </section>
-          </article>
+            </section></article>
         </section>
 
         <!-- =========================================================
@@ -2144,43 +1819,10 @@
           data-verification="photo-matched"
          id="pair-i">
           <div class="artifact-record__divider"></div>
-
-          <header class="artifact-record__header">
-            <h2 class="artifact-record__title">
+          <header class="artifact-record__header"><h2 class="artifact-record__title">
               1984 Air Jordan I - Prototype - “JUMPMAN”
-            </h2>
-
-            <div class="artifact-summary-bar">
-              <div class="artifact-summary-bar__grid">
-                <div>
-                  <span class="meta-label">Game Date</span
-                  ><span class="meta-value">None</span>
-                </div>
-                <div>
-                  <span class="meta-label">Opponent</span
-                  ><span class="meta-value">None</span>
-                </div>
-                <div>
-                  <span class="meta-label">Usage</span
-                  ><span class="meta-value">1984-85 Season</span>
-                </div>
-                <div>
-                  <span class="meta-label">Verification</span
-                  ><span class="verification-badge photo-matched"
-                    >Photo Matched</span
-                  >
-                </div>
-                <div>
-                  <span class="meta-label">Public Example</span
-                  ><span class="meta-value">Yes</span>
-                </div>
-              </div>
-            </div>
-          </header>
-
-          <article class="artifact-card">
-            <div class="artifact-card__grid">
-              <div class="artifact-card__media">
+            </h2><p class="aj1-usage">1984-85 Season</p></header>
+          <article class="artifact-card"><div class="artifact-card__grid"><div class="artifact-card__media">
                 <div class="entry-image-media is-carousel">
                   <div class="carousel-track">
                     <figure class="carousel-slide">
@@ -2220,13 +1862,8 @@
                   </div>
                 </div>
 
-                <p class="artifact-caption">
-                  The earliest known pair of Air Jordan I known to exist.
-                </p>
-              </div>
-
-              <div class="artifact-card__content">
-                <div class="record-meta-strip">
+                <p class="artifact-caption">Publicly documented example.</p>
+              </div><div class="artifact-card__content"><div class="record-meta-strip">
                   <div>
                     <span class="meta-label">Archive Reference</span
                     ><span class="meta-value">Pair I</span>
@@ -2245,14 +1882,41 @@
                       >Rookie Era - Dual Autographs</span
                     >
                   </div>
-                </div>
-
-                <div class="record-callout">
-                  Worn during the most famous image ever, the JUMPMAN logo image
-                  known around the world.
-                </div>
-
-                <div class="record-block">
+                </div><section class="verification-card aj1-verification-card">
+                  <h3 class="aj1-card-heading">Promotional Photo Match</h3>
+                  <dl>
+                    <div class="aj1-field">
+                      <dt>Photo Matched By</dt>
+                      <dd>MJA</dd>
+                    </div>
+                    <div class="aj1-field">
+                      <dt>Photo Matched To</dt>
+                      <dd>Nike Photo Shoot
+                        "JumpMan logo"</dd>
+                      </div>
+                    </dl>
+                    <p class="aj1-verification-note">Promotional photographs; no verified game-use count.</p>
+                  </section><section class="aj1-research">
+                  <h3>Research &amp; Provenance</h3>
+                  <p>The earliest known Air Jordan I pair known to exist, worn in the Nike photoshoot that produced the internationally recognized Jumpman image.</p>
+                  <details class="archive-disclosure mja-disclosure aj1-disclosure aj1-additional-research">
+                    <summary class="mja-disclosure-summary">Additional Research<span class="mja-disclosure-indicator" aria-hidden="true">
+                    </span>
+                  </summary>
+                  <div class="archive-disclosure__body">
+                    <ul class="provenance-list">
+                      <li>
+                        Privately owned by Michael Jordan’s childhood friend.
+                      </li>
+                      <li>
+                        Supporting evidence is held within the archive,
+                        including material through photographic negatives and
+                        original behind the scenes photography.
+                      </li>
+                    </ul>
+                  </div>
+                </details>
+                </section><div class="record-block">
                   <h3>Privately Held</h3>
                   <ul class="record-list">
                     <li>
@@ -2273,38 +1937,7 @@
                       Video Link <span>→</span>
                     </a>
                   </p>
-                </div>
-
-                <div class="record-block">
-                  <h3>Photo Match Details</h3>
-                  <ul class="record-list">
-                    <li><strong>Photo-Matched:</strong> Yes</li>
-                    <li>
-                      <strong>Photo-Matched To:</strong> Nike Photo Shoot
-                      "JumpMan logo"
-                    </li>
-                    <li><strong>Photo-Matched By:</strong> MJA</li>
-                  </ul>
-                </div>
-
-                <details class="archive-disclosure archive-disclosure--nested mja-disclosure">
-                  <summary class="mja-disclosure-summary">Research &amp; Provenance<span class="mja-disclosure-indicator" aria-hidden="true"></span></summary>
-                  <div class="archive-disclosure__body">
-                    <ul class="provenance-list">
-                      <li>
-                        Privately owned by Michael Jordan’s childhood friend.
-                      </li>
-                      <li>
-                        Supporting evidence is held within the archive,
-                        including material through photographic negatives and
-                        original behind the scenes photography.
-                      </li>
-                    </ul>
-                  </div>
-                </details>
-              </div>
-            </div>
-            <section
+                </div></div></div><section
               class="ownership-status-card ownership-status-card--unverified"
             >
               <div class="ownership-main">
@@ -2342,8 +1975,7 @@
                 publicly. Ownership changes should be reported directly to the
                 Archive and are recorded only after reverification.
               </p>
-            </section>
-          </article>
+            </section></article>
         </section>
 
         <!-- =========================================================
@@ -2359,43 +1991,10 @@
           data-verification="photo-matched"
          id="pair-j">
           <div class="artifact-record__divider"></div>
-
-          <header class="artifact-record__header">
-            <h2 class="artifact-record__title">
+          <header class="artifact-record__header"><h2 class="artifact-record__title">
               1985 Air Jordan I TYPS - "Ankle Strap”
-            </h2>
-
-            <div class="artifact-summary-bar">
-              <div class="artifact-summary-bar__grid">
-                <div>
-                  <span class="meta-label">Game Date</span
-                  ><span class="meta-value">March 1986</span>
-                </div>
-                <div>
-                  <span class="meta-label">Opponent</span
-                  ><span class="meta-value">Private</span>
-                </div>
-                <div>
-                  <span class="meta-label">Usage</span
-                  ><span class="meta-value">1985-86 Season</span>
-                </div>
-                <div>
-                  <span class="meta-label">Verification</span
-                  ><span class="verification-badge photo-matched"
-                    >Photo Matched</span
-                  >
-                </div>
-                <div>
-                  <span class="meta-label">Public Example</span
-                  ><span class="meta-value">Yes</span>
-                </div>
-              </div>
-            </div>
-          </header>
-
-          <article class="artifact-card">
-            <div class="artifact-card__grid">
-              <div class="artifact-card__media">
+            </h2><p class="aj1-usage">1985-86 Season</p></header>
+          <article class="artifact-card"><div class="artifact-card__grid"><div class="artifact-card__media">
                 <div class="entry-image-media is-carousel">
                   <div class="carousel-track">
                     <figure class="carousel-slide">
@@ -2435,13 +2034,8 @@
                   </div>
                 </div>
 
-                <p class="artifact-caption">
-                  A modified pair of Air Jordans worn in 1986.
-                </p>
-              </div>
-
-              <div class="artifact-card__content">
-                <div class="record-meta-strip">
+                <p class="artifact-caption">Publicly documented example.</p>
+              </div><div class="artifact-card__content"><div class="record-meta-strip">
                   <div>
                     <span class="meta-label">Archive Reference</span
                     ><span class="meta-value">Pair J</span>
@@ -2458,42 +2052,54 @@
                     <span class="meta-label">Signature</span
                     ><span class="meta-value">Rookie Era - Faded</span>
                   </div>
-                </div>
-
-                <div class="record-callout">
-                  A customized Air Jordan 1 made specifically for Jordan upon
-                  his return from ankle injury.
-                </div>
-
-                <div class="record-block">
-                  <h3>Public Sale</h3>
-                  <ul class="record-list">
-                    <li><strong>Auction House:</strong> Heritage Auctions</li>
-                    <li><strong>Sale Date:</strong> November 19, 2017</li>
-                    <li><strong>Lot #:</strong> 50014</li>
-                    <li><strong>Sale Price:</strong> $55,000</li>
-                  </ul>
-
-                  <p class="record-link">
-                    <a
-                      href="https://sports.ha.com/itm/basketball-collectibles/others/1985-86-michael-jordan-game-worn-and-signed-air-jordan-i-sneakers-with-post-injury-modification/a/7220-50014.s#"
-                    >
-                      View Sale Listing<span>→</span>
-                    </a>
-                  </p>
-                </div>
-
-                <div class="record-block">
-                  <h3>Photo Match Details</h3>
-                  <ul class="record-list">
-                    <li><strong>Photo-Matched:</strong> Yes</li>
-                    <li><strong>Games Photo-Matched:</strong> 1</li>
-                    <li><strong>Photo-Matched By:</strong> MJA</li>
-                  </ul>
-                </div>
-
-                <details class="archive-disclosure archive-disclosure--nested mja-disclosure">
-                  <summary class="mja-disclosure-summary">Research &amp; Provenance<span class="mja-disclosure-indicator" aria-hidden="true"></span></summary>
+                </div><section class="verification-card aj1-verification-card">
+                  <h3 class="aj1-card-heading">Verified Games<strong>1</strong>
+                  </h3>
+                  <dl>
+                    <div class="aj1-field">
+                      <dt>Photo Matched By</dt>
+                      <dd>MJA</dd>
+                    </div>
+                    <div class="aj1-field">
+                      <dt>Game Date</dt>
+                      <dd>March 1986</dd>
+                    </div>
+                    <div class="aj1-field">
+                      <dt>Opponent</dt>
+                      <dd>Private</dd>
+                    </div>
+                  </dl>
+                </section><section class="summary-card aj1-sale-card">
+                  <h3 class="aj1-card-heading">Sale Price<strong>$55,000</strong>
+                  </h3>
+                  <div class="aj1-sale-transaction">
+                    <dl>
+                      <div class="aj1-field">
+                        <dt>Sale Date</dt>
+                        <dd>November 19, 2017</dd>
+                      </div>
+                      <div class="aj1-field">
+                        <dt>Auction House</dt>
+                        <dd>Heritage Auctions</dd>
+                      </div>
+                      <div class="aj1-field">
+                        <dt>Lot #</dt>
+                        <dd>50014</dd>
+                      </div>
+                    </dl>
+                    <div class="aj1-card-links">
+                      <a
+                        href="https://sports.ha.com/itm/basketball-collectibles/others/1985-86-michael-jordan-game-worn-and-signed-air-jordan-i-sneakers-with-post-injury-modification/a/7220-50014.s#"
+                        >View Sale Listing →</a>
+                      </div>
+                    </div>
+                  </section><section class="aj1-research">
+                  <h3>Research &amp; Provenance</h3>
+                  <p>A customized Air Jordan I with ankle straps, made specifically for Jordan upon his return from ankle injury in 1986.</p>
+                  <details class="archive-disclosure mja-disclosure aj1-disclosure aj1-additional-research">
+                    <summary class="mja-disclosure-summary">Additional Research<span class="mja-disclosure-indicator" aria-hidden="true">
+                    </span>
+                  </summary>
                   <div class="archive-disclosure__body">
                     <ul class="provenance-list">
                       <li>
@@ -2504,9 +2110,7 @@
                     </ul>
                   </div>
                 </details>
-              </div>
-            </div>
-            <section
+                </section></div></div><section
               class="ownership-status-card ownership-status-card--unverified"
             >
               <div class="ownership-main">
@@ -2544,8 +2148,7 @@
                 publicly. Ownership changes should be reported directly to the
                 Archive and are recorded only after reverification.
               </p>
-            </section>
-          </article>
+            </section></article>
         </section>
 
         <!-- =========================================================
@@ -2561,43 +2164,10 @@
           data-verification="photo-matched"
          id="pair-k">
           <div class="artifact-record__divider"></div>
-
-          <header class="artifact-record__header">
-            <h2 class="artifact-record__title">
+          <header class="artifact-record__header"><h2 class="artifact-record__title">
               1985 Air Jordan I TYPS - "Ankle Strap”
-            </h2>
-
-            <div class="artifact-summary-bar">
-              <div class="artifact-summary-bar__grid">
-                <div>
-                  <span class="meta-label">Game Date</span
-                  ><span class="meta-value">March 29, 1986</span>
-                </div>
-                <div>
-                  <span class="meta-label">Opponent</span
-                  ><span class="meta-value">New York Knicks</span>
-                </div>
-                <div>
-                  <span class="meta-label">Usage</span
-                  ><span class="meta-value">1985-86 Season</span>
-                </div>
-                <div>
-                  <span class="meta-label">Verification</span
-                  ><span class="verification-badge photo-matched"
-                    >Photo Matched</span
-                  >
-                </div>
-                <div>
-                  <span class="meta-label">Public Example</span
-                  ><span class="meta-value">Yes</span>
-                </div>
-              </div>
-            </div>
-          </header>
-
-          <article class="artifact-card">
-            <div class="artifact-card__grid">
-              <div class="artifact-card__media">
+            </h2><p class="aj1-usage">1985-86 Season</p></header>
+          <article class="artifact-card"><div class="artifact-card__grid"><div class="artifact-card__media">
                 <div class="entry-image-media is-carousel">
                   <div class="carousel-track">
                     <figure class="carousel-slide">
@@ -2636,13 +2206,8 @@
                   </div>
                 </div>
 
-                <p class="artifact-caption">
-                  A modified pair of Air Jordans worn in 1986.
-                </p>
-              </div>
-
-              <div class="artifact-card__content">
-                <div class="record-meta-strip">
+                <p class="artifact-caption">Publicly documented example.</p>
+              </div><div class="artifact-card__content"><div class="record-meta-strip">
                   <div>
                     <span class="meta-label">Archive Reference</span
                     ><span class="meta-value">Pair K</span>
@@ -2661,42 +2226,54 @@
                       >Rookie Era - Dual Autographs</span
                     >
                   </div>
-                </div>
-
-                <div class="record-callout">
-                  A customized Air Jordan 1 made specifically for Jordan upon
-                  his return from ankle injury.
-                </div>
-
-                <div class="record-block">
-                  <h3>Public Sale</h3>
-                  <ul class="record-list">
-                    <li><strong>Auction House:</strong> Gotta Have Rock</li>
-                    <li><strong>Sale Date:</strong> August 01, 2020</li>
-                    <li><strong>Lot #:</strong> 2</li>
-                    <li><strong>Sale Price:</strong> $379,757</li>
-                  </ul>
-
-                  <p class="record-link">
-                    <a
-                      href="https://gottahaverockandroll.com/michael_jordan_1985_86_game_worn_and_signed_post_i-lot31001.aspx"
-                    >
-                      View Sale Listing<span>→</span>
-                    </a>
-                  </p>
-                </div>
-
-                <div class="record-block">
-                  <h3>Photo Match Details</h3>
-                  <ul class="record-list">
-                    <li><strong>Photo-Matched:</strong> Yes</li>
-                    <li><strong>Games Photo-Matched:</strong> 1</li>
-                    <li><strong>Photo-Matched By:</strong> MJA</li>
-                  </ul>
-                </div>
-
-                <details class="archive-disclosure archive-disclosure--nested mja-disclosure">
-                  <summary class="mja-disclosure-summary">Research &amp; Provenance<span class="mja-disclosure-indicator" aria-hidden="true"></span></summary>
+                </div><section class="verification-card aj1-verification-card">
+                  <h3 class="aj1-card-heading">Verified Games<strong>1</strong>
+                  </h3>
+                  <dl>
+                    <div class="aj1-field">
+                      <dt>Photo Matched By</dt>
+                      <dd>MJA</dd>
+                    </div>
+                    <div class="aj1-field">
+                      <dt>Game Date</dt>
+                      <dd>March 29, 1986</dd>
+                    </div>
+                    <div class="aj1-field">
+                      <dt>Opponent</dt>
+                      <dd>New York Knicks</dd>
+                    </div>
+                  </dl>
+                </section><section class="summary-card aj1-sale-card">
+                  <h3 class="aj1-card-heading">Sale Price<strong>$379,757</strong>
+                  </h3>
+                  <div class="aj1-sale-transaction">
+                    <dl>
+                      <div class="aj1-field">
+                        <dt>Sale Date</dt>
+                        <dd>August 01, 2020</dd>
+                      </div>
+                      <div class="aj1-field">
+                        <dt>Auction House</dt>
+                        <dd>Gotta Have Rock</dd>
+                      </div>
+                      <div class="aj1-field">
+                        <dt>Lot #</dt>
+                        <dd>2</dd>
+                      </div>
+                    </dl>
+                    <div class="aj1-card-links">
+                      <a
+                        href="https://gottahaverockandroll.com/michael_jordan_1985_86_game_worn_and_signed_post_i-lot31001.aspx"
+                        >View Sale Listing →</a>
+                      </div>
+                    </div>
+                  </section><section class="aj1-research">
+                  <h3>Research &amp; Provenance</h3>
+                  <p>A customized Air Jordan I with ankle straps, made specifically for Jordan upon his return from ankle injury in 1986.</p>
+                  <details class="archive-disclosure mja-disclosure aj1-disclosure aj1-additional-research">
+                    <summary class="mja-disclosure-summary">Additional Research<span class="mja-disclosure-indicator" aria-hidden="true">
+                    </span>
+                  </summary>
                   <div class="archive-disclosure__body">
                     <ul class="provenance-list">
                       <li>
@@ -2707,9 +2284,7 @@
                     </ul>
                   </div>
                 </details>
-              </div>
-            </div>
-            <section
+                </section><aside class="archive-related archive-related--record" aria-label="Related research"><h2>Related Research</h2><ul><li><a href="documented-work.html#portfolio-198586-air-jordan-i-pair-k">Client Portfolio: 1985–86 Air Jordan I TYPS “Ankle Strap” <span aria-hidden="true">→</span></a></li></ul></aside></div></div><section
               class="ownership-status-card ownership-status-card--unverified"
             >
               <div class="ownership-main">
@@ -2747,10 +2322,8 @@
                 publicly. Ownership changes should be reported directly to the
                 Archive and are recorded only after reverification.
               </p>
-            </section>
-          </article>
-        <aside class="archive-related archive-related--record" aria-label="Related research"><h2>Related Research</h2><ul><li><a href="documented-work.html#portfolio-198586-air-jordan-i-pair-k">Client Portfolio: 1985–86 Air Jordan I TYPS “Ankle Strap” <span aria-hidden="true">→</span></a></li></ul></aside>
-</section>
+            </section></article>
+        </section>
 
         <!-- =========================================================
          EXAMPLE L
@@ -2765,39 +2338,8 @@
           data-verification="coded"
          id="pair-l">
           <div class="artifact-record__divider"></div>
-
-          <header class="artifact-record__header">
-            <h2 class="artifact-record__title">1985 Air Jordan I TYPS</h2>
-
-            <div class="artifact-summary-bar">
-              <div class="artifact-summary-bar__grid">
-                <div>
-                  <span class="meta-label">Game Date</span
-                  ><span class="meta-value">Unknown</span>
-                </div>
-                <div>
-                  <span class="meta-label">Opponent</span
-                  ><span class="meta-value">NY Knicks</span>
-                </div>
-                <div>
-                  <span class="meta-label">Usage</span
-                  ><span class="meta-value">1984-85 Season</span>
-                </div>
-                <div>
-                  <span class="meta-label">Verification</span
-                  ><span class="verification-badge coded">Verified Code</span>
-                </div>
-                <div>
-                  <span class="meta-label">Public Example</span
-                  ><span class="meta-value">Yes</span>
-                </div>
-              </div>
-            </div>
-          </header>
-
-          <article class="artifact-card">
-            <div class="artifact-card__grid">
-              <div class="artifact-card__media">
+          <header class="artifact-record__header"><h2 class="artifact-record__title">1985 Air Jordan I TYPS</h2><p class="aj1-usage">1984-85 Season</p></header>
+          <article class="artifact-card"><div class="artifact-card__grid"><div class="artifact-card__media">
                 <div class="entry-image-media is-carousel">
                   <div class="carousel-track">
                     <figure class="carousel-slide">
@@ -2829,13 +2371,8 @@
                   </div>
                 </div>
 
-                <p class="artifact-caption">
-                  Air Jordan I - TYPS, artifact shown with game wear.
-                </p>
-              </div>
-
-              <div class="artifact-card__content">
-                <div class="record-meta-strip">
+                <p class="artifact-caption">Publicly documented example.</p>
+              </div><div class="artifact-card__content"><div class="record-meta-strip">
                   <div>
                     <span class="meta-label">Archive Reference</span
                     ><span class="meta-value">Pair L</span>
@@ -2854,42 +2391,45 @@
                       >Rookie Era - Dual Autographs</span
                     >
                   </div>
-                </div>
-
-                <div class="record-callout">
-                  Attributed to a New York Knicks game from Madison Square
-                  Garden.
-                </div>
-
-                <div class="record-block">
-                  <h3>Public Sale</h3>
-                  <ul class="record-list">
-                    <li><strong>Auction House:</strong> SCP Auctions</li>
-                    <li><strong>Sale Date:</strong> May 18, 2014</li>
-                    <li><strong>Lot #:</strong> 907</li>
-                    <li><strong>Sale Price:</strong> $14,700</li>
-                  </ul>
-
-                  <p class="record-link">
-                    <a
-                      href="https://catalogs.scpauctions.com/online-auctions/scp-auctions-inc/c-1984-86-michael-jordan-game-worn-and-autographed-nike-air-jordan-shoes-msg-security-guard-loa-5963045"
-                    >
-                      View Sale Listing<span>→</span>
-                    </a>
-                  </p>
-                </div>
-
-                <div class="record-block">
-                  <h3>Photo Match Details</h3>
-                  <ul class="record-list">
-                    <li><strong>Photo-Matched:</strong> No</li>
-                    <li><strong>Games Photo-Matched:</strong> 0</li>
-                    <li><strong>Photo-Matched By:</strong> None</li>
-                  </ul>
-                </div>
-
-                <details class="archive-disclosure archive-disclosure--nested mja-disclosure">
-                  <summary class="mja-disclosure-summary">Research &amp; Provenance<span class="mja-disclosure-indicator" aria-hidden="true"></span></summary>
+                </div><section class="verification-card aj1-verification-card">
+                  <h3 class="aj1-card-heading">Coding Verified</h3>
+                  <dl>
+                    <div class="aj1-field">
+                      <dt>Attributed Opponent</dt>
+                      <dd>NY Knicks</dd>
+                    </div>
+                  </dl>
+                </section><section class="summary-card aj1-sale-card">
+                  <h3 class="aj1-card-heading">Sale Price<strong>$14,700</strong>
+                  </h3>
+                  <div class="aj1-sale-transaction">
+                    <dl>
+                      <div class="aj1-field">
+                        <dt>Sale Date</dt>
+                        <dd>May 18, 2014</dd>
+                      </div>
+                      <div class="aj1-field">
+                        <dt>Auction House</dt>
+                        <dd>SCP Auctions</dd>
+                      </div>
+                      <div class="aj1-field">
+                        <dt>Lot #</dt>
+                        <dd>907</dd>
+                      </div>
+                    </dl>
+                    <div class="aj1-card-links">
+                      <a
+                        href="https://catalogs.scpauctions.com/online-auctions/scp-auctions-inc/c-1984-86-michael-jordan-game-worn-and-autographed-nike-air-jordan-shoes-msg-security-guard-loa-5963045"
+                        >View Sale Listing →</a>
+                      </div>
+                    </div>
+                  </section><section class="aj1-research">
+                  <h3>Research &amp; Provenance</h3>
+                  <p>A TYPS pair displaying game wear, attributed to a New York Knicks game at Madison Square Garden during Jordan’s rookie season.</p>
+                  <details class="archive-disclosure mja-disclosure aj1-disclosure aj1-additional-research">
+                    <summary class="mja-disclosure-summary">Additional Research<span class="mja-disclosure-indicator" aria-hidden="true">
+                    </span>
+                  </summary>
                   <div class="archive-disclosure__body">
                     <ul class="provenance-list">
                       <li>
@@ -2904,9 +2444,7 @@
                     </ul>
                   </div>
                 </details>
-              </div>
-            </div>
-            <section
+                </section></div></div><section
               class="ownership-status-card ownership-status-card--unverified"
             >
               <div class="ownership-main">
@@ -2944,8 +2482,7 @@
                 publicly. Ownership changes should be reported directly to the
                 Archive and are recorded only after reverification.
               </p>
-            </section>
-          </article>
+            </section></article>
         </section>
 
         <!-- =========================================================
@@ -2961,39 +2498,8 @@
           data-verification="coded"
          id="pair-m">
           <div class="artifact-record__divider"></div>
-
-          <header class="artifact-record__header">
-            <h2 class="artifact-record__title">1986 Air Jordan 1.5</h2>
-
-            <div class="artifact-summary-bar">
-              <div class="artifact-summary-bar__grid">
-                <div>
-                  <span class="meta-label">Game Date</span
-                  ><span class="meta-value">Unknown</span>
-                </div>
-                <div>
-                  <span class="meta-label">Opponent</span
-                  ><span class="meta-value">Unknown</span>
-                </div>
-                <div>
-                  <span class="meta-label">Usage</span
-                  ><span class="meta-value">1985-86 Season</span>
-                </div>
-                <div>
-                  <span class="meta-label">Verification</span
-                  ><span class="verification-badge coded">Verified Code</span>
-                </div>
-                <div>
-                  <span class="meta-label">Public Example</span
-                  ><span class="meta-value">Yes</span>
-                </div>
-              </div>
-            </div>
-          </header>
-
-          <article class="artifact-card">
-            <div class="artifact-card__grid">
-              <div class="artifact-card__media">
+          <header class="artifact-record__header"><h2 class="artifact-record__title">1986 Air Jordan 1.5</h2><p class="aj1-usage">1985-86 Season</p></header>
+          <article class="artifact-card"><div class="artifact-card__grid"><div class="artifact-card__media">
                 <div class="entry-image-media is-carousel">
                   <div class="carousel-track">
                     <figure class="carousel-slide">
@@ -3033,20 +2539,15 @@
                   </div>
                 </div>
 
-                <p class="artifact-caption">
-                  Air Jordan 1.5 featuring an early Air Jordan II mid-sole.
-                </p>
-              </div>
-
-              <div class="artifact-card__content">
-                <div class="record-meta-strip">
+                <p class="artifact-caption">Publicly documented example.</p>
+              </div><div class="artifact-card__content"><div class="record-meta-strip">
                   <div>
                     <span class="meta-label">Archive Reference</span
                     ><span class="meta-value">Pair M</span>
                   </div>
                   <div>
                     <span class="meta-label">Production Code</span
-                    ><span class="meta-value"></span>
+                    ><span class="meta-value">Not documented</span>
                   </div>
                   <div>
                     <span class="meta-label">Size</span
@@ -3056,42 +2557,39 @@
                     <span class="meta-label">Signature</span
                     ><span class="meta-value">None</span>
                   </div>
-                </div>
-
-                <div class="record-callout">
-                  Worn during the early days, back from ankle injury and likely
-                  to test the upcoming Air Jordan II mid-sole.
-                </div>
-
-                <div class="record-block">
-                  <h3>Public Sale</h3>
-                  <ul class="record-list">
-                    <li><strong>Auction House:</strong> Heritage Auctions</li>
-                    <li><strong>Sale Date:</strong> February 27, 2021</li>
-                    <li><strong>Lot #:</strong> 907</li>
-                    <li><strong>Sale Price:</strong> $105,000</li>
-                  </ul>
-
-                  <p class="record-link">
-                    <a
-                      href="https://sports.ha.com/itm/basketball-collectibles/others/1984-85-michael-jordan-worn-air-jordan-i-rookie-prototype-sneakers/a/50038-80106.s?ic4=GalleryView-Thumbnail-071515"
-                    >
-                      View Sale Listing<span>→</span>
-                    </a>
-                  </p>
-                </div>
-
-                <div class="record-block">
-                  <h3>Photo Match Details</h3>
-                  <ul class="record-list">
-                    <li><strong>Photo-Matched:</strong> No</li>
-                    <li><strong>Games Photo-Matched:</strong> 0</li>
-                    <li><strong>Photo-Matched By:</strong> None</li>
-                  </ul>
-                </div>
-
-                <details class="archive-disclosure archive-disclosure--nested mja-disclosure">
-                  <summary class="mja-disclosure-summary">Research &amp; Provenance<span class="mja-disclosure-indicator" aria-hidden="true"></span></summary>
+                </div><section class="verification-card aj1-verification-card">
+                  <h3 class="aj1-card-heading">Coding Verified</h3>
+                </section><section class="summary-card aj1-sale-card">
+                  <h3 class="aj1-card-heading">Sale Price<strong>$105,000</strong>
+                  </h3>
+                  <div class="aj1-sale-transaction">
+                    <dl>
+                      <div class="aj1-field">
+                        <dt>Sale Date</dt>
+                        <dd>February 27, 2021</dd>
+                      </div>
+                      <div class="aj1-field">
+                        <dt>Auction House</dt>
+                        <dd>Heritage Auctions</dd>
+                      </div>
+                      <div class="aj1-field">
+                        <dt>Lot #</dt>
+                        <dd>907</dd>
+                      </div>
+                    </dl>
+                    <div class="aj1-card-links">
+                      <a
+                        href="https://sports.ha.com/itm/basketball-collectibles/others/1984-85-michael-jordan-worn-air-jordan-i-rookie-prototype-sneakers/a/50038-80106.s?ic4=GalleryView-Thumbnail-071515"
+                        >View Sale Listing →</a>
+                      </div>
+                    </div>
+                  </section><section class="aj1-research">
+                  <h3>Research &amp; Provenance</h3>
+                  <p>An Air Jordan 1.5 featuring an early Air Jordan II midsole, attributed to Jordan’s early return from ankle injury and likely testing of the upcoming sole design.</p>
+                  <details class="archive-disclosure mja-disclosure aj1-disclosure aj1-additional-research">
+                    <summary class="mja-disclosure-summary">Additional Research<span class="mja-disclosure-indicator" aria-hidden="true">
+                    </span>
+                  </summary>
                   <div class="archive-disclosure__body">
                     <ul class="provenance-list">
                       <li>
@@ -3107,9 +2605,7 @@
                     </ul>
                   </div>
                 </details>
-              </div>
-            </div>
-            <section
+                </section></div></div><section
               class="ownership-status-card ownership-status-card--unverified"
             >
               <div class="ownership-main">
@@ -3147,8 +2643,7 @@
                 publicly. Ownership changes should be reported directly to the
                 Archive and are recorded only after reverification.
               </p>
-            </section>
-          </article>
+            </section></article>
         </section>
 
         <!-- =========================================================
@@ -3164,43 +2659,10 @@
           data-verification="photo-matched"
          id="pair-n">
           <div class="artifact-record__divider"></div>
-
-          <header class="artifact-record__header">
-            <h2 class="artifact-record__title">
+          <header class="artifact-record__header"><h2 class="artifact-record__title">
               1986 Air Jordan I - “Dunk Sole Dual Logo”
-            </h2>
-
-            <div class="artifact-summary-bar">
-              <div class="artifact-summary-bar__grid">
-                <div>
-                  <span class="meta-label">Game Date</span
-                  ><span class="meta-value">April 08, 1986</span>
-                </div>
-                <div>
-                  <span class="meta-label">Opponent</span
-                  ><span class="meta-value">Atlanta Hawks</span>
-                </div>
-                <div>
-                  <span class="meta-label">Usage</span
-                  ><span class="meta-value">1985-86 Season</span>
-                </div>
-                <div>
-                  <span class="meta-label">Verification</span
-                  ><span class="verification-badge photo-matched"
-                    >Photo Matched</span
-                  >
-                </div>
-                <div>
-                  <span class="meta-label">Public Example</span
-                  ><span class="meta-value">Yes</span>
-                </div>
-              </div>
-            </div>
-          </header>
-
-          <article class="artifact-card">
-            <div class="artifact-card__grid">
-              <div class="artifact-card__media">
+            </h2><p class="aj1-usage">1985-86 Season</p></header>
+          <article class="artifact-card"><div class="artifact-card__grid"><div class="artifact-card__media">
                 <div class="entry-image-media is-carousel">
                   <div class="carousel-track">
                     <figure class="carousel-slide">
@@ -3232,13 +2694,8 @@
                   </div>
                 </div>
 
-                <p class="artifact-caption">
-                  Air Jordan, double logo and Nike Dunk sole
-                </p>
-              </div>
-
-              <div class="artifact-card__content">
-                <div class="record-meta-strip">
+                <p class="artifact-caption">Publicly documented example.</p>
+              </div><div class="artifact-card__content"><div class="record-meta-strip">
                   <div>
                     <span class="meta-label">Archive Reference</span
                     ><span class="meta-value">Pair N</span>
@@ -3255,37 +2712,31 @@
                     <span class="meta-label">Signature</span
                     ><span class="meta-value">Rookie Era Autograph</span>
                   </div>
-                </div>
-
-                <div class="record-callout">
-                  Worn during Jordan's return, post injury in April 1986.
-                </div>
-
-                <div class="record-block">
-                  <h3>Privately Held</h3>
-                  <p class="record-link">
-                    <a
-                      href="https://www.instagram.com/p/B_5NEI_grNb/?igsh=MTZ4M2h3dDg2bmJkaw=="
-                    >
-                      View Owner<span>→</span>
-                    </a>
-                  </p>
-                </div>
-
-                <div class="record-block">
-                  <h3>Photo Match Details</h3>
-                  <ul class="record-list">
-                    <li><strong>Photo-Matched:</strong> Yes</li>
-                    <li><strong>Games Photo-Matched:</strong> 1</li>
-                    <li>
-                      <strong>Photo-Matched By:</strong> Resolution
-                      Photomatching
-                    </li>
-                  </ul>
-                </div>
-
-                <details class="archive-disclosure archive-disclosure--nested mja-disclosure">
-                  <summary class="mja-disclosure-summary">Research &amp; Provenance<span class="mja-disclosure-indicator" aria-hidden="true"></span></summary>
+                </div><section class="verification-card aj1-verification-card">
+                  <h3 class="aj1-card-heading">Verified Games<strong>1</strong>
+                  </h3>
+                  <dl>
+                    <div class="aj1-field">
+                      <dt>Photo Matched By</dt>
+                      <dd>Resolution
+                        Photomatching</dd>
+                      </div>
+                      <div class="aj1-field">
+                        <dt>Game Date</dt>
+                        <dd>April 08, 1986</dd>
+                      </div>
+                      <div class="aj1-field">
+                        <dt>Opponent</dt>
+                        <dd>Atlanta Hawks</dd>
+                      </div>
+                    </dl>
+                  </section><section class="aj1-research">
+                  <h3>Research &amp; Provenance</h3>
+                  <p>A modified pair with double Wings logos and Nike Dunk soles, worn during Jordan’s post-injury return in April 1986.</p>
+                  <details class="archive-disclosure mja-disclosure aj1-disclosure aj1-additional-research">
+                    <summary class="mja-disclosure-summary">Additional Research<span class="mja-disclosure-indicator" aria-hidden="true">
+                    </span>
+                  </summary>
                   <div class="archive-disclosure__body">
                     <ul class="provenance-list">
                       <li>
@@ -3301,9 +2752,16 @@
                     </ul>
                   </div>
                 </details>
-              </div>
-            </div>
-            <section
+                </section><div class="record-block">
+                  <h3>Privately Held</h3>
+                  <p class="record-link">
+                    <a
+                      href="https://www.instagram.com/p/B_5NEI_grNb/?igsh=MTZ4M2h3dDg2bmJkaw=="
+                    >
+                      View Owner<span>→</span>
+                    </a>
+                  </p>
+                </div></div></div><section
               class="ownership-status-card ownership-status-card--unverified"
             >
               <div class="ownership-main">
@@ -3341,8 +2799,7 @@
                 publicly. Ownership changes should be reported directly to the
                 Archive and are recorded only after reverification.
               </p>
-            </section>
-          </article>
+            </section></article>
         </section>
 
         <!-- =========================================================
@@ -3357,41 +2814,10 @@
           data-verification="coded"
          id="pair-o">
           <div class="artifact-record__divider"></div>
-
-          <header class="artifact-record__header">
-            <h2 class="artifact-record__title">
+          <header class="artifact-record__header"><h2 class="artifact-record__title">
               1985 Air Jordan I TYPS - "Ankle Strap”
-            </h2>
-
-            <div class="artifact-summary-bar">
-              <div class="artifact-summary-bar__grid">
-                <div>
-                  <span class="meta-label">Game Date</span
-                  ><span class="meta-value">Unknown</span>
-                </div>
-                <div>
-                  <span class="meta-label">Opponent</span
-                  ><span class="meta-value">Unknown</span>
-                </div>
-                <div>
-                  <span class="meta-label">Usage</span
-                  ><span class="meta-value">1985-86 Season</span>
-                </div>
-                <div>
-                  <span class="meta-label">Verification</span
-                  ><span class="verification-badge coded">Verified Code</span>
-                </div>
-                <div>
-                  <span class="meta-label">Public Example</span
-                  ><span class="meta-value">Yes</span>
-                </div>
-              </div>
-            </div>
-          </header>
-
-          <article class="artifact-card">
-            <div class="artifact-card__grid">
-              <div class="artifact-card__media">
+            </h2><p class="aj1-usage">1985-86 Season</p></header>
+          <article class="artifact-card"><div class="artifact-card__grid"><div class="artifact-card__media">
                 <div class="entry-image-media is-carousel">
                   <div class="carousel-track">
                     <figure class="carousel-slide">
@@ -3439,13 +2865,8 @@
                   </div>
                 </div>
 
-                <p class="artifact-caption">
-                  A modified pair of Air Jordan 1s with ankle straps.
-                </p>
-              </div>
-
-              <div class="artifact-card__content">
-                <div class="record-meta-strip">
+                <p class="artifact-caption">Publicly documented example.</p>
+              </div><div class="artifact-card__content"><div class="record-meta-strip">
                   <div>
                     <span class="meta-label">Archive Reference</span
                     ><span class="meta-value">Pair O</span>
@@ -3458,41 +2879,35 @@
                     <span class="meta-label">Size</span
                     ><span class="meta-value">13 L / 13.5 R</span>
                   </div>
-                </div>
-
-                <div class="record-callout">
-                  A customized Air Jordan 1 made specifically for Jordan upon
-                  his return from ankle injury.
-                </div>
-
-                <div class="record-block">
-                  <h3>Public Sale</h3>
-                  <ul class="record-list">
-                    <li><strong>Auction House:</strong> Ebay</li>
-                    <li><strong>Sale Date:</strong> May 2011</li>
-                    <li><strong>Sale Price:</strong> $24,999</li>
-                  </ul>
-
-                  <p class="record-link">
-                    <a
-                      href="https://sneakernews.com/2011/04/27/air-jordan-1-og-michael-jordan-game-worn-pe/comment-page-1/?noamp=mobile"
-                    >
-                      Article<span>→</span>
-                    </a>
-                  </p>
-                </div>
-
-                <div class="record-block">
-                  <h3>Photo Match Details</h3>
-                  <ul class="record-list">
-                    <li><strong>Photo-Matched:</strong> No</li>
-                    <li><strong>Games Photo-Matched:</strong> 0</li>
-                    <li><strong>Photo-Matched By:</strong> None</li>
-                  </ul>
-                </div>
-
-                <details class="archive-disclosure archive-disclosure--nested mja-disclosure">
-                  <summary class="mja-disclosure-summary">Research &amp; Provenance<span class="mja-disclosure-indicator" aria-hidden="true"></span></summary>
+                </div><section class="verification-card aj1-verification-card">
+                  <h3 class="aj1-card-heading">Coding Verified</h3>
+                </section><section class="summary-card aj1-sale-card">
+                  <h3 class="aj1-card-heading">Sale Price<strong>$24,999</strong>
+                  </h3>
+                  <div class="aj1-sale-transaction">
+                    <dl>
+                      <div class="aj1-field">
+                        <dt>Sale Date</dt>
+                        <dd>May 2011</dd>
+                      </div>
+                      <div class="aj1-field">
+                        <dt>Auction House</dt>
+                        <dd>Ebay</dd>
+                      </div>
+                    </dl>
+                    <div class="aj1-card-links">
+                      <a
+                        href="https://sneakernews.com/2011/04/27/air-jordan-1-og-michael-jordan-game-worn-pe/comment-page-1/?noamp=mobile"
+                        >View Article →</a>
+                      </div>
+                    </div>
+                  </section><section class="aj1-research">
+                  <h3>Research &amp; Provenance</h3>
+                  <p>A modified Air Jordan I with ankle straps, customized for Jordan upon his return from ankle injury.</p>
+                  <details class="archive-disclosure mja-disclosure aj1-disclosure aj1-additional-research">
+                    <summary class="mja-disclosure-summary">Additional Research<span class="mja-disclosure-indicator" aria-hidden="true">
+                    </span>
+                  </summary>
                   <div class="archive-disclosure__body">
                     <ul class="provenance-list">
                       <li>
@@ -3503,9 +2918,7 @@
                     </ul>
                   </div>
                 </details>
-              </div>
-            </div>
-            <section
+                </section></div></div><section
               class="ownership-status-card ownership-status-card--unverified"
             >
               <div class="ownership-main">
@@ -3543,8 +2956,7 @@
                 publicly. Ownership changes should be reported directly to the
                 Archive and are recorded only after reverification.
               </p>
-            </section>
-          </article>
+            </section></article>
         </section>
         <!-- =========================================================
          EXAMPLE P
@@ -3559,41 +2971,8 @@
           data-verification="apparent"
          id="pair-p">
           <div class="artifact-record__divider"></div>
-
-          <header class="artifact-record__header">
-            <h2 class="artifact-record__title">1985 Air Jordan I "All-Star"</h2>
-
-            <div class="artifact-summary-bar">
-              <div class="artifact-summary-bar__grid">
-                <div>
-                  <span class="meta-label">Game Date</span
-                  ><span class="meta-value">February 10, 1985</span>
-                </div>
-                <div>
-                  <span class="meta-label">Opponent</span
-                  ><span class="meta-value">West All-Stars</span>
-                </div>
-                <div>
-                  <span class="meta-label">Usage</span
-                  ><span class="meta-value">1984-85 Season</span>
-                </div>
-                <div>
-                  <span class="meta-label">Verification</span
-                  ><span class="verification-badge apparent"
-                    >Apparent Match</span
-                  >
-                </div>
-                <div>
-                  <span class="meta-label">Public Example</span
-                  ><span class="meta-value">Yes</span>
-                </div>
-              </div>
-            </div>
-          </header>
-
-          <article class="artifact-card">
-            <div class="artifact-card__grid">
-              <div class="artifact-card__media">
+          <header class="artifact-record__header"><h2 class="artifact-record__title">1985 Air Jordan I "All-Star"</h2><p class="aj1-usage">1984-85 Season</p></header>
+          <article class="artifact-card"><div class="artifact-card__grid"><div class="artifact-card__media">
                 <div class="entry-image-media is-carousel">
                   <div class="carousel-track">
                     <figure class="carousel-slide">
@@ -3633,13 +3012,8 @@
                   </div>
                 </div>
 
-                <p class="artifact-caption">
-                  Air Jordan I (high), worn during the All- Star game in 1985.
-                </p>
-              </div>
-
-              <div class="artifact-card__content">
-                <div class="record-meta-strip">
+                <p class="artifact-caption">Publicly documented example.</p>
+              </div><div class="artifact-card__content"><div class="record-meta-strip">
                   <div>
                     <span class="meta-label">Archive Reference</span
                     ><span class="meta-value">Pair P</span>
@@ -3658,44 +3032,57 @@
                       >Rookie Era - Dual Autographs</span
                     >
                   </div>
-                </div>
-
-                <div class="record-callout">
-                  Air Jordan I worn during Jordan's first All- Star game in
-                  1985.
-                </div>
-
-                <div class="record-block">
-                  <h3>Public Sale</h3>
-                  <ul class="record-list">
-                    <li>
-                      <strong>Auction House:</strong> Grey Flannel Auctions
-                    </li>
-                    <li><strong>Sale Date:</strong> November 07, 2011</li>
-                    <li><strong>Lot #:</strong> 765</li>
-                    <li><strong>Sale Price:</strong> $21,780</li>
-                  </ul>
-
-                  <p class="record-link">
-                    <a
-                      href="https://bid.greyflannelauctions.com/bids/bidplace?itemid=26435"
-                    >
-                      View Sale Listing<span>→</span>
-                    </a>
-                  </p>
-                </div>
-
-                <div class="record-block">
-                  <h3>Photo Match Details</h3>
-                  <ul class="record-list">
-                    <li><strong>Photo-Matched:</strong> Apparent</li>
-                    <li><strong>Games Photo-Matched:</strong> 1</li>
-                    <li><strong>Photo-Matched By:</strong> MJA</li>
-                  </ul>
-                </div>
-
-                <details class="archive-disclosure archive-disclosure--nested mja-disclosure">
-                  <summary class="mja-disclosure-summary">Research &amp; Provenance<span class="mja-disclosure-indicator" aria-hidden="true"></span></summary>
+                </div><section class="verification-card aj1-verification-card">
+                  <h3 class="aj1-card-heading">Apparent Match</h3>
+                  <dl>
+                    <div class="aj1-field">
+                      <dt>Photo Matched By</dt>
+                      <dd>MJA</dd>
+                    </div>
+                    <div class="aj1-field">
+                      <dt>Apparent Matches</dt>
+                      <dd>1</dd>
+                    </div>
+                    <div class="aj1-field">
+                      <dt>Attributed Game Date</dt>
+                      <dd>February 10, 1985</dd>
+                    </div>
+                    <div class="aj1-field">
+                      <dt>Attributed Opponent</dt>
+                      <dd>West All-Stars</dd>
+                    </div>
+                  </dl>
+                </section><section class="summary-card aj1-sale-card">
+                  <h3 class="aj1-card-heading">Sale Price<strong>$21,780</strong>
+                  </h3>
+                  <div class="aj1-sale-transaction">
+                    <dl>
+                      <div class="aj1-field">
+                        <dt>Sale Date</dt>
+                        <dd>November 07, 2011</dd>
+                      </div>
+                      <div class="aj1-field">
+                        <dt>Auction House</dt>
+                        <dd>Grey Flannel Auctions</dd>
+                      </div>
+                      <div class="aj1-field">
+                        <dt>Lot #</dt>
+                        <dd>765</dd>
+                      </div>
+                    </dl>
+                    <div class="aj1-card-links">
+                      <a
+                        href="https://bid.greyflannelauctions.com/bids/bidplace?itemid=26435"
+                        >View Sale Listing →</a>
+                      </div>
+                    </div>
+                  </section><section class="aj1-research">
+                  <h3>Research &amp; Provenance</h3>
+                  <p>A high Air Jordan I attributed to Jordan’s first NBA All-Star Game in 1985, supported by an apparent photo match and original-recipient provenance.</p>
+                  <details class="archive-disclosure mja-disclosure aj1-disclosure aj1-additional-research">
+                    <summary class="mja-disclosure-summary">Additional Research<span class="mja-disclosure-indicator" aria-hidden="true">
+                    </span>
+                  </summary>
                   <div class="archive-disclosure__body">
                     <ul class="provenance-list">
                       <li>
@@ -3711,9 +3098,7 @@
                     </ul>
                   </div>
                 </details>
-              </div>
-            </div>
-            <section
+                </section></div></div><section
               class="ownership-status-card ownership-status-card--unverified"
             >
               <div class="ownership-main">
@@ -3751,8 +3136,7 @@
                 publicly. Ownership changes should be reported directly to the
                 Archive and are recorded only after reverification.
               </p>
-            </section>
-          </article>
+            </section></article>
         </section>
 
         <!-- =========================================================
@@ -3768,39 +3152,8 @@
           data-verification="coded"
          id="pair-q">
           <div class="artifact-record__divider"></div>
-
-          <header class="artifact-record__header">
-            <h2 class="artifact-record__title">1985 Air Jordan I TYPS</h2>
-
-            <div class="artifact-summary-bar">
-              <div class="artifact-summary-bar__grid">
-                <div>
-                  <span class="meta-label">Game Date</span
-                  ><span class="meta-value">March 26, 1985</span>
-                </div>
-                <div>
-                  <span class="meta-label">Opponent</span
-                  ><span class="meta-value">Indiana Pacers</span>
-                </div>
-                <div>
-                  <span class="meta-label">Usage</span
-                  ><span class="meta-value">1984-85 Season</span>
-                </div>
-                <div>
-                  <span class="meta-label">Verification</span
-                  ><span class="verification-badge coded">Verified Code</span>
-                </div>
-                <div>
-                  <span class="meta-label">Public Example</span
-                  ><span class="meta-value">Yes</span>
-                </div>
-              </div>
-            </div>
-          </header>
-
-          <article class="artifact-card">
-            <div class="artifact-card__grid">
-              <div class="artifact-card__media">
+          <header class="artifact-record__header"><h2 class="artifact-record__title">1985 Air Jordan I TYPS</h2><p class="aj1-usage">1984-85 Season</p></header>
+          <article class="artifact-card"><div class="artifact-card__grid"><div class="artifact-card__media">
                 <div class="entry-image-media is-carousel">
                   <div class="carousel-track">
                     <figure class="carousel-slide">
@@ -3840,13 +3193,8 @@
                   </div>
                 </div>
 
-                <p class="artifact-caption">
-                  Air Jordan I - TYPS, artifact shown with game wear.
-                </p>
-              </div>
-
-              <div class="artifact-card__content">
-                <div class="record-meta-strip">
+                <p class="artifact-caption">Publicly documented example.</p>
+              </div><div class="artifact-card__content"><div class="record-meta-strip">
                   <div>
                     <span class="meta-label">Archive Reference</span
                     ><span class="meta-value">Pair Q</span>
@@ -3865,45 +3213,51 @@
                       >Rookie Era - Dual Autographs</span
                     >
                   </div>
-                </div>
-
-                <div class="record-callout">
-                  Attributed to a New York Knicks game from Madison Square
-                  Garden.
-                </div>
-
-                <div class="record-block">
-                  <h3>Public Sale</h3>
-                  <ul class="record-list">
-                    <li>
-                      <strong>Auction House:</strong> Grey Flannel Auctions
-                    </li>
-                    <li><strong>Sale Date:</strong> June 26, 2021</li>
-                    <li><strong>Lot #:</strong> 1</li>
-                    <li><strong>Sale Price:</strong> $420,000</li>
-                  </ul>
-
-                  <p class="record-link">
-                    <a
-                      href="https://bid.greyflannelauctions.com/bids/bidplace?itemid=45727"
-                    >
-                      View Sale Listing<span>→</span>
-                    </a>
-                  </p>
-                </div>
-
-                <div class="record-block">
-                  <h3>Photo Match Details</h3>
-                  <ul class="record-list">
-                    <li><strong>Photo-Matched:</strong> No</li>
-                    <li><strong>Games Photo-Matched:</strong> 0</li>
-                    <li><strong>Photo-Matched By:</strong> None</li>
-                  </ul>
-                </div>
-
-                <details class="archive-disclosure archive-disclosure--nested mja-disclosure">
-                  <summary class="mja-disclosure-summary">Research &amp; Provenance<span class="mja-disclosure-indicator" aria-hidden="true"></span></summary>
+                </div><section class="verification-card aj1-verification-card">
+                  <h3 class="aj1-card-heading">Coding Verified</h3>
+                  <dl>
+                    <div class="aj1-field">
+                      <dt>Attributed Game Date</dt>
+                      <dd>March 26, 1985</dd>
+                    </div>
+                    <div class="aj1-field">
+                      <dt>Attributed Opponent</dt>
+                      <dd>Indiana Pacers</dd>
+                    </div>
+                  </dl>
+                </section><section class="summary-card aj1-sale-card">
+                  <h3 class="aj1-card-heading">Sale Price<strong>$420,000</strong>
+                  </h3>
+                  <div class="aj1-sale-transaction">
+                    <dl>
+                      <div class="aj1-field">
+                        <dt>Sale Date</dt>
+                        <dd>June 26, 2021</dd>
+                      </div>
+                      <div class="aj1-field">
+                        <dt>Auction House</dt>
+                        <dd>Grey Flannel Auctions</dd>
+                      </div>
+                      <div class="aj1-field">
+                        <dt>Lot #</dt>
+                        <dd>1</dd>
+                      </div>
+                    </dl>
+                    <div class="aj1-card-links">
+                      <a
+                        href="https://bid.greyflannelauctions.com/bids/bidplace?itemid=45727"
+                        >View Sale Listing →</a>
+                      </div>
+                    </div>
+                  </section><section class="aj1-research">
+                  <h3>Research &amp; Provenance</h3>
+                  <p>A TYPS pair displaying game wear, accompanied by original-recipient provenance. The recorded game attribution and independent research qualifications are retained below.</p>
+                  <details class="archive-disclosure mja-disclosure aj1-disclosure aj1-additional-research">
+                    <summary class="mja-disclosure-summary">Additional Research<span class="mja-disclosure-indicator" aria-hidden="true">
+                    </span>
+                  </summary>
                   <div class="archive-disclosure__body">
+                    <p>Attributed to a New York Knicks game from Madison Square Garden.</p>
                     <ul class="provenance-list">
                       <li>
                         Accompanied by a letter of provenance from Robert
@@ -3919,9 +3273,7 @@
                     </ul>
                   </div>
                 </details>
-              </div>
-            </div>
-            <section
+                </section></div></div><section
               class="ownership-status-card ownership-status-card--unverified"
             >
               <div class="ownership-main">
@@ -3959,8 +3311,7 @@
                 publicly. Ownership changes should be reported directly to the
                 Archive and are recorded only after reverification.
               </p>
-            </section>
-          </article>
+            </section></article>
         </section>
 
         <!-- =========================================================
@@ -3976,39 +3327,8 @@
           data-verification="coded"
          id="pair-r">
           <div class="artifact-record__divider"></div>
-
-          <header class="artifact-record__header">
-            <h2 class="artifact-record__title">1985 Air Jordan I TYPS</h2>
-
-            <div class="artifact-summary-bar">
-              <div class="artifact-summary-bar__grid">
-                <div>
-                  <span class="meta-label">Game Date</span
-                  ><span class="meta-value">Unknown</span>
-                </div>
-                <div>
-                  <span class="meta-label">Opponent</span
-                  ><span class="meta-value">Unknown</span>
-                </div>
-                <div>
-                  <span class="meta-label">Usage</span
-                  ><span class="meta-value">1984-85 Season</span>
-                </div>
-                <div>
-                  <span class="meta-label">Verification</span
-                  ><span class="verification-badge coded">Verified Code</span>
-                </div>
-                <div>
-                  <span class="meta-label">Public Example</span
-                  ><span class="meta-value">Yes</span>
-                </div>
-              </div>
-            </div>
-          </header>
-
-          <article class="artifact-card">
-            <div class="artifact-card__grid">
-              <div class="artifact-card__media">
+          <header class="artifact-record__header"><h2 class="artifact-record__title">1985 Air Jordan I TYPS</h2><p class="aj1-usage">1984-85 Season</p></header>
+          <article class="artifact-card"><div class="artifact-card__grid"><div class="artifact-card__media">
                 <div class="entry-image-media is-carousel">
                   <div class="carousel-track">
                     <figure class="carousel-slide">
@@ -4032,13 +3352,8 @@
                   </div>
                 </div>
 
-                <p class="artifact-caption">
-                  Air Jordan I - TYPS, with apparent heavy game usage.
-                </p>
-              </div>
-
-              <div class="artifact-card__content">
-                <div class="record-meta-strip">
+                <p class="artifact-caption">Publicly documented example.</p>
+              </div><div class="artifact-card__content"><div class="record-meta-strip">
                   <div>
                     <span class="meta-label">Archive Reference</span
                     ><span class="meta-value">Pair R</span>
@@ -4055,22 +3370,25 @@
                     <span class="meta-label">Signature</span
                     ><span class="meta-value">Rookie Era Autograph</span>
                   </div>
-                </div>
-
-                <div class="record-callout">
-                  Attributed to Jordan's rookie season, 1985.
-                </div>
-
-                <div class="record-block">
-                  <h3>Photo Match Details</h3>
-                  <ul class="record-list">
-                    <li><strong>Photo-Matched:</strong> No</li>
-                    <li><strong>Games Photo-Matched:</strong> 0</li>
-                    <li><strong>Photo-Matched By:</strong> None</li>
-                  </ul>
-                </div>
-
-                <div class="record-block">
+                </div><section class="verification-card aj1-verification-card">
+                  <h3 class="aj1-card-heading">Coding Verified</h3>
+                </section><section class="aj1-research">
+                  <h3>Research &amp; Provenance</h3>
+                  <p>A TYPS pair showing apparent heavy game usage and attributed to Jordan’s rookie season in 1985. Archive research verifies consistency with game usage and proper coding.</p>
+                  <details class="archive-disclosure mja-disclosure aj1-disclosure aj1-additional-research">
+                    <summary class="mja-disclosure-summary">Additional Research<span class="mja-disclosure-indicator" aria-hidden="true">
+                    </span>
+                  </summary>
+                  <div class="archive-disclosure__body">
+                    <ul class="provenance-list">
+                      <li>
+                        Independent research can verify consistency with game
+                        usage and proper coding
+                      </li>
+                    </ul>
+                  </div>
+                </details>
+                </section><div class="record-block">
                   <h3>Owner</h3>
                   <ul class="record-list">
                     <li>
@@ -4081,22 +3399,7 @@
                       >
                     </li>
                   </ul>
-                </div>
-
-                <details class="archive-disclosure archive-disclosure--nested mja-disclosure">
-                  <summary class="mja-disclosure-summary">Research &amp; Provenance<span class="mja-disclosure-indicator" aria-hidden="true"></span></summary>
-                  <div class="archive-disclosure__body">
-                    <ul class="provenance-list">
-                      <li>
-                        Independent research can verify consistency with game
-                        usage and proper coding
-                      </li>
-                    </ul>
-                  </div>
-                </details>
-              </div>
-            </div>
-            <section
+                </div></div></div><section
               class="ownership-status-card ownership-status-card--verified"
             >
               <div class="ownership-main">
@@ -4131,8 +3434,7 @@
                 publicly. Ownership changes should be reported directly to the
                 Archive and are recorded only after reverification.
               </p>
-            </section>
-          </article>
+            </section></article>
         </section>
 
         <!-- =========================================================
@@ -4148,39 +3450,8 @@
           data-verification="coded"
          id="pair-s">
           <div class="artifact-record__divider"></div>
-
-          <header class="artifact-record__header">
-            <h2 class="artifact-record__title">1986 Air Jordan 1.5</h2>
-
-            <div class="artifact-summary-bar">
-              <div class="artifact-summary-bar__grid">
-                <div>
-                  <span class="meta-label">Game Date</span
-                  ><span class="meta-value">Unknown</span>
-                </div>
-                <div>
-                  <span class="meta-label">Opponent</span
-                  ><span class="meta-value">Unknown</span>
-                </div>
-                <div>
-                  <span class="meta-label">Usage</span
-                  ><span class="meta-value">1985-86 Season</span>
-                </div>
-                <div>
-                  <span class="meta-label">Verification</span
-                  ><span class="verification-badge coded">Verified Code</span>
-                </div>
-                <div>
-                  <span class="meta-label">Public Example</span
-                  ><span class="meta-value">No</span>
-                </div>
-              </div>
-            </div>
-          </header>
-
-          <article class="artifact-card">
-            <div class="artifact-card__grid">
-              <div class="artifact-card__media">
+          <header class="artifact-record__header"><h2 class="artifact-record__title">1986 Air Jordan 1.5</h2><p class="aj1-usage">1985-86 Season</p></header>
+          <article class="artifact-card"><div class="artifact-card__grid"><div class="artifact-card__media">
                 <div class="entry-image-media is-carousel">
                   <div class="carousel-track">
                     <figure class="carousel-slide">
@@ -4220,20 +3491,15 @@
                   </div>
                 </div>
 
-                <p class="artifact-caption">
-                  Air Jordan 1.5 featuring an early Air Jordan II mid-sole.
-                </p>
-              </div>
-
-              <div class="artifact-card__content">
-                <div class="record-meta-strip">
+                <p class="artifact-caption">Privately held example.</p>
+              </div><div class="artifact-card__content"><div class="record-meta-strip">
                   <div>
                     <span class="meta-label">Archive Reference</span
                     ><span class="meta-value">Pair S</span>
                   </div>
                   <div>
                     <span class="meta-label">Production Code</span
-                    ><span class="meta-value"></span>
+                    ><span class="meta-value">Not documented</span>
                   </div>
                   <div>
                     <span class="meta-label">Size</span
@@ -4243,24 +3509,15 @@
                     <span class="meta-label">Signature</span
                     ><span class="meta-value">None</span>
                   </div>
-                </div>
-
-                <div class="record-callout">
-                  Worn during the early days, back from ankle injury and likely
-                  to test the upcoming Air Jordan II mid-sole.
-                </div>
-
-                <div class="record-block">
-                  <h3>Photo Match Details</h3>
-                  <ul class="record-list">
-                    <li><strong>Photo-Matched:</strong> No</li>
-                    <li><strong>Games Photo-Matched:</strong> 0</li>
-                    <li><strong>Photo-Matched By:</strong> None</li>
-                  </ul>
-                </div>
-
-                <details class="archive-disclosure archive-disclosure--nested mja-disclosure">
-                  <summary class="mja-disclosure-summary">Research &amp; Provenance<span class="mja-disclosure-indicator" aria-hidden="true"></span></summary>
+                </div><section class="verification-card aj1-verification-card">
+                  <h3 class="aj1-card-heading">Coding Verified</h3>
+                </section><section class="aj1-research">
+                  <h3>Research &amp; Provenance</h3>
+                  <p>An Air Jordan 1.5 featuring an early Air Jordan II midsole, attributed to Jordan’s return from ankle injury and likely testing of the upcoming sole design.</p>
+                  <details class="archive-disclosure mja-disclosure aj1-disclosure aj1-additional-research">
+                    <summary class="mja-disclosure-summary">Additional Research<span class="mja-disclosure-indicator" aria-hidden="true">
+                    </span>
+                  </summary>
                   <div class="archive-disclosure__body">
                     <ul class="provenance-list">
                       <li>
@@ -4270,9 +3527,7 @@
                     </ul>
                   </div>
                 </details>
-              </div>
-            </div>
-            <section
+                </section></div></div><section
               class="ownership-status-card ownership-status-card--unverified"
             >
               <div class="ownership-main">
@@ -4310,8 +3565,7 @@
                 publicly. Ownership changes should be reported directly to the
                 Archive and are recorded only after reverification.
               </p>
-            </section>
-          </article>
+            </section></article>
         </section>
 
         <!-- =========================================================
@@ -4327,41 +3581,10 @@
           data-verification="coded"
          id="pair-t">
           <div class="artifact-record__divider"></div>
-
-          <header class="artifact-record__header">
-            <h2 class="artifact-record__title">
+          <header class="artifact-record__header"><h2 class="artifact-record__title">
               1986 Air Jordan I - “Dunk Sole Dual Logo”
-            </h2>
-
-            <div class="artifact-summary-bar">
-              <div class="artifact-summary-bar__grid">
-                <div>
-                  <span class="meta-label">Game Date</span
-                  ><span class="meta-value">Unknown</span>
-                </div>
-                <div>
-                  <span class="meta-label">Opponent</span
-                  ><span class="meta-value">Unknown</span>
-                </div>
-                <div>
-                  <span class="meta-label">Usage</span
-                  ><span class="meta-value">1985-86 Season</span>
-                </div>
-                <div>
-                  <span class="meta-label">Verification</span
-                  ><span class="verification-badge coded">Verified Code</span>
-                </div>
-                <div>
-                  <span class="meta-label">Public Example</span
-                  ><span class="meta-value">No</span>
-                </div>
-              </div>
-            </div>
-          </header>
-
-          <article class="artifact-card">
-            <div class="artifact-card__grid">
-              <div class="artifact-card__media">
+            </h2><p class="aj1-usage">1985-86 Season</p></header>
+          <article class="artifact-card"><div class="artifact-card__grid"><div class="artifact-card__media">
                 <div class="entry-image-media is-carousel">
                   <div class="carousel-track">
                     <figure class="carousel-slide">
@@ -4401,13 +3624,8 @@
                   </div>
                 </div>
 
-                <p class="artifact-caption">
-                  Air Jordan, double logo and Nike Dunk sole
-                </p>
-              </div>
-
-              <div class="artifact-card__content">
-                <div class="record-meta-strip">
+                <p class="artifact-caption">Privately held example.</p>
+              </div><div class="artifact-card__content"><div class="record-meta-strip">
                   <div>
                     <span class="meta-label">Archive Reference</span
                     ><span class="meta-value">Pair T</span>
@@ -4424,23 +3642,15 @@
                     <span class="meta-label">Signature</span
                     ><span class="meta-value">None</span>
                   </div>
-                </div>
-
-                <div class="record-callout">
-                  Worn during Jordan's return, post injury in April 1986.
-                </div>
-
-                <div class="record-block">
-                  <h3>Photo Match Details</h3>
-                  <ul class="record-list">
-                    <li><strong>Photo-Matched:</strong> No</li>
-                    <li><strong>Games Photo-Matched:</strong> 0</li>
-                    <li><strong>Photo-Matched By:</strong> None</li>
-                  </ul>
-                </div>
-
-                <details class="archive-disclosure archive-disclosure--nested mja-disclosure">
-                  <summary class="mja-disclosure-summary">Research &amp; Provenance<span class="mja-disclosure-indicator" aria-hidden="true"></span></summary>
+                </div><section class="verification-card aj1-verification-card">
+                  <h3 class="aj1-card-heading">Coding Verified</h3>
+                </section><section class="aj1-research">
+                  <h3>Research &amp; Provenance</h3>
+                  <p>A double-logo Air Jordan I with Nike Dunk soles, attributed to Jordan’s post-injury return in April 1986. Research into specific use and possible photo-matching is ongoing.</p>
+                  <details class="archive-disclosure mja-disclosure aj1-disclosure aj1-additional-research">
+                    <summary class="mja-disclosure-summary">Additional Research<span class="mja-disclosure-indicator" aria-hidden="true">
+                    </span>
+                  </summary>
                   <div class="archive-disclosure__body">
                     <ul class="provenance-list">
                       <li>
@@ -4455,9 +3665,7 @@
                     </ul>
                   </div>
                 </details>
-              </div>
-            </div>
-            <section
+                </section></div></div><section
               class="ownership-status-card ownership-status-card--unverified"
             >
               <div class="ownership-main">
@@ -4495,8 +3703,7 @@
                 publicly. Ownership changes should be reported directly to the
                 Archive and are recorded only after reverification.
               </p>
-            </section>
-          </article>
+            </section></article>
         </section>
 
         <!-- =========================================================
@@ -4512,39 +3719,8 @@
           data-verification="coded"
          id="pair-u">
           <div class="artifact-record__divider"></div>
-
-          <header class="artifact-record__header">
-            <h2 class="artifact-record__title">1985 Air Jordan I - TYPS</h2>
-
-            <div class="artifact-summary-bar">
-              <div class="artifact-summary-bar__grid">
-                <div>
-                  <span class="meta-label">Game Date</span
-                  ><span class="meta-value">Unknown</span>
-                </div>
-                <div>
-                  <span class="meta-label">Opponent</span
-                  ><span class="meta-value">Unknown</span>
-                </div>
-                <div>
-                  <span class="meta-label">Usage</span
-                  ><span class="meta-value">1985-86 Season</span>
-                </div>
-                <div>
-                  <span class="meta-label">Verification</span
-                  ><span class="verification-badge coded">Verified Code</span>
-                </div>
-                <div>
-                  <span class="meta-label">Public Example</span
-                  ><span class="meta-value">Yes</span>
-                </div>
-              </div>
-            </div>
-          </header>
-
-          <article class="artifact-card">
-            <div class="artifact-card__grid">
-              <div class="artifact-card__media">
+          <header class="artifact-record__header"><h2 class="artifact-record__title">1985 Air Jordan I - TYPS</h2><p class="aj1-usage">1985-86 Season</p></header>
+          <article class="artifact-card"><div class="artifact-card__grid"><div class="artifact-card__media">
                 <div class="entry-image-media is-carousel">
                   <div class="carousel-track">
                     <figure class="carousel-slide">
@@ -4592,11 +3768,8 @@
                   </div>
                 </div>
 
-                <p class="artifact-caption">Air Jordan I TYPS</p>
-              </div>
-
-              <div class="artifact-card__content">
-                <div class="record-meta-strip">
+                <p class="artifact-caption">Publicly documented example.</p>
+              </div><div class="artifact-card__content"><div class="record-meta-strip">
                   <div>
                     <span class="meta-label">Archive Reference</span
                     ><span class="meta-value">Pair U</span>
@@ -4615,41 +3788,39 @@
                       >Rookie Era - Dual Autographs
                     </span>
                   </div>
-                </div>
-
-                <div class="record-callout">
-                  Attributed to early 1985-86 season or preseason.
-                </div>
-
-                <div class="record-block">
-                  <h3>Public Sale</h3>
-                  <ul class="record-list">
-                    <li><strong>Auction House:</strong> Sotheby’s</li>
-                    <li><strong>Sale Date:</strong> May 17, 2020</li>
-                    <li><strong>Lot #:</strong> 1</li>
-                    <li><strong>Sale Price:</strong> $560,000</li>
-                  </ul>
-
-                  <p class="record-link">
-                    <a
-                      href="https://www.sothebys.com/en/buy/auction/2020/the-one-mjs-air-jordan-1s"
-                    >
-                      View Sale Listing<span>→</span>
-                    </a>
-                  </p>
-                </div>
-
-                <div class="record-block">
-                  <h3>Photo Match Details</h3>
-                  <ul class="record-list">
-                    <li><strong>Photo Matched:</strong> No</li>
-                    <li><strong>Games Photo-Matched:</strong> 0</li>
-                    <li><strong>Photo-Matched By:</strong> None</li>
-                  </ul>
-                </div>
-
-                <details class="archive-disclosure archive-disclosure--nested mja-disclosure">
-                  <summary class="mja-disclosure-summary">Research &amp; Provenance<span class="mja-disclosure-indicator" aria-hidden="true"></span></summary>
+                </div><section class="verification-card aj1-verification-card">
+                  <h3 class="aj1-card-heading">Coding Verified</h3>
+                </section><section class="summary-card aj1-sale-card">
+                  <h3 class="aj1-card-heading">Sale Price<strong>$560,000</strong>
+                  </h3>
+                  <div class="aj1-sale-transaction">
+                    <dl>
+                      <div class="aj1-field">
+                        <dt>Sale Date</dt>
+                        <dd>May 17, 2020</dd>
+                      </div>
+                      <div class="aj1-field">
+                        <dt>Auction House</dt>
+                        <dd>Sotheby’s</dd>
+                      </div>
+                      <div class="aj1-field">
+                        <dt>Lot #</dt>
+                        <dd>1</dd>
+                      </div>
+                    </dl>
+                    <div class="aj1-card-links">
+                      <a
+                        href="https://www.sothebys.com/en/buy/auction/2020/the-one-mjs-air-jordan-1s"
+                        >View Sale Listing →</a>
+                      </div>
+                    </div>
+                  </section><section class="aj1-research">
+                  <h3>Research &amp; Provenance</h3>
+                  <p>An Air Jordan I TYPS pair attributed to the early 1985–86 season or preseason. Its coding is consistent with the second production batch; archive research excludes the October 25 game.</p>
+                  <details class="archive-disclosure mja-disclosure aj1-disclosure aj1-additional-research">
+                    <summary class="mja-disclosure-summary">Additional Research<span class="mja-disclosure-indicator" aria-hidden="true">
+                    </span>
+                  </summary>
                   <div class="archive-disclosure__body">
                     <ul class="provenance-list">
                       <li>
@@ -4664,9 +3835,7 @@
                     </ul>
                   </div>
                 </details>
-              </div>
-            </div>
-            <section
+                </section></div></div><section
               class="ownership-status-card ownership-status-card--unverified"
             >
               <div class="ownership-main">
@@ -4704,8 +3873,7 @@
                 publicly. Ownership changes should be reported directly to the
                 Archive and are recorded only after reverification.
               </p>
-            </section>
-          </article>
+            </section></article>
         </section>
 
         <!-- =========================================================
@@ -4721,39 +3889,8 @@
           data-verification="coded"
          id="pair-v">
           <div class="artifact-record__divider"></div>
-
-          <header class="artifact-record__header">
-            <h2 class="artifact-record__title">1985 Air Jordan I - TYPS</h2>
-
-            <div class="artifact-summary-bar">
-              <div class="artifact-summary-bar__grid">
-                <div>
-                  <span class="meta-label">Game Date</span
-                  ><span class="meta-value">Unknown</span>
-                </div>
-                <div>
-                  <span class="meta-label">Opponent</span
-                  ><span class="meta-value">Unknown</span>
-                </div>
-                <div>
-                  <span class="meta-label">Usage</span
-                  ><span class="meta-value">1985-86 Season</span>
-                </div>
-                <div>
-                  <span class="meta-label">Verification</span
-                  ><span class="verification-badge coded">Verified Code</span>
-                </div>
-                <div>
-                  <span class="meta-label">Public Example</span
-                  ><span class="meta-value">Yes</span>
-                </div>
-              </div>
-            </div>
-          </header>
-
-          <article class="artifact-card">
-            <div class="artifact-card__grid">
-              <div class="artifact-card__media">
+          <header class="artifact-record__header"><h2 class="artifact-record__title">1985 Air Jordan I - TYPS</h2><p class="aj1-usage">1985-86 Season</p></header>
+          <article class="artifact-card"><div class="artifact-card__grid"><div class="artifact-card__media">
                 <div class="entry-image-media is-carousel">
                   <div class="carousel-track">
                     <figure class="carousel-slide">
@@ -4793,11 +3930,8 @@
                   </div>
                 </div>
 
-                <p class="artifact-caption">Air Jordan I TYPS</p>
-              </div>
-
-              <div class="artifact-card__content">
-                <div class="record-meta-strip">
+                <p class="artifact-caption">Publicly documented example.</p>
+              </div><div class="artifact-card__content"><div class="record-meta-strip">
                   <div>
                     <span class="meta-label">Archive Reference</span
                     ><span class="meta-value">Pair V</span>
@@ -4816,43 +3950,39 @@
                       >Rookie Era - Dual Autographs
                     </span>
                   </div>
-                </div>
-
-                <div class="record-callout">
-                  Attributed to the 1985-86 season or preseason.
-                </div>
-
-                <div class="record-block">
-                  <h3>Public Sale</h3>
-                  <ul class="record-list">
-                    <li>
-                      <strong>Auction House:</strong> Mears Online Auction
-                    </li>
-                    <li><strong>Sale Date:</strong> March 6, 2021</li>
-                    <li><strong>Lot #:</strong> 1</li>
-                    <li><strong>Sale Price:</strong> $518,958</li>
-                  </ul>
-
-                  <p class="record-link">
-                    <a
-                      href="https://mearsonlineauctions.com/1985_Rookie_Michael_Jordan_Chicago_Bulls_Vintage_S-LOT146820.aspx"
-                    >
-                      View Sale Listing<span>→</span>
-                    </a>
-                  </p>
-                </div>
-
-                <div class="record-block">
-                  <h3>Photo Match Details</h3>
-                  <ul class="record-list">
-                    <li><strong>Photo Matched:</strong> No</li>
-                    <li><strong>Games Photo-Matched:</strong> 0</li>
-                    <li><strong>Photo-Matched By:</strong> None</li>
-                  </ul>
-                </div>
-
-                <details class="archive-disclosure archive-disclosure--nested mja-disclosure">
-                  <summary class="mja-disclosure-summary">Research &amp; Provenance<span class="mja-disclosure-indicator" aria-hidden="true"></span></summary>
+                </div><section class="verification-card aj1-verification-card">
+                  <h3 class="aj1-card-heading">Coding Verified</h3>
+                </section><section class="summary-card aj1-sale-card">
+                  <h3 class="aj1-card-heading">Sale Price<strong>$518,958</strong>
+                  </h3>
+                  <div class="aj1-sale-transaction">
+                    <dl>
+                      <div class="aj1-field">
+                        <dt>Sale Date</dt>
+                        <dd>March 6, 2021</dd>
+                      </div>
+                      <div class="aj1-field">
+                        <dt>Auction House</dt>
+                        <dd>Mears Online Auction</dd>
+                      </div>
+                      <div class="aj1-field">
+                        <dt>Lot #</dt>
+                        <dd>1</dd>
+                      </div>
+                    </dl>
+                    <div class="aj1-card-links">
+                      <a
+                        href="https://mearsonlineauctions.com/1985_Rookie_Michael_Jordan_Chicago_Bulls_Vintage_S-LOT146820.aspx"
+                        >View Sale Listing →</a>
+                      </div>
+                    </div>
+                  </section><section class="aj1-research">
+                  <h3>Research &amp; Provenance</h3>
+                  <p>An Air Jordan I TYPS pair attributed to the 1985–86 season or preseason, with provenance from a recipient known as “Grandma” who witnessed Jordan remove and sign the shoes.</p>
+                  <details class="archive-disclosure mja-disclosure aj1-disclosure aj1-additional-research">
+                    <summary class="mja-disclosure-summary">Additional Research<span class="mja-disclosure-indicator" aria-hidden="true">
+                    </span>
+                  </summary>
                   <div class="archive-disclosure__body">
                     <ul class="provenance-list">
                       <li>
@@ -4868,9 +3998,7 @@
                     </ul>
                   </div>
                 </details>
-              </div>
-            </div>
-            <section
+                </section></div></div><section
               class="ownership-status-card ownership-status-card--unverified"
             >
               <div class="ownership-main">
@@ -4908,8 +4036,7 @@
                 publicly. Ownership changes should be reported directly to the
                 Archive and are recorded only after reverification.
               </p>
-            </section>
-          </article>
+            </section></article>
         </section>
 
       <!-- =========================================================
@@ -4924,40 +4051,9 @@
         data-sale="117000"
         data-verification="apparent"
        id="pair-w">
-        <div class="artifact-record__divider"></div>
-
-        <header class="artifact-record__header">
-          <h2 class="artifact-record__title">1985 Air Jordan I "HIGH TYPS"</h2>
-
-          <div class="artifact-summary-bar">
-            <div class="artifact-summary-bar__grid">
-              <div>
-                <span class="meta-label">Game Date</span
-                ><span class="meta-value">March 5, 1985</span>
-              </div>
-              <div>
-                <span class="meta-label">Opponent</span
-                ><span class="meta-value">Washington Bullets</span>
-              </div>
-              <div>
-                <span class="meta-label">Usage</span
-                ><span class="meta-value">1984-85 Season</span>
-              </div>
-              <div>
-                <span class="meta-label">Verification</span
-                ><span class="verification-badge apparent">Apparent Match</span>
-              </div>
-              <div>
-                <span class="meta-label">Public Example</span
-                ><span class="meta-value">Yes</span>
-              </div>
-            </div>
-          </div>
-        </header>
-
-        <article class="artifact-card">
-          <div class="artifact-card__grid">
-            <div class="artifact-card__media">
+          <div class="artifact-record__divider"></div>
+          <header class="artifact-record__header"><h2 class="artifact-record__title">1985 Air Jordan I "HIGH TYPS"</h2><p class="aj1-usage">1984-85 Season</p></header>
+          <article class="artifact-card"><div class="artifact-card__grid"><div class="artifact-card__media">
               <div class="entry-image-media is-carousel">
                 <div class="carousel-track">
                   <figure class="carousel-slide">
@@ -4996,13 +4092,8 @@
                 </div>
               </div>
 
-              <p class="artifact-caption">
-                Air Jordan I (high), worn by Jordan.
-              </p>
-            </div>
-
-            <div class="artifact-card__content">
-              <div class="record-meta-strip">
+              <p class="artifact-caption">Publicly documented example.</p>
+            </div><div class="artifact-card__content"><div class="record-meta-strip">
                 <div>
                   <span class="meta-label">Archive Reference</span
                   ><span class="meta-value">Pair W</span>
@@ -5019,64 +4110,77 @@
                   <span class="meta-label">Signature</span
                   ><span class="meta-value">None</span>
                 </div>
-              </div>
-
-              <div class="record-callout">
-                Air Jordan I worn during a regular season game against the
-                Washington Bullets on March 5, 1985.
-              </div>
-
-              <div class="record-block">
-                <h3>Public Sale</h3>
-                <ul class="record-list">
-                  <li><strong>Auction House:</strong> Heritage Auctions</li>
-                  <li><strong>Sale Date:</strong> October 03, 2020</li>
-                  <li><strong>Lot #:</strong> 53350</li>
-                  <li><strong>Sale Price:</strong> $117,000</li>
-                </ul>
-
-                <p class="record-link">
-                  <a
-                    href="https://sports.ha.com/itm/basketball-collectibles/others/1985-michael-jordan-game-worn-chicago-bulls-air-jordan-i-rookie-sneakers/a/50034-53350.s?ic4=GalleryView-Thumbnail-071515#"
-                  >
-                    View Sale Listing<span>→</span>
-                  </a>
-                </p>
-              </div>
-
-              <div class="record-block">
-                <h3>Photo Match Details</h3>
-                <ul class="record-list">
-                  <li><strong>Photo-Matched:</strong> Apparent</li>
-                  <li><strong>Games Photo-Matched:</strong> 1</li>
-                  <li><strong>Photo-Matched By:</strong> MJA</li>
-                </ul>
-              </div>
-
-              <details class="archive-disclosure archive-disclosure--nested mja-disclosure">
-                <summary class="mja-disclosure-summary">Research &amp; Provenance<span class="mja-disclosure-indicator" aria-hidden="true"></span></summary>
-                <div class="archive-disclosure__body">
-                  <ul class="provenance-list">
-                    <li>
-                      In a signed letter, former Chicago Bulls employee Brett
-                      Van Tich recalls watching Michael Jordan hand the sneakers
-                      to a man after the March 5, 1985 game against the
-                      Washington Bullets. Van Tich purchased the pair from the
-                      recipient that night and identifies them as the shoes
-                      Jordan wore in the game. His family kept the pair for
-                      nearly 30 years..
-                    </li>
-                    <li>
-                      Independent archive research has since confirmed the
-                      authenticity of the sneakers and their connection to the
-                      1985 game with an apparent photo match.
-                    </li>
-                  </ul>
-                </div>
-              </details>
-            </div>
-          </div>
-          <section
+              </div><section class="verification-card aj1-verification-card">
+                  <h3 class="aj1-card-heading">Apparent Match</h3>
+                  <dl>
+                    <div class="aj1-field">
+                      <dt>Photo Matched By</dt>
+                      <dd>MJA</dd>
+                    </div>
+                    <div class="aj1-field">
+                      <dt>Apparent Matches</dt>
+                      <dd>1</dd>
+                    </div>
+                    <div class="aj1-field">
+                      <dt>Attributed Game Date</dt>
+                      <dd>March 5, 1985</dd>
+                    </div>
+                    <div class="aj1-field">
+                      <dt>Attributed Opponent</dt>
+                      <dd>Washington Bullets</dd>
+                    </div>
+                  </dl>
+                </section><section class="summary-card aj1-sale-card">
+                  <h3 class="aj1-card-heading">Sale Price<strong>$117,000</strong>
+                  </h3>
+                  <div class="aj1-sale-transaction">
+                    <dl>
+                      <div class="aj1-field">
+                        <dt>Sale Date</dt>
+                        <dd>October 03, 2020</dd>
+                      </div>
+                      <div class="aj1-field">
+                        <dt>Auction House</dt>
+                        <dd>Heritage Auctions</dd>
+                      </div>
+                      <div class="aj1-field">
+                        <dt>Lot #</dt>
+                        <dd>53350</dd>
+                      </div>
+                    </dl>
+                    <div class="aj1-card-links">
+                      <a
+                        href="https://sports.ha.com/itm/basketball-collectibles/others/1985-michael-jordan-game-worn-chicago-bulls-air-jordan-i-rookie-sneakers/a/50034-53350.s?ic4=GalleryView-Thumbnail-071515#"
+                        >View Sale Listing →</a>
+                      </div>
+                    </div>
+                  </section><section class="aj1-research">
+                  <h3>Research &amp; Provenance</h3>
+                  <p>A high Air Jordan I attributed to the March 5, 1985 game against the Washington Bullets, supported by an apparent photo match and a former Bulls employee’s provenance.</p>
+                  <details class="archive-disclosure mja-disclosure aj1-disclosure aj1-additional-research">
+                    <summary class="mja-disclosure-summary">Additional Research<span class="mja-disclosure-indicator" aria-hidden="true">
+                    </span>
+                  </summary>
+                  <div class="archive-disclosure__body">
+                    <ul class="provenance-list">
+                      <li>
+                        In a signed letter, former Chicago Bulls employee Brett
+                        Van Tich recalls watching Michael Jordan hand the sneakers
+                        to a man after the March 5, 1985 game against the
+                        Washington Bullets. Van Tich purchased the pair from the
+                        recipient that night and identifies them as the shoes
+                        Jordan wore in the game. His family kept the pair for
+                        nearly 30 years..
+                      </li>
+                      <li>
+                        Independent archive research has since confirmed the
+                        authenticity of the sneakers and their connection to the
+                        1985 game with an apparent photo match.
+                      </li>
+                    </ul>
+                  </div>
+                </details>
+                </section></div></div><section
             class="ownership-status-card ownership-status-card--unverified"
           >
             <div class="ownership-main">
@@ -5111,9 +4215,8 @@
               publicly. Ownership changes should be reported directly to the
               Archive and are recorded only after reverification.
             </p>
-          </section>
-        </article>
-      </section>
+          </section></article>
+        </section>
 
       </div>
 
