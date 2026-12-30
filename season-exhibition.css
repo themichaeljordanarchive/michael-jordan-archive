@@ -442,3 +442,20 @@
   line-height: 1.6;
   text-align: center;
 }
+
+/* Specialized registry indexes reuse the snapshot only, leaving grids and controls untouched. */
+.registry-summary + .registry-finals-summary {
+  padding-top: 16px;
+}
+.registry-finals-summary > .page-shell {
+  width: min(calc(100% - 48px), 1440px);
+  margin-inline: auto;
+}
+.registry-finals-summary .population-toggle {
+  margin: 0;
+}
+@media (max-width: 700px) {
+  .registry-finals-summary > .page-shell {
+    width: min(calc(100% - 28px), 1440px);
+  }
+}
