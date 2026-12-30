@@ -1743,6 +1743,7 @@ window.MJA_OWNERSHIP_ITEMS = Object.freeze({
     returnUrl: "jerseys-1984-85.html#home-promo-hoop",
     offerEnabled: true,
     claimEnabled: false,
+    minimumOffer: 1000000,
   },
 
   "8485-away-b": {
@@ -1755,6 +1756,7 @@ window.MJA_OWNERSHIP_ITEMS = Object.freeze({
     returnUrl: "jerseys-1984-85.html#away-preseason-pop",
     offerEnabled: true,
     claimEnabled: false,
+    minimumOffer: 1000000,
   },
 
   "8586-away-b": {
