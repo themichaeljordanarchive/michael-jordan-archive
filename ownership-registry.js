@@ -1741,8 +1741,8 @@ window.MJA_OWNERSHIP_ITEMS = Object.freeze({
     alt: "1984–85 Chicago Bulls Home Jersey",
     category: "jersey",
     returnUrl: "jerseys-1984-85.html#home-promo-hoop",
-    offerEnabled: false,
-    claimEnabled: true,
+    offerEnabled: true,
+    claimEnabled: false,
   },
 
   "8485-away-b": {
@@ -1753,8 +1753,8 @@ window.MJA_OWNERSHIP_ITEMS = Object.freeze({
     alt: "1984–85 Chicago Bulls Road Jersey",
     category: "jersey",
     returnUrl: "jerseys-1984-85.html#away-preseason-pop",
-    offerEnabled: false,
-    claimEnabled: true,
+    offerEnabled: true,
+    claimEnabled: false,
   },
 
   "8586-away-b": {
