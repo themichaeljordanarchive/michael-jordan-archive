@@ -33,6 +33,12 @@
 .dw-slide:nth-child(9) { --dw-zoom: 1.05; --dw-focal: 47% 57%; }
 .dw-slide:nth-child(10) { --dw-zoom: 1.05; --dw-focal: 50% 55%; }
 .dw-slide:nth-child(11) { --dw-zoom: 1.35; --dw-focal: 50% 20%; }
+/* Desktop sneaker crop refinements; historical mobile crops remain unchanged. */
+@media (min-width: 801px) {
+  .documented-work-page .dw-slide:nth-child(4),
+  .documented-work-page .dw-slide:nth-child(7) { --dw-zoom: 1; }
+  .documented-work-page .dw-slide:nth-child(9) { --dw-zoom: .95; }
+}
 .dw-feature-meta { font-size: 10px; letter-spacing: .14em; text-transform: uppercase; color: var(--dw-muted); margin-bottom: 22px; }
 .dw-feature-cta { color: var(--dw-accent); font-size: 11px; text-transform: uppercase; letter-spacing: .16em; line-height: 1.5; }
 .dw-tier { position: absolute; top: 4px; right: 4px; width: 104px; height: 104px; object-fit: contain; z-index: 1; }
