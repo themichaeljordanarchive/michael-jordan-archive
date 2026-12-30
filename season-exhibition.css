@@ -431,3 +431,14 @@
     padding-block: 14px;
   }
 }
+
+/* Explain known garments only where the section has no confirmed artifact. */
+.season-exhibition-page .season-empty-research-note {
+  max-width: 760px;
+  margin: 16px auto;
+  color: var(--muted);
+  font-size: 14px;
+  font-style: italic;
+  line-height: 1.6;
+  text-align: center;
+}
