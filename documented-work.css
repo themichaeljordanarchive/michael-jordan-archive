@@ -25,20 +25,14 @@
 .dw-slide:nth-child(1) { --dw-focal: 50% 12%; }
 .dw-slide:nth-child(2) { --dw-focal: 50% 24%; --dw-zoom: 1.22; }
 .dw-slide:nth-child(3) { --dw-zoom: 1.05; --dw-focal: 50% 58%; }
-.dw-slide:nth-child(4) { --dw-zoom: 1.05; --dw-focal: 50% 55%; }
+.dw-slide:nth-child(4) { --dw-zoom: 1; --dw-focal: 50% 55%; }
 .dw-slide:nth-child(5) { --dw-focal: 50% 21%; }
 .dw-slide:nth-child(6) { --dw-focal: 50% 21%; }
-.dw-slide:nth-child(7) { --dw-zoom: 1.05; --dw-focal: 50% 55%; }
+.dw-slide:nth-child(7) { --dw-zoom: 1; --dw-focal: 50% 55%; }
 .dw-slide:nth-child(8) { --dw-focal: 50% 23%; --dw-zoom: 1.6; }
-.dw-slide:nth-child(9) { --dw-zoom: 1.05; --dw-focal: 47% 57%; }
+.dw-slide:nth-child(9) { --dw-zoom: .95; --dw-focal: 47% 57%; }
 .dw-slide:nth-child(10) { --dw-zoom: 1.05; --dw-focal: 50% 55%; }
 .dw-slide:nth-child(11) { --dw-zoom: 1.35; --dw-focal: 50% 20%; }
-/* Desktop sneaker crop refinements; historical mobile crops remain unchanged. */
-@media (min-width: 801px) {
-  .documented-work-page .dw-slide:nth-child(4),
-  .documented-work-page .dw-slide:nth-child(7) { --dw-zoom: 1; }
-  .documented-work-page .dw-slide:nth-child(9) { --dw-zoom: .95; }
-}
 .dw-feature-meta { font-size: 10px; letter-spacing: .14em; text-transform: uppercase; color: var(--dw-muted); margin-bottom: 22px; }
 .dw-feature-cta { color: var(--dw-accent); font-size: 11px; text-transform: uppercase; letter-spacing: .16em; line-height: 1.5; }
 .dw-tier { position: absolute; top: 4px; right: 4px; width: 104px; height: 104px; object-fit: contain; z-index: 1; }
@@ -118,56 +112,66 @@ a.dw-card:hover { transform: translateY(-4px); box-shadow: 0 22px 50px rgba(0, 0
 .dw-slide-caption {position:absolute;left:32px;right:32px;bottom:64px;z-index:1;color:#fff;text-shadow:0 1px 3px rgba(0,0,0,.35);}
 .dw-slide-caption h2 {margin:0 0 7px;font-family:Georgia,'Times New Roman',serif;font-size:27px;font-weight:400;line-height:1.15;letter-spacing:-.02em;}
 .dw-slide-caption p {margin:0;font-family:Arial,Helvetica,sans-serif;font-size:13px;line-height:1.45;letter-spacing:.015em;color:#fff;}
-/* Original mobile Client Portfolio carousel — restored from d932d49.
-   These historical rules apply only below 801px; desktop and page content stay unchanged. */
+/* Mobile Client Portfolio carousel: desktop-master photography, responsive overlay space.
+   The photograph retains the desktop 1280 × 490 frame and the shared crop values above.
+   Caption space is inside the carousel and never changes the image composition. */
 @media (max-width: 800px) {
-  .documented-work-page .dw-slide-link { grid-template-columns: 1fr; }
-  .documented-work-page .dw-slide-link { position: relative; min-height: 0; }
-  .documented-work-page .dw-slide-media { padding: 0; }
-  .documented-work-page .dw-carousel-arrows button { top: 181px; }
-  .documented-work-page .dw-slide-media img { height: 362px; }
-}
-@media (max-width: 600px) {
-  .documented-work-page .dw-carousel .dw-slide:nth-child(1) { --dw-focal-mobile: 75% 0%; --dw-zoom-mobile: 2.5; }
-  .documented-work-page .dw-carousel .dw-slide:nth-child(2) { --dw-focal-mobile: 75% 0%; --dw-zoom-mobile: 1.15; }
-  .documented-work-page .dw-carousel .dw-slide:nth-child(3) { --dw-focal-mobile: 55% 58%; --dw-zoom-mobile: 1.2; }
-  .documented-work-page .dw-carousel .dw-slide:nth-child(4) { --dw-focal-mobile: 50% 55%; --dw-zoom-mobile: 1.2; }
-  .documented-work-page .dw-carousel .dw-slide:nth-child(5) { --dw-focal-mobile: 75% 0%; --dw-zoom-mobile: 2.4; }
-  .documented-work-page .dw-carousel .dw-slide:nth-child(6) { --dw-focal-mobile: 75% 0%; --dw-zoom-mobile: 2.4; }
-  .documented-work-page .dw-carousel .dw-slide:nth-child(7) { --dw-focal-mobile: 55% 55%; --dw-zoom-mobile: 1.2; }
-  .documented-work-page .dw-carousel .dw-slide:nth-child(8) { --dw-focal-mobile: 75% 20%; --dw-zoom-mobile: 2.6; }
-  .documented-work-page .dw-carousel .dw-slide:nth-child(9) { --dw-focal-mobile: 42% 57%; --dw-zoom-mobile: 1.2; }
-  .documented-work-page .dw-carousel .dw-slide:nth-child(10) { --dw-focal-mobile: 50% 55%; --dw-zoom-mobile: 1.2; }
-  .documented-work-page .dw-carousel .dw-slide:nth-child(11) { --dw-focal-mobile: 20% 15%; --dw-zoom-mobile: 1.8; }
-  .documented-work-page .dw-carousel-controls { gap: 0 8px; padding: 20px 0 4px; flex-wrap: wrap; align-content: flex-end; align-items: center; }
-  .documented-work-page .dw-slide-media { padding: 0; }
-  .documented-work-page .dw-carousel-arrows button { top: 149px; width: 40px; height: 44px; }
-  .documented-work-page .dw-carousel-arrows [data-previous] { left: 5px; }
-  .documented-work-page .dw-carousel-arrows [data-next] { right: 5px; }
-  .documented-work-page .dw-slide-media img { height: 298px; object-position: var(--dw-focal-mobile, var(--dw-focal)); transform: scale(var(--dw-zoom-mobile, 1.35)); transform-origin: var(--dw-focal-mobile, var(--dw-focal)); }
-  .documented-work-page .dw-carousel-dots { order: 4; width: 100%; margin-left: 0; }
-  .documented-work-page .dw-carousel-position { font-size: 9px; padding-bottom: 0; }
-  .documented-work-page .dw-carousel-dots button { width: 24px; }
-  .documented-work-page .dw-carousel-pause { min-width: 56px; padding-inline: 8px; }
-  .documented-work-page .dw-carousel .dw-slide-caption { left: 18px; right: 18px; bottom: 63px; }
-  .documented-work-page .dw-carousel .dw-slide-caption h2 { font-size: 23px; max-width: 300px; }
-  .documented-work-page .dw-carousel .dw-slide-caption p { font-size: 12px; max-width: 300px; }
-}
-@media (max-width: 600px) and (orientation: portrait) {
-  .documented-work-page .dw-carousel { --dw-portrait-height: clamp(360px, 110vw, 460px); }
-  .documented-work-page .dw-slide { --dw-portrait-focal: 85% 0%; --dw-portrait-zoom: 1.7; }
-  .documented-work-page .dw-slide:nth-child(11) { --dw-portrait-focal: 17% 0%; --dw-portrait-zoom: 1.7; }
-  .documented-work-page .dw-slide:nth-child(2) { --dw-portrait-focal: 90% 0%; --dw-portrait-zoom: 1.5; }
-  .documented-work-page .dw-slide:nth-child(3), .documented-work-page .dw-slide:nth-child(4), .documented-work-page .dw-slide:nth-child(7), .documented-work-page .dw-slide:nth-child(9), .documented-work-page .dw-slide:nth-child(10) { --dw-portrait-focal: 50% 55%; --dw-portrait-zoom: 1; }
-  .documented-work-page .dw-slide-media img { height: var(--dw-portrait-height); object-position: var(--dw-portrait-focal); transform: scale(var(--dw-portrait-zoom)); transform-origin: var(--dw-portrait-focal); }
-  .documented-work-page .dw-carousel-arrows button { top: 50%; width: 36px; height: 40px; font-size: 29px; }
-  .documented-work-page .dw-carousel-controls { padding: 18px 10px 6px; gap: 0 8px; }
-  .documented-work-page .dw-carousel-dots { order: 0; width: auto; }
-  .documented-work-page .dw-carousel-dots button { width: 22px; height: 44px; }
-  .documented-work-page .dw-carousel-dots:has([data-slide="9"]) button { width: 18px; }
-  .documented-work-page .dw-carousel-dots:has([data-slide="10"]) button { width: 16px; }
-  .documented-work-page .dw-carousel-position { font-size: 8px; letter-spacing: .04em; }
-  .documented-work-page .dw-carousel-pause { min-width: 40px; padding-inline: 0; font-size: 10px; }
+  .documented-work-page .dw-carousel {
+    --dw-caption-space: 154px;
+    container-type: inline-size;
+  }
+  .documented-work-page .dw-carousel .dw-slide-link {
+    position: relative;
+    padding-bottom: var(--dw-caption-space);
+    background: #111;
+  }
+  .documented-work-page .dw-carousel .dw-slide-media {
+    position: relative;
+    aspect-ratio: 1280 / 490;
+  }
+  .documented-work-page .dw-carousel .dw-slide-media img {
+    position: absolute;
+    inset: 0;
+    height: 100%;
+  }
+  .documented-work-page .dw-carousel .dw-slide-link::after {
+    bottom: var(--dw-caption-space);
+    background: linear-gradient(to top, rgba(0, 0, 0, .8), rgba(0, 0, 0, .32) 7.8125cqw, transparent 17.578125cqw);
+  }
+  .documented-work-page .dw-carousel .dw-slide-caption {
+    left: 16px;
+    right: 16px;
+    bottom: 60px;
+  }
+  .documented-work-page .dw-carousel .dw-slide-caption h2 { font-size: 20px; }
+  .documented-work-page .dw-carousel .dw-slide-caption p { font-size: 12px; }
+  .documented-work-page .dw-carousel .dw-carousel-arrows button {
+    top: 19.140625cqw;
+    width: 36px;
+    height: 36px;
+    font-size: 29px;
+  }
+  .documented-work-page .dw-carousel .dw-carousel-arrows [data-previous] { left: 6px; }
+  .documented-work-page .dw-carousel .dw-carousel-arrows [data-next] { right: 6px; }
+  .documented-work-page .dw-carousel .dw-carousel-controls {
+    padding: 12px 8px 4px;
+    gap: 8px;
+    align-items: flex-end;
+    flex-wrap: nowrap;
+    background: none;
+  }
+  .documented-work-page .dw-carousel .dw-carousel-position {
+    padding-bottom: 15px;
+    font-size: 9px;
+    letter-spacing: .04em;
+  }
+  .documented-work-page .dw-carousel .dw-carousel-dots { width: auto; }
+  .documented-work-page .dw-carousel .dw-carousel-dots button { width: 18px; height: 44px; }
+  .documented-work-page .dw-carousel .dw-carousel-pause {
+    min-width: 40px;
+    padding-inline: 0;
+    font-size: 10px;
+  }
 }
 
 /* Research contributions use the existing archive accent and card typography. */
