@@ -1,20 +1,53 @@
 /* Artifact-only pages load this shared file without model/filter enhancements. */
 (() => {
   if (document.currentScript?.hasAttribute('data-research-only')) return;
-/* Sort by prices actually displayed in existing sale records, without editing them. */
+/* Use completed sale prices in both approved card structures; keep valid fallbacks. */
 (() => {
+  const incompleteSale = /\b(?:unsold|not[\s-]+sold|reserve(?:[\s-]+(?:was|is))?[\s-]+not[\s-]+met|reserve[\s-]+unmet|rnm|estimat(?:e|ed|es))\b/i;
+  const nonSaleAmount = /\b(?:reserve|estimat(?:e|ed|es))\b/i;
+  const amounts = text => {
+    const currency = Array.from(text.matchAll(/\$\s*(\d[\d,]*(?:\.\d{1,2})?)/g), match => Number(match[1].replace(/,/g, '')));
+    if (currency.length) return currency;
+    const plain = text.trim().match(/^(\d[\d,]*(?:\.\d{1,2})?)\s*(?:USD)?\s*(?:\([^)]*\))?$/i);
+    return plain ? [Number(plain[1].replace(/,/g, ''))] : [];
+  };
+  const completedSalePrice = record => {
+    const existing = Number(record.dataset.sale);
+    const fallback = Number.isFinite(existing) && existing > 0 ? existing : 0;
+    const prices = [];
+    let rejectedEvidence = false;
+    record.querySelectorAll('.aj1-sale-card').forEach(card => {
+      rejectedEvidence ||= incompleteSale.test(card.textContent) || nonSaleAmount.test(card.textContent);
+      const rejectedContext = node => {
+        const scope = node.closest('.aj1-sale-transaction') || card;
+        const statuses = Array.from(scope.querySelectorAll('dt'))
+          .filter(label => /status|result|outcome/i.test(label.textContent))
+          .map(label => label.nextElementSibling?.textContent || '');
+        statuses.push(...Array.from(scope.querySelectorAll('p, .sale-status, .auction-result'), item => item.textContent));
+        return statuses.some(text => incompleteSale.test(text));
+      };
+      const collect = (node, value, label) => {
+        if (incompleteSale.test(label + ' ' + value) || nonSaleAmount.test(label + ' ' + value) || rejectedContext(node)) return;
+        prices.push(...amounts(value).filter(price => Number.isFinite(price) && price > 0));
+      };
+      card.querySelectorAll('dt').forEach(label => {
+        if (!/sale\s+price/i.test(label.textContent)) return;
+        const value = label.nextElementSibling;
+        if (value?.tagName === 'DD') collect(label, value.textContent, label.textContent);
+      });
+      card.querySelectorAll('h2, h3, h4').forEach(heading => {
+        if (!/sale\s+price/i.test(heading.textContent)) return;
+        const values = Array.from(heading.querySelectorAll('strong, .sale-price-value'));
+        if (values.length) values.forEach(value => collect(heading, value.textContent, heading.textContent));
+        else collect(heading, heading.textContent, heading.textContent);
+      });
+    });
+    return prices.length ? Math.max(...prices) : rejectedEvidence ? 0 : fallback;
+  };
   const start = () => {
     if (!document.body.classList.contains('archive-model-page')) return;
     document.querySelectorAll('.artifact-record').forEach(record => {
-      const card = record.querySelector('.aj1-sale-card');
-      const prices = card ? Array.from(card.querySelectorAll('dt'))
-        .filter(label => /sale price/i.test(label.textContent))
-        .flatMap(label => {
-          const value = label.nextElementSibling?.textContent || '';
-          if (/unsold|not sold|estimate/i.test(value)) return [];
-          return Array.from(value.matchAll(/(?:\$)?(\d[\d,]*(?:\.\d+)?)/g), match => Number(match[1].replace(/,/g, '')));
-        }) : [];
-      record.dataset.sale = String(Math.max(0, ...prices));
+      record.dataset.sale = String(completedSalePrice(record));
     });
   };
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start, { once: true });
@@ -292,6 +325,12 @@
           order.forEach(id => { if (id && children.has(id)) group.appendChild(children.get(id)); });
         });
       }
+    }
+
+    // Reapply the selected model sort after restoring old node order. Cached order
+    // must not override corrected prices; search and season selections stay intact.
+    if (saved && document.body.classList.contains('archive-model-page')) {
+      main.querySelector('#model-sort, #sort')?.dispatchEvent(new Event('change', { bubbles: true }));
     }
 
     const revealHashRecord = () => {
