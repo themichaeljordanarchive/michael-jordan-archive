@@ -137,9 +137,48 @@ html:root .artifact-record { margin-bottom: 40px; }
 html:root main .archive-related--record h2,
 html:root main .catalog-related h2 { font: 13px/1.5 Arial, Helvetica, sans-serif; margin-bottom: 8px; }
 html:root .catalog-research > .catalog-related { width: 100%; margin: 16px 0 0; padding: 0; border: 0; }
-html:root .jersey-detail-page .catalog-research {
-  border-block: 1px solid var(--mja-visual-line);
-  padding-block: 16px;
+/* Research & Provenance uses the existing artifact/season identification gray.
+   Ownership, verification and sale cards remain independent components. */
+html:root main .mja-research-container {
+  box-sizing: border-box;
+  min-width: 0;
+  max-width: 100%;
+  padding: 24px;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+  background: #eae6df;
+}
+html:root main .mja-research-container > .catalog-research {
+  max-width: 100%;
+  padding: 0;
+  border: 0;
+  background: none;
+}
+html:root main .mja-research-container > :first-child { margin-top: 0; }
+html:root main .mja-research-container > :last-child { margin-bottom: 0; }
+html:root main .mja-research-container > details:not(:first-child),
+html:root main .mja-research-container > :is(.catalog-related, .archive-related, .aj1-related-research):not(:first-child) {
+  margin-top: 16px;
+  padding-top: 16px;
+  border: 0;
+  border-top: 1px solid var(--mja-visual-line);
+}
+html:root main .mja-research-container details.mja-disclosure,
+html:root main details.mja-research-container {
+  --mja-disclosure-inset: 0px;
+}
+html:root main .mja-research-container .mja-disclosure-summary {
+  min-height: 44px;
+  padding-left: 0;
+  padding-right: 40px;
+}
+html:root main .mja-research-container > details {
+  padding-inline: 0;
+  background: none;
+}
+@media (max-width: 700px) {
+  html:root main .mja-research-container { padding: 18px; }
 }
 
 /* 7. Existing registry controls: equal square fields, rounded active filters. */
