@@ -1,3 +1,6 @@
+/* Artifact-only pages load this shared file without model/filter enhancements. */
+(() => {
+  if (document.currentScript?.hasAttribute('data-research-only')) return;
 /* Portrait information hierarchy. Move existing nodes rather than duplicate research. */
 /* Search and sorting for model pages migrated to the approved component structure.
    Air Jordan I keeps its existing dedicated handlers. */
@@ -296,6 +299,65 @@
       window.addEventListener('resize', update, { passive: true });
       update();
     });
+  };
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start, { once: true });
+  else start();
+})();
+
+})();
+
+/* A single portrait disclosure contains all existing artifact research nodes.
+   Restore the exact original nodes and supplemental disclosure states elsewhere. */
+(() => {
+  const start = () => {
+    const portrait = matchMedia('(max-width: 800px) and (orientation: portrait)');
+    const groups = Array.from(document.querySelectorAll('main .mja-research-container')).map(container => {
+      const heading = container.querySelector('h2, h3, h4');
+      if (!heading) return null;
+      const nodes = Array.from(container.childNodes);
+      const record = container.closest('.artifact-record, .catalog-card, .entry-card, article, .case-file');
+      const related = record ? Array.from(record.querySelectorAll('.catalog-related, .archive-related, .aj1-related-research'))
+        .filter(node => !container.contains(node) && !node.parentElement.closest('.catalog-related, .archive-related, .aj1-related-research')) : [];
+      const details = document.createElement('details');
+      details.className = 'mja-disclosure portrait-provenance';
+      const summary = document.createElement('summary');
+      summary.className = 'mja-disclosure-summary';
+      summary.textContent = heading.textContent.trim();
+      const indicator = document.createElement('span');
+      indicator.className = 'mja-disclosure-indicator';
+      indicator.setAttribute('aria-hidden', 'true');
+      summary.append(indicator);
+      const body = document.createElement('div');
+      body.className = 'portrait-provenance__body';
+      details.append(summary, body);
+      return { container, heading, nodes, related, details, body, headingHidden: heading.hidden, supplemental: [], anchors: [], active: false };
+    }).filter(Boolean);
+    const update = () => groups.forEach(group => {
+      if (portrait.matches === group.active) return;
+      const { container, heading, nodes, related, details, body } = group;
+      if (portrait.matches) {
+        group.anchors = related.map(node => {
+          const anchor = document.createComment('Original related research position');
+          node.before(anchor);
+          return anchor;
+        });
+        group.supplemental = Array.from(container.querySelectorAll('details')).map(node => ({ node, open: node.open }));
+        heading.hidden = true;
+        body.append(...nodes, ...related);
+        group.supplemental.forEach(({ node }) => { node.open = true; });
+        details.open = false;
+        container.append(details);
+      } else {
+        container.replaceChildren(...nodes);
+        heading.hidden = group.headingHidden;
+        related.forEach((node, index) => group.anchors[index].replaceWith(node));
+        group.supplemental.forEach(({ node, open }) => { node.open = open; });
+        details.remove();
+      }
+      group.active = portrait.matches;
+    });
+    portrait.addEventListener('change', update);
+    update();
   };
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start, { once: true });
   else start();

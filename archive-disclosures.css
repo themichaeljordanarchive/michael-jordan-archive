@@ -89,3 +89,17 @@ html details.auth-toggle.mja-disclosure {
 html .archive-model-page .aj1-model-overview details.mja-disclosure {
   --mja-disclosure-inset: 0px;
 }
+
+/* Artifact Research & Provenance: one gray portrait disclosure, no nested cues. */
+@media (max-width: 800px) and (orientation: portrait) {
+  html main .portrait-provenance { --mja-disclosure-inset: 0px; }
+  html main .portrait-provenance > summary {
+    min-height: 44px;
+    font: 500 20px/1.3 Georgia, "Times New Roman", serif;
+  }
+  .portrait-provenance__body { padding-top: 14px; }
+  .portrait-provenance__body [hidden] { display: none !important; }
+  .portrait-provenance__body details > summary { display: none !important; }
+  .portrait-provenance__body > :first-child { margin-top: 0; }
+  .portrait-provenance__body > :last-child { margin-bottom: 0; }
+}
