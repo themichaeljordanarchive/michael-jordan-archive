@@ -188,13 +188,13 @@
        MODEL SUMMARY
   ========================================================== -->
 
-      
+
 
       <!-- =========================================================
        METHODOLOGY
   ========================================================== -->
 
-      
+
 
       <!-- =========================================================
        DOCUMENTED EXAMPLES INTRO
@@ -222,7 +222,7 @@
         <header class="artifact-record__header">
           <h2 class="artifact-record__title">1981-82 Converse Sneakers</h2>
 
-          
+
         </header>
 
         <article class="artifact-card">
@@ -291,11 +291,14 @@
                 <span class="meta-label">Usage</span><span class="meta-value">Regular Season</span>
               </div><div>
                 <span class="meta-label">Public Example</span><span class="meta-value">Yes</span>
-              </div></div>
+              </div></div><section class="verification-card aj1-verification-card">
+                <h3 class="aj1-card-heading aj1-verification-heading">Verification<span class="verification-badge supported">Supported</span></h3>
+                <dl class=""><div class="aj1-field"><dt class="">Photo-Matched</dt><dd class=""> No</dd></div><div class="aj1-field"><dt class="">Games Photo-Matched</dt><dd class=""> 0</dd></div><div class="aj1-field"><dt class="">Photo-Matched By</dt><dd class=""> No</dd></div></dl>
+              </section>
 
-              
 
-              <section class="record-block summary-card aj1-sale-card">
+
+              <section class="summary-card aj1-sale-card">
                 <h3 class="aj1-card-heading">Sale History</h3>
                 <dl class=""><div class="aj1-field"><dt class="">Auction House</dt><dd class=""> Goldin</dd></div><div class="aj1-field"><dt class="">Sale Date</dt><dd class=""> August 10, 2019</dd></div><div class="aj1-field"><dt class="">Lot #</dt><dd class=""> 29</dd></div><div class="aj1-field"><dt class="">Sale Price</dt><dd class=""> <span class="sale-price-value">$48,600</span></dd></div></dl>
 
@@ -316,19 +319,16 @@
                 </p>
               </section>
 
-              <section class="record-block verification-card aj1-verification-card">
-                <h3 class="aj1-card-heading aj1-verification-heading">Verification<span class="verification-badge supported">Supported</span></h3>
-                <dl class=""><div class="aj1-field"><dt class="">Photo-Matched</dt><dd class=""> No</dd></div><div class="aj1-field"><dt class="">Games Photo-Matched</dt><dd class=""> 0</dd></div><div class="aj1-field"><dt class="">Photo-Matched By</dt><dd class=""> No</dd></div></dl>
-              </section>
 
-              <section class="mja-research-container archive-disclosure archive-disclosure--nested mja-disclosure aj1-research"><h3 class="">Research &amp; Provenance</h3><div class="record-callout">
+
+              <section class="mja-research-container archive-disclosure archive-disclosure--nested mja-disclosure aj1-research"><h3 class="">Research &amp; Provenance</h3><p>
                 Worn during Jordan's 1981-82 Season at North Carolina
-              </div><p class="">First known pair to be worn by Michael Jordan.</p>
-                
-                
+              </p><p class="">First known pair to be worn by Michael Jordan.</p>
+
+
               <details class="archive-disclosure mja-disclosure aj1-disclosure aj1-additional-research"><summary class="mja-disclosure-summary">Additional Research<span class="mja-disclosure-indicator" aria-hidden="true"></span></summary><div class="archive-disclosure__body">
                   <ul class="provenance-list">
-                    
+
                     <li>
                       Gifted by Michael Jordan following the 1982 NCAA
                       Championship to a Chapel Hill-area retailer. Later
@@ -405,7 +405,7 @@
 
       revealItems.forEach((item, index) => {
         item.classList.add("reveal");
-        item.style.transitionDelay = `${index * 0.08}s`;
+        item.style.transitionDelay = item.classList.contains("artifact-record") ? "0s" : `${index * 0.08}s`;
       });
 
       const revealObserver = new IntersectionObserver(
@@ -418,7 +418,7 @@
           });
         },
         {
-          threshold: 0.18,
+          threshold: 0.01,
           rootMargin: "0px 0px -90px 0px",
         },
       );

@@ -1641,3 +1641,50 @@ section.artifact-record[data-reference="F"]
 
 /* Retain each migrated model hero photograph at its native proportions. */
 .sneaker-record-design .hero-figure img { aspect-ratio: auto; }
+.sneaker-record-design .aj1-model-overview details.mja-disclosure {
+  --mja-disclosure-inset: 0px;
+}
+/* Control foundations that the approved AJ I page previously defined inline.
+   Scope these to migrated pages; the approved page retains its own declarations. */
+.sneaker-record-design .archive-controls { display: grid; gap: 14px; }
+.sneaker-record-design .archive-controls::after { content: none; }
+.sneaker-record-design .archive-controls label { display: block; }
+.sneaker-record-design .aj1-search,
+.sneaker-record-design .aj1-sort { min-width: 0; }
+.sneaker-record-design .aj1-search__field { display: block; }
+.sneaker-record-design .aj1-search input,
+.sneaker-record-design .aj1-sort select {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 100%;
+  color: #111;
+  font-family: Arial, Helvetica, sans-serif;
+}
+.sneaker-record-design .aj1-sort select {
+  padding-right: 30px;
+  cursor: pointer;
+  appearance: auto;
+  -webkit-appearance: auto;
+}
+.sneaker-record-design .aj1-search input:focus,
+.sneaker-record-design .aj1-sort select:focus {
+  outline: none;
+  border-color: rgba(17, 17, 17, .22);
+  box-shadow: 0 0 0 2px rgba(17, 17, 17, .06);
+}
+.sneaker-record-design #model-search-clear { display: none; }
+.sneaker-record-design .aj1-verification-heading {
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px 14px;
+}
+.sneaker-record-design .aj1-verification-heading .verification-badge {
+  flex: 0 1 auto;
+  max-width: 100%;
+  box-sizing: border-box;
+  line-height: 1.5;
+  white-space: normal;
+}
+@media (max-width: 900px) {
+  .archive-model-page.sneaker-record-design .archive-controls { grid-template-columns: minmax(0, 1fr); }
+}

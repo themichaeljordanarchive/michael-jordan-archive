@@ -1,4 +1,39 @@
 /* Portrait information hierarchy. Move existing nodes rather than duplicate research. */
+/* Search and sorting for model pages migrated to the approved component structure.
+   Air Jordan I keeps its existing dedicated handlers. */
+(() => {
+  const start = () => {
+    if (!document.body.classList.contains('sneaker-record-design')) return;
+    const search = document.getElementById('model-search');
+    const sort = document.getElementById('model-sort');
+    const clear = document.getElementById('model-search-clear');
+    const group = document.getElementById('model-records');
+    if (!search || !sort || !group) return;
+    const records = Array.from(group.querySelectorAll(':scope > .artifact-record'));
+    const update = () => {
+      const terms = search.value.toLocaleLowerCase().trim().split(/\s+/).filter(Boolean);
+      records.forEach(record => { record.hidden = !terms.every(term => record.textContent.toLocaleLowerCase().includes(term)); });
+      const ordered = records.slice().sort((a, b) => {
+        if (sort.value === 'date') return (a.dataset.date || '9999').localeCompare(b.dataset.date || '9999');
+        if (sort.value === 'sale') return Number(b.dataset.sale || 0) - Number(a.dataset.sale || 0);
+        if (sort.value === 'photo-matched') {
+          const matched = record => /photo.?match/i.test(record.dataset.verification || '');
+          return Number(matched(b)) - Number(matched(a));
+        }
+        return (a.dataset.reference || '').localeCompare(b.dataset.reference || '', undefined, { numeric: true });
+      });
+      ordered.forEach(record => group.append(record));
+      if (clear) clear.disabled = !search.value;
+    };
+    search.addEventListener('input', update);
+    sort.addEventListener('change', update);
+    clear?.addEventListener('click', () => { search.value = ''; search.dispatchEvent(new Event('input', { bubbles: true })); search.focus(); });
+    update();
+  };
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start, { once: true });
+  else start();
+})();
+
 (() => {
   const start = () => {
     const portrait = matchMedia('(max-width: 800px) and (orientation: portrait)');
