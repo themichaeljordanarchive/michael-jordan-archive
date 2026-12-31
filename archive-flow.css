@@ -22,7 +22,31 @@
 
 .artifact-record[id], .entry-card[id], .dw-project[id] { scroll-margin-top: 110px; }
 main[id], main [id] { scroll-margin-top: 110px; }
-.registry-return-search { display: block; width: fit-content; margin: 24px auto; }
+/* Contextual registry return: outside document flow, below the sticky header. */
+.registry-return-search {
+  position: fixed;
+  z-index: 45;
+  right: calc(14px + env(safe-area-inset-right, 0px));
+  bottom: calc(14px + env(safe-area-inset-bottom, 0px));
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  box-sizing: border-box;
+  margin: 0;
+  padding: 10px 16px;
+  border: 1px solid var(--mja-visual-red, #8f1116);
+  border-radius: 999px;
+  background: var(--mja-visual-red, #8f1116);
+  color: #fff;
+  font: 12px/1.5 Arial, Helvetica, sans-serif;
+  text-decoration: none;
+  white-space: nowrap;
+  visibility: hidden;
+  pointer-events: none;
+}
+.registry-return-search.is-visible { visibility: visible; pointer-events: auto; }
+.registry-return-search:focus-visible { outline: 2px solid var(--mja-visual-red, #8f1116); outline-offset: 3px; }
 
 .archive-editorial-return,
 .archive-related {

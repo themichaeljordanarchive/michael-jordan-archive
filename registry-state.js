@@ -95,15 +95,61 @@
     if (search) {
       const controls = search.closest('.archive-controls, .registry-controls, .control-panel') || search.parentElement;
       controls.id ||= 'registry-search';
-      const footer = document.querySelector('main');
-      if (footer && !footer.querySelector('.registry-return-search')) {
-        const returnLink = document.createElement('a');
-        returnLink.className = 'research-link registry-return-search';
-        returnLink.href = '#' + controls.id;
-        returnLink.textContent = 'Back to Search ↑';
-        returnLink.addEventListener('click', () => { search.focus({ preventScroll: true }); });
-        footer.append(returnLink);
+      const returnLink = document.createElement('a');
+      returnLink.className = 'registry-return-search';
+      returnLink.href = '#' + controls.id;
+      returnLink.textContent = '↑ Back to Search';
+      returnLink.setAttribute('aria-hidden', 'true');
+      returnLink.tabIndex = -1;
+      document.body.append(returnLink);
+      const header = document.querySelector('.archive-page-header, .site-header, header');
+      const headerBottom = () => {
+        if (!header || !['sticky', 'fixed'].includes(getComputedStyle(header).position)) return 0;
+        return Math.max(0, header.getBoundingClientRect().bottom);
+      };
+      let pending = false;
+      const updateReturn = () => {
+        pending = false;
+        // Geometry detects only an area that has passed above the sticky header,
+        // never a search area still below the viewport. No filter state is changed.
+        let visible = controls.getBoundingClientRect().bottom <= headerBottom();
+        if (visible) {
+          const box = returnLink.getBoundingClientRect();
+          const overlaps = rect => rect.width > 0 && rect.height > 0 &&
+            rect.right > box.left - 8 && rect.left < box.right + 8 &&
+            rect.bottom > box.top - 8 && rect.top < box.bottom + 8;
+          // Yield to ownership cards and existing interactive targets rather than
+          // moving or covering their controls, including on narrow phone screens.
+          visible = !Array.from(document.querySelectorAll(
+            'main .ownership-status-card, main a[href], main button, main input, main select, main summary, footer a[href], footer button'
+          )).some(node => getComputedStyle(node).visibility !== 'hidden' && overlaps(node.getBoundingClientRect()));
+        }
+        returnLink.classList.toggle('is-visible', visible);
+        returnLink.setAttribute('aria-hidden', String(!visible));
+        returnLink.tabIndex = visible ? 0 : -1;
+      };
+      const scheduleReturn = () => {
+        if (!pending) { pending = true; requestAnimationFrame(updateReturn); }
+      };
+      returnLink.addEventListener('click', event => {
+        event.preventDefault();
+        const top = controls.getBoundingClientRect().top + window.scrollY - headerBottom() - 16;
+        window.scrollTo({ top: Math.max(0, top), behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth' });
+        search.focus({ preventScroll: true });
+      });
+      window.addEventListener('scroll', scheduleReturn, { passive: true });
+      window.addEventListener('resize', scheduleReturn, { passive: true });
+      window.visualViewport?.addEventListener('resize', scheduleReturn, { passive: true });
+      document.addEventListener('toggle', scheduleReturn, true);
+      document.addEventListener('input', scheduleReturn);
+      document.addEventListener('change', scheduleReturn);
+      if ('ResizeObserver' in window) {
+        const observer = new ResizeObserver(scheduleReturn);
+        observer.observe(controls);
+        if (header) observer.observe(header);
       }
+      window.addEventListener('load', scheduleReturn, { once: true });
+      updateReturn();
     }
   };
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start, { once: true });
