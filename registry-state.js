@@ -1,3 +1,80 @@
+/* Portrait information hierarchy. Move existing nodes rather than duplicate research. */
+(() => {
+  const start = () => {
+    const portrait = matchMedia('(max-width: 800px) and (orientation: portrait)');
+    const changes = [];
+    const disclosure = (title, nodes) => {
+      if (!nodes.length) return;
+      const details = document.createElement('details');
+      details.className = 'mja-disclosure portrait-research';
+      const summary = document.createElement('summary');
+      summary.className = 'mja-disclosure-summary';
+      summary.textContent = title;
+      const cue = document.createElement('span');
+      cue.className = 'mja-disclosure-indicator';
+      cue.setAttribute('aria-hidden', 'true');
+      summary.append(cue);
+      details.append(summary);
+      const anchors = nodes.map(node => {
+        const anchor = document.createComment('Original research position');
+        node.before(anchor);
+        return anchor;
+      });
+      changes.push({ details, nodes, anchors });
+    };
+    const known = document.querySelector('.season-known');
+    const coverage = document.querySelector('.season-coverage');
+    if (known && coverage) disclosure('Season Research', [known, coverage]);
+    const verification = document.querySelector('.verification-card');
+    if (verification) disclosure('Verification Summary', [verification]);
+    const methodology = Array.from(document.querySelectorAll('details')).find(item =>
+      item.querySelector('summary')?.textContent.includes('Methodology & Identification'));
+    let methodologyLink;
+    if (methodology) {
+      methodology.id ||= 'model-methodology-identification';
+      methodologyLink = document.createElement('a');
+      methodologyLink.className = 'research-link portrait-methodology-link';
+      methodologyLink.href = '#' + methodology.id;
+      methodologyLink.textContent = 'Methodology & Identification';
+      methodologyLink.addEventListener('click', () => { methodology.open = true; });
+    }
+    const update = () => changes.forEach(({ details, nodes, anchors }) => {
+      if (portrait.matches) {
+        anchors[0].after(details);
+        nodes.forEach(node => details.append(node));
+      } else {
+        nodes.forEach((node, i) => anchors[i].after(node));
+        details.remove();
+      }
+    });
+    portrait.addEventListener('change', update);
+    update();
+    const updateMethodology = () => {
+      if (!methodologyLink) return;
+      if (portrait.matches) methodology.before(methodologyLink);
+      else methodologyLink.remove();
+    };
+    portrait.addEventListener('change', updateMethodology);
+    updateMethodology();
+    const search = document.querySelector('main input[type="search"], main #dateInput');
+    if (search) {
+      const controls = search.closest('.archive-controls, .registry-controls, .control-panel') || search.parentElement;
+      controls.id ||= 'registry-search';
+      const footer = document.querySelector('main');
+      if (footer && !footer.querySelector('.registry-return-search')) {
+        const returnLink = document.createElement('a');
+        returnLink.className = 'research-link registry-return-search';
+        returnLink.href = '#' + controls.id;
+        returnLink.textContent = 'Back to Search ↑';
+        returnLink.addEventListener('click', () => { search.focus({ preventScroll: true }); });
+        footer.append(returnLink);
+      }
+    }
+  };
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start, { once: true });
+  else start();
+})();
+
 /* Restore only local registry UI state; existing filter/sort code remains authoritative. */
 (() => {
   const start = () => {

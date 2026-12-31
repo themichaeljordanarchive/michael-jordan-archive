@@ -3,6 +3,14 @@
  * Matches the unchanged homepage cue: #8f1116, 28px circle, 21px regular symbol.
  * Only explicitly marked information disclosures are affected.
  */
+@media (max-width: 800px) and (orientation: portrait) {
+  .portrait-research { min-width: 0; width: 100%; }
+  .portrait-research > summary { min-height: 44px !important; }
+  .portrait-research > .verification-card > h3 { display: none; }
+  .portrait-methodology-link { display: inline-block; padding-block: 12px; }
+  .portrait-methodology-link + details:not([open]) { display: none; }
+  .portrait-methodology-link + details > summary { display: none !important; }
+}
 html details.mja-disclosure > summary.mja-disclosure-summary {
   position: relative;
   display: flex;

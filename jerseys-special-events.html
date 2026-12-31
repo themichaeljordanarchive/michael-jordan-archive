@@ -196,13 +196,14 @@
 <link rel="stylesheet" href="season-exhibition.css?v=5&visual=3" />
   <!-- Shared visual consistency; edit archive-flow.css. -->
     <link rel="stylesheet" href="archive-flow.css?v=3&visual=3" />
-  </head>
+  <link rel="stylesheet" href="archive-disclosures.css?v=3" />
+</head>
 
   <body class="season-page s-0000 season-exhibition-page">
     <header class="site-header archive-page-header">
       <div class="brand">
         <a href="index.html" aria-label="Michael Jordan Archive home">
-          <img src="assets/logo.png" alt="Michael Jordan Archive logo" />
+          <img src="assets/logo.png" alt="Michael Jordan Archive logo"  decoding="async" width="1290" height="1265">
         </a>
         <div class="brand-text">
           <div class="brand-name">Michael Jordan Archive</div>
@@ -325,7 +326,7 @@
       <section class="season-section exhibition-style" id="style-1">
         <div class="page-shell">
           <div class="section-strip">
-            <img src="assets/91-allstar-strip.jpg" alt="" />
+            <img src="assets/91-allstar-strip.jpg" alt=""  decoding="async" loading="eager" fetchpriority="high" width="3200" height="240">
           </div>
           <div class="season-style-band">
             <h2>
@@ -368,7 +369,7 @@
             <div class="catalog-visual">
               <div class="entry-image">
                 <div class="entry-image-media">
-                  <img src="images/allstar-1991-fb.jpg" alt="Michael Jordan’s 1991 NBA All-Star Game jersey — Jersey A" />
+                  <img src="images/allstar-1991-fb.jpg" alt="Michael Jordan’s 1991 NBA All-Star Game jersey — Jersey A"  decoding="async" loading="lazy" width="4000" height="3200">
                 </div>
                 <p class="entry-caption">
                   Publicly documented artifact.
@@ -489,7 +490,7 @@
       <section class="season-section exhibition-style" id="style-2">
         <div class="page-shell">
           <div class="section-strip">
-            <img src="assets/charity-strip.jpg" alt="" />
+            <img src="assets/charity-strip.jpg" alt=""  decoding="async" loading="lazy" width="3200" height="240">
           </div>
           <div class="season-style-band">
             <h2>
@@ -531,7 +532,7 @@
             <div class="catalog-visual">
               <div class="entry-image">
                 <div class="entry-image-media">
-                  <img src="images/1988-magic-allstar-fb.jpg" alt="Michael Jordan’s 1988 Magic Johnson Midsummer Classic jersey — Jersey A" />
+                  <img src="images/1988-magic-allstar-fb.jpg" alt="Michael Jordan’s 1988 Magic Johnson Midsummer Classic jersey — Jersey A"  decoding="async" loading="lazy" width="4000" height="3200">
                 </div>
                 <p class="entry-caption">
                   Publicly documented artifact.
@@ -675,7 +676,7 @@
             <div class="catalog-visual">
               <div class="entry-image">
                 <div class="entry-image-media">
-                  <img src="images/1985-italy-trieste-fb.jpg" alt="Michael Jordan’s 1985 Stefanel Trieste jersey — Jersey B" />
+                  <img src="images/1985-italy-trieste-fb.jpg" alt="Michael Jordan’s 1985 Stefanel Trieste jersey — Jersey B"  decoding="async" loading="lazy" width="4000" height="3200">
                 </div>
                 <p class="entry-caption">
                   Publicly documented artifact.
@@ -807,7 +808,7 @@
             <div class="catalog-visual">
               <div class="entry-image">
                 <div class="entry-image-media">
-                  <img src="images/1988-larrysgame-fb.jpg" alt="Michael Jordan’s 1988 Larry Bird All-Star jersey — Jersey C" />
+                  <img src="images/1988-larrysgame-fb.jpg" alt="Michael Jordan’s 1988 Larry Bird All-Star jersey — Jersey C"  decoding="async" loading="lazy" width="4000" height="3200">
                 </div>
                 <p class="entry-caption">
                   Publicly documented artifact.
@@ -964,7 +965,7 @@
             <div class="catalog-visual">
               <div class="entry-image">
                 <div class="entry-image-media">
-                  <img src="images/1989-mcdonalds-promo.jpg" alt="Michael Jordan’s 1988 McDonalds All American jersey — Jersey D" />
+                  <img src="images/1989-mcdonalds-promo.jpg" alt="Michael Jordan’s 1988 McDonalds All American jersey — Jersey D"  decoding="async" loading="lazy" width="4000" height="3200">
                 </div>
                 <p class="entry-caption">
                   Publicly documented artifact.
@@ -1101,7 +1102,7 @@
             <div class="catalog-visual">
               <div class="entry-image">
                 <div class="entry-image-media">
-                  <img src="images/1994-mj-pippen-classic-fb.jpg" alt="Michael Jordan’s 1994 Scottie Pippen All Star Classic jersey — Jersey E" />
+                  <img src="images/1994-mj-pippen-classic-fb.jpg" alt="Michael Jordan’s 1994 Scottie Pippen All Star Classic jersey — Jersey E"  decoding="async" loading="lazy" width="4000" height="3200">
                 </div>
                 <p class="entry-caption">
                   Publicly documented artifact.
@@ -1238,7 +1239,7 @@
             <div class="catalog-visual">
               <div class="entry-image">
                 <div class="entry-image-media">
-                  <img src="images/1990-magic-allstar-fb.jpg" alt="Michael Jordan’s 1990 Magic Johnson Midsummer Classic jersey — Jersey F" />
+                  <img src="images/1990-magic-allstar-fb.jpg" alt="Michael Jordan’s 1990 Magic Johnson Midsummer Classic jersey — Jersey F"  decoding="async" loading="lazy" width="4000" height="3200">
                 </div>
                 <p class="entry-caption">
                   Publicly documented artifact.
@@ -1370,7 +1371,7 @@
             <div class="catalog-visual">
               <div class="entry-image">
                 <div class="entry-image-media">
-                  <img src="images/mj-seagrams-charity-uniform.jpg" alt="Michael Jordan’s 1989 Seagram’s Coolers All-Stars Classic game-worn uniform — jersey front and back with shorts" />
+                  <img src="images/mj-seagrams-charity-uniform.jpg" alt="Michael Jordan’s 1989 Seagram’s Coolers All-Stars Classic game-worn uniform — jersey front and back with shorts"  decoding="async" loading="lazy" width="4000" height="3200">
                 </div>
                 <p class="entry-caption">
                   Privately verified artifact.
@@ -1570,5 +1571,6 @@
         revealItems.forEach((item) => item.classList.add("is-visible"));
       }
     </script>
-  </body>
+  <script src="registry-state.js?v=4"></script>
+</body>
 </html>

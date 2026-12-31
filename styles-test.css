@@ -1970,6 +1970,12 @@ main {
     background 180ms ease;
 }
 
+html:root main .service-intro-inquiry .service-inquiry__button--primary {
+  background: #8f1116;
+  border-color: #8f1116;
+  color: #fff;
+  text-decoration: none;
+}
 .service-inquiry__button:hover {
   transform: translateY(-2px);
   border-color: rgba(17, 17, 17, 0.2);

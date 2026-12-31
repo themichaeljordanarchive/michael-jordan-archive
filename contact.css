@@ -130,7 +130,8 @@
   padding: 12px 18px;
   border-radius: 999px;
   border: 1px solid var(--line-strong);
-  background: #fff;
+  background: #8f1116;
+  color: #fff;
   font-family: Arial, Helvetica, sans-serif;
   font-size: 11px;
   letter-spacing: 0.14em;
@@ -238,4 +239,10 @@
   .contact-side-panel__block {
     padding: 18px;
   }
+}
+
+@media (max-width: 800px) {
+ .contact-guidance { margin-block: 18px; }
+ .contact-guidance > summary { min-height: 44px !important; }
+ .contact-guidance .contact-side-panel__eyebrow { display: none; }
 }

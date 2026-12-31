@@ -38,13 +38,14 @@
   <link rel="stylesheet" href="footer-social.css" />
   <!-- Shared visual consistency; edit archive-flow.css. -->
     <link rel="stylesheet" href="archive-flow.css?v=3&visual=3" />
-  </head>
+    <link rel="stylesheet" href="archive-disclosures.css?v=2" />
+</head>
 
   <body class="contact-page">
     <header class="site-header">
       <div class="brand">
         <a href="index.html" aria-label="Michael Jordan Archive home">
-          <img src="assets/logo.png" alt="Michael Jordan Archive logo" />
+          <img src="assets/logo.png" alt="Michael Jordan Archive logo"  decoding="async" width="1290" height="1265">
         </a>
         <div class="brand-text">
           <div class="brand-name">Michael Jordan Archive</div>
@@ -310,5 +311,31 @@
 
       revealItems.forEach((item) => revealObserver.observe(item));
     </script>
-  </body>
+
+<script>
+/* Keep the original guidance nodes and desktop position; disclose before the mobile message. */
+(() => {
+ const guidance = document.querySelector('.contact-side-panel__block');
+ const message = document.querySelector('#message')?.closest('.contact-field');
+ if (!guidance || !message) return;
+ const anchor = document.createComment('Desktop inquiry guidance');
+ guidance.before(anchor);
+ const details = document.createElement('details');
+ details.className = 'mja-disclosure contact-guidance';
+ const summary = document.createElement('summary');
+ summary.className = 'mja-disclosure-summary';
+ summary.textContent = 'What to Include';
+ const cue = document.createElement('span');
+ cue.className = 'mja-disclosure-indicator';
+ cue.setAttribute('aria-hidden', 'true');
+ summary.append(cue); details.append(summary);
+ const mobile = matchMedia('(max-width: 800px)');
+ const update = () => {
+  if (mobile.matches) { message.before(details); details.append(guidance); }
+  else { anchor.after(guidance); details.remove(); }
+ };
+ mobile.addEventListener('change', update); update();
+})();
+</script>
+</body>
 </html>

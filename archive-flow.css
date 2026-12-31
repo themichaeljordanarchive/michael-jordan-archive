@@ -21,6 +21,8 @@
 .model-sequence-top .season-navigation-top-link { text-align: center; }
 
 .artifact-record[id], .entry-card[id], .dw-project[id] { scroll-margin-top: 110px; }
+main[id], main [id] { scroll-margin-top: 110px; }
+.registry-return-search { display: block; width: fit-content; margin: 24px auto; }
 
 .archive-editorial-return,
 .archive-related {

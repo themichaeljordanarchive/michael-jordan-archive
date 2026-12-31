@@ -196,13 +196,14 @@
 <link rel="stylesheet" href="season-exhibition.css?v=5&visual=3" />
   <!-- Shared visual consistency; edit archive-flow.css. -->
     <link rel="stylesheet" href="archive-flow.css?v=3&visual=3" />
-  </head>
+  <link rel="stylesheet" href="archive-disclosures.css?v=3" />
+</head>
 
   <body class="season-page s-north-carolina season-exhibition-page">
     <header class="site-header archive-page-header">
       <div class="brand">
         <a href="index.html" aria-label="Michael Jordan Archive home">
-          <img src="assets/logo.png" alt="Michael Jordan Archive logo" />
+          <img src="assets/logo.png" alt="Michael Jordan Archive logo"  decoding="async" width="1290" height="1265">
         </a>
         <div class="brand-text">
           <div class="brand-name">Michael Jordan Archive</div>
@@ -305,7 +306,7 @@
       <section class="season-section exhibition-style" id="style-1">
         <div class="page-shell">
           <div class="section-strip">
-            <img src="assets/nc-strip.jpg" alt="" />
+            <img src="assets/nc-strip.jpg" alt=""  decoding="async" loading="eager" fetchpriority="high" width="3200" height="240">
           </div>
           <div class="season-style-band">
             <h2>
@@ -348,7 +349,7 @@
             <div class="catalog-visual">
               <div class="entry-image">
                 <div class="entry-image-media">
-                  <img src="images/1982-83-NC promo-fb.jpg" alt="Michael Jordan’s 1982–83 North Carolina jersey — magazine cover match" />
+                  <img src="images/1982-83-NC promo-fb.jpg" alt="Michael Jordan’s 1982–83 North Carolina jersey — magazine cover match"  decoding="async" loading="lazy" width="4000" height="3200">
                 </div>
                 <p class="entry-caption">
                   1982–83 North Carolina jersey — publication cover match.
@@ -550,5 +551,6 @@
         revealItems.forEach((item) => item.classList.add("is-visible"));
       }
     </script>
-  </body>
+  <script src="registry-state.js?v=4"></script>
+</body>
 </html>
