@@ -1,6 +1,50 @@
 /* Artifact-only pages load this shared file without model/filter enhancements. */
 (() => {
   if (document.currentScript?.hasAttribute('data-research-only')) return;
+/* Sort by prices actually displayed in existing sale records, without editing them. */
+(() => {
+  const start = () => {
+    if (!document.body.classList.contains('archive-model-page')) return;
+    document.querySelectorAll('.artifact-record').forEach(record => {
+      const card = record.querySelector('.aj1-sale-card');
+      const prices = card ? Array.from(card.querySelectorAll('dt'))
+        .filter(label => /sale price/i.test(label.textContent))
+        .flatMap(label => {
+          const value = label.nextElementSibling?.textContent || '';
+          if (/unsold|not sold|estimate/i.test(value)) return [];
+          return Array.from(value.matchAll(/(?:\$)?(\d[\d,]*(?:\.\d+)?)/g), match => Number(match[1].replace(/,/g, '')));
+        }) : [];
+      record.dataset.sale = String(Math.max(0, ...prices));
+    });
+  };
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start, { once: true });
+  else start();
+})();
+/* Reuse the registry control text treatment for a date-search empty state. */
+(() => {
+  const start = () => {
+    const search = document.querySelector('main #dateInput');
+    const records = Array.from(document.querySelectorAll('main .registry-item'));
+    if (!search || !records.length) return;
+    const status = document.createElement('p');
+    status.className = 'registry-control-label';
+    status.setAttribute('role', 'status');
+    status.setAttribute('aria-live', 'polite');
+    status.hidden = true;
+    const controls = search.closest('.registry-controls');
+    (controls?.querySelector('.page-shell') || search.parentElement).append(status);
+    const update = () => {
+      const empty = search.value.trim() && !records.some(record => !record.hidden && getComputedStyle(record).display !== 'none');
+      status.hidden = !empty;
+      status.style.display = empty ? '' : 'none';
+      status.textContent = empty ? 'No matching records.' : '';
+    };
+    search.addEventListener('input', () => queueMicrotask(update));
+    update();
+  };
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start, { once: true });
+  else start();
+})();
 /* Portrait information hierarchy. Move existing nodes rather than duplicate research. */
 /* Search and sorting for model pages migrated to the approved component structure.
    Air Jordan I keeps its existing dedicated handlers. */
@@ -13,19 +57,34 @@
     const group = document.getElementById('model-records');
     if (!search || !sort || !group) return;
     const records = Array.from(group.querySelectorAll(':scope > .artifact-record'));
+    const result = document.createElement('p');
+    result.className = 'aj1-search__hint';
+    result.setAttribute('role', 'status');
+    result.setAttribute('aria-live', 'polite');
+    result.hidden = true;
+    group.before(result);
     const update = () => {
       const terms = search.value.toLocaleLowerCase().trim().split(/\s+/).filter(Boolean);
-      records.forEach(record => { record.hidden = !terms.every(term => record.textContent.toLocaleLowerCase().includes(term)); });
+      const reference = search.value.trim().match(/^(?:pair|reference)\s+([a-z]{1,2})$/i);
+      records.forEach(record => {
+        const matches = reference
+          ? record.id.toLowerCase() === 'pair-' + reference[1].toLowerCase()
+          : terms.every(term => record.textContent.toLocaleLowerCase().includes(term));
+        record.hidden = !matches;
+      });
       const ordered = records.slice().sort((a, b) => {
         if (sort.value === 'date') return (a.dataset.date || '9999').localeCompare(b.dataset.date || '9999');
         if (sort.value === 'sale') return Number(b.dataset.sale || 0) - Number(a.dataset.sale || 0);
         if (sort.value === 'photo-matched') {
-          const matched = record => /photo.?match/i.test(record.dataset.verification || '');
+          const matched = record => /photo.?match/i.test(record.querySelector('.aj1-verification-card .verification-badge')?.textContent || '');
           return Number(matched(b)) - Number(matched(a));
         }
         return (a.dataset.reference || '').localeCompare(b.dataset.reference || '', undefined, { numeric: true });
       });
       ordered.forEach(record => group.append(record));
+      const visible = records.filter(record => !record.hidden).length;
+      result.hidden = !terms.length;
+      result.textContent = visible ? `${visible} of ${records.length} documented examples` : 'No matching records.';
       if (clear) clear.disabled = !search.value;
     };
     search.addEventListener('input', update);

@@ -137,7 +137,8 @@ button {
   transition: transform 250ms ease;
 }
 
-.site-nav a:hover::after {
+.site-nav a:hover::after,
+.site-nav a[aria-current]::after {
   transform: scaleX(1);
 }
 

@@ -9,7 +9,7 @@
       content="Explore Michael Jordan’s Air Jordan I registry for 1984–85 and 1985–86, including prototypes, documented pairs, production codes and photo-match details."
     />
 
-    <link rel="stylesheet" href="styles-test.css?v=1&visual=3" />
+    <link rel="stylesheet" href="styles-test.css?v=final-qc-20261231" />
     <link rel="stylesheet" href="sneaker-models.css?v=aj1-summary-correction-20261231" />
 
     <link
@@ -199,7 +199,7 @@
       href="https://themichaeljordanarchive.com/sneakers-aj1.html"
     />
   <link rel="stylesheet" href="footer-social.css" />
-<link rel="stylesheet" href="archive-header.css" />
+<link rel="stylesheet" href="archive-header.css?v=final-qc-20261231" />
 <link rel="stylesheet" href="index-return.css" />
 <link rel="stylesheet" href="season-navigation.css" />
   <link rel="stylesheet" href="archive-disclosures.css?v=known-record-research-20261231" />
@@ -226,7 +226,7 @@
 
       <nav class="site-nav" id="modelSiteNav" aria-label="Main navigation">
         <a href="jerseys.html" >Jersey Index</a>
-        <a href="sneakers.html" aria-current="location">Sneaker Index</a>
+        <a href="sneakers.html" aria-current="true">Sneaker Index</a>
         <a href="documented-work.html">Client Portfolio</a>
         <a href="notes.html">Journal</a>
         <a href="services.html">Services</a>
@@ -266,7 +266,7 @@
                       <dd>17</dd>
                     </div>
                     <div>
-                      <dt>Privately Held Examples</dt>
+                      <dt>No Public Sale Documented</dt>
                       <dd>6</dd>
                     </div>
                   </dl>
@@ -289,40 +289,21 @@
                     <tr>
                       <th>Method</th>
                       <th>Count</th>
-                      <th>Public</th>
-                      <th>Private</th>
+                      <th>Public Sale</th>
+                      <th>No Public Sale</th>
                       <th>Status</th>
                     </tr>
                   </thead>
                   <tbody>
-                    <tr>
-                      <td>Conclusive Photo Match</td>
-                      <td>11</td>
-                      <td>8</td>
-                      <td>3</td>
-                      <td>⏳</td>
-                    </tr>
-                    <tr>
-                      <td>Apparent Photo Match</td>
-                      <td>2</td>
-                      <td>2</td>
-                      <td>0</td>
-                      <td>⏳</td>
-                    </tr>
-                    <tr>
-                      <td>Coding Verified</td>
-                      <td>10</td>
-                      <td>7</td>
-                      <td>3</td>
-                      <td>⏳</td>
-                    </tr>
+                    <tr><td>Conclusive Photo Match</td><td>11</td><td>8</td><td>3</td><td>⏳</td></tr>
+                    <tr><td>Coding Verified</td><td>10</td><td>7</td><td>3</td><td>⏳</td></tr>
+                    <tr><td>Apparent Photo Match</td><td>2</td><td>2</td><td>0</td><td>⏳</td></tr>
                   </tbody>
                 </table>
               </div>
 
               <p class="verification-note">
-                Unlike jerseys, footwear is documented by model, use, and method
-                of verification rather than population accounting.
+                Verification follows the existing artifact classifications. Public Sale counts examples with a documented completed public sale; No Public Sale includes private holdings and unsold listings. These columns do not establish current ownership.
               </p>
             </aside>
             <details class="archive-disclosure mja-disclosure aj1-disclosure "><summary class="mja-disclosure-summary">Model History<span class="mja-disclosure-indicator" aria-hidden="true"></span></summary><div class="archive-disclosure__body">
@@ -4554,13 +4535,16 @@
         });
         function filterRecords() {
           const terms = normalize(input.value).split(/\s+/).filter(Boolean);
+          const reference = input.value.trim().match(/^(?:pair|reference)\s+([a-z]{1,2})$/i);
           let visible = 0;
           index.forEach(({ record, text }) => {
             const matchesSeason =
               selectedSeason === "all" ||
               record.dataset.season === selectedSeason;
             const matches =
-              matchesSeason && terms.every((term) => text.includes(term));
+              matchesSeason && (reference
+                ? record.dataset.reference.toLowerCase() === reference[1].toLowerCase()
+                : terms.every((term) => text.includes(term)));
             record.hidden = !matches;
             if (matches) visible += 1;
           });
@@ -4587,6 +4571,6 @@
         filterRecords();
       })();
     </script>
-  <script src="registry-state.js?v=known-record-research-20261231"></script>
+  <script src="registry-state.js?v=final-qc-20261231b"></script>
 </body>
 </html>

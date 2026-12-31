@@ -72,7 +72,8 @@
   transition: transform 250ms ease;
 }
 
-.archive-page-header .site-nav a:hover::after {
+.archive-page-header .site-nav a:hover::after,
+.archive-page-header .site-nav a[aria-current]::after {
   transform: scaleX(1);
 }
 
