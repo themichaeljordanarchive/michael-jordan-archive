@@ -1641,9 +1641,6 @@ section.artifact-record[data-reference="F"]
 
 /* Retain each migrated model hero photograph at its native proportions. */
 .sneaker-record-design .hero-figure img { aspect-ratio: auto; }
-.sneaker-record-design .aj1-model-overview details.mja-disclosure {
-  --mja-disclosure-inset: 0px;
-}
 /* Control foundations that the approved AJ I page previously defined inline.
    Scope these to migrated pages; the approved page retains its own declarations. */
 .sneaker-record-design .archive-controls { display: grid; gap: 14px; }

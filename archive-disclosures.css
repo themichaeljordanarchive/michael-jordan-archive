@@ -84,3 +84,8 @@ html details.auth-toggle.mja-disclosure {
     --mja-disclosure-inset: 20px;
   }
 }
+
+/* Sneaker model summaries already provide their own container padding. */
+html .archive-model-page .aj1-model-overview details.mja-disclosure {
+  --mja-disclosure-inset: 0px;
+}
