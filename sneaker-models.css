@@ -1361,11 +1361,11 @@ section.artifact-record[data-reference="F"]
 
 /* =========================================================
    AIR JORDAN I — scoped editorial hierarchy and compact records.
-   Other models retain their existing layout and components.
+   Shared by model pages with the corresponding approved component markup.
 ========================================================= */
-.aj1-redesign .model-heading__title::after,
-.aj1-redesign #aj1-examples-title::after,
-.aj1-redesign .artifact-record__title::after {
+:is(.aj1-redesign, .sneaker-record-design) .model-heading__title::after,
+:is(.aj1-redesign, .sneaker-record-design) #aj1-examples-title::after,
+:is(.aj1-redesign, .sneaker-record-design) .artifact-record__title::after {
   content: "";
   display: block;
   width: clamp(48px, 6vw, 80px);
@@ -1373,23 +1373,23 @@ section.artifact-record[data-reference="F"]
   margin-top: 16px;
   background: #8f1116;
 }
-.aj1-redesign .model-hero-card {
+:is(.aj1-redesign, .sneaker-record-design) .model-hero-card {
   align-items: start;
   overflow: visible;
 }
 /* Keep the existing desktop image-column width and the original 5:4 photograph. */
-.aj1-redesign .model-hero-card__media {
+:is(.aj1-redesign, .sneaker-record-design) .model-hero-card__media {
   overflow: hidden;
   border-radius: 0;
 }
-.aj1-redesign .hero-figure { height: auto; }
-.aj1-redesign .hero-figure img {
+:is(.aj1-redesign, .sneaker-record-design) .hero-figure { height: auto; }
+:is(.aj1-redesign, .sneaker-record-design) .hero-figure img {
   height: auto;
   min-height: 0;
   aspect-ratio: 5 / 4;
   object-fit: contain;
 }
-.aj1-redesign .model-hero-card__body.aj1-model-overview {
+:is(.aj1-redesign, .sneaker-record-design) .model-hero-card__body.aj1-model-overview {
   display: grid;
   align-items: start;
   gap: 12px;
@@ -1397,15 +1397,15 @@ section.artifact-record[data-reference="F"]
   padding: 18px;
   background: none;
 }
-.aj1-redesign .aj1-model-overview .reveal,
-.aj1-redesign .aj1-model-overview .reveal-soft {
+:is(.aj1-redesign, .sneaker-record-design) .aj1-model-overview .reveal,
+:is(.aj1-redesign, .sneaker-record-design) .aj1-model-overview .reveal-soft {
   opacity: 1;
   transform: none;
 }
-.aj1-redesign .aj1-model-overview .summary-card,
-.aj1-redesign .aj1-model-overview .verification-card,
-.aj1-redesign .aj1-sale-card,
-.aj1-redesign .aj1-verification-card {
+:is(.aj1-redesign, .sneaker-record-design) .aj1-model-overview .summary-card,
+:is(.aj1-redesign, .sneaker-record-design) .aj1-model-overview .verification-card,
+:is(.aj1-redesign, .sneaker-record-design) .aj1-sale-card,
+:is(.aj1-redesign, .sneaker-record-design) .aj1-verification-card {
   min-width: 0;
   margin: 0;
   padding: 16px 18px;
@@ -1414,7 +1414,7 @@ section.artifact-record[data-reference="F"]
   box-shadow: none;
   background: rgba(255, 255, 255, .8);
 }
-.aj1-redesign .aj1-card-heading {
+:is(.aj1-redesign, .sneaker-record-design) .aj1-card-heading {
   display: flex;
   justify-content: space-between;
   align-items: baseline;
@@ -1423,16 +1423,16 @@ section.artifact-record[data-reference="F"]
   font: 500 22px/1.25 Georgia, "Times New Roman", serif;
   letter-spacing: -.015em;
 }
-.aj1-redesign .aj1-card-heading strong {
+:is(.aj1-redesign, .sneaker-record-design) .aj1-card-heading strong {
   margin-left: auto;
   font-size: 27px;
   font-weight: 500;
   text-align: right;
 }
-.aj1-redesign .aj1-model-summary .aj1-card-heading {
+:is(.aj1-redesign, .sneaker-record-design) .aj1-model-summary .aj1-card-heading {
   font-size: 19px;
 }
-.aj1-redesign .aj1-summary-split {
+:is(.aj1-redesign, .sneaker-record-design) .aj1-summary-split {
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 14px;
@@ -1440,9 +1440,9 @@ section.artifact-record[data-reference="F"]
   padding-top: 12px;
   border-top: 1px solid var(--line);
 }
-.aj1-redesign .aj1-summary-split dt { font: 11px/1.5 Arial, sans-serif; color: var(--muted); }
-.aj1-redesign .aj1-summary-split dd { margin: 5px 0 0; font-size: 28px; line-height: 1.2; }
-.aj1-redesign .aj1-summary-footer {
+:is(.aj1-redesign, .sneaker-record-design) .aj1-summary-split dt { font: 11px/1.5 Arial, sans-serif; color: var(--muted); }
+:is(.aj1-redesign, .sneaker-record-design) .aj1-summary-split dd { margin: 5px 0 0; font-size: 28px; line-height: 1.2; }
+:is(.aj1-redesign, .sneaker-record-design) .aj1-summary-footer {
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -1452,8 +1452,8 @@ section.artifact-record[data-reference="F"]
   padding-top: 10px;
   border-top: 1px solid var(--line);
 }
-.aj1-redesign .aj1-summary-footer .status-badge { padding: 0; border: 0; background: none; font-size: 10px; }
-.aj1-redesign .aj1-summary-footer .summary-update {
+:is(.aj1-redesign, .sneaker-record-design) .aj1-summary-footer .status-badge { padding: 0; border: 0; background: none; font-size: 10px; }
+:is(.aj1-redesign, .sneaker-record-design) .aj1-summary-footer .summary-update {
   display: flex;
   flex-wrap: wrap;
   gap: 3px 7px;
@@ -1462,16 +1462,16 @@ section.artifact-record[data-reference="F"]
   border: 0;
   font-size: 10px;
 }
-.aj1-redesign .aj1-model-overview .verification-card h3 { margin: 0 0 10px; font-size: 20px; }
-.aj1-redesign .aj1-model-overview .verification-table-wrap { overflow: visible; margin: 0; }
-.aj1-redesign .aj1-model-overview .verification-table { min-width: 0; width: 100%; table-layout: fixed; font-size: 12px; }
-.aj1-redesign .aj1-model-overview .verification-table th,
-.aj1-redesign .aj1-model-overview .verification-table td { padding: 6px 4px; overflow-wrap: anywhere; }
-.aj1-redesign .aj1-model-overview .verification-table th:first-child { width: 36%; }
-.aj1-redesign .aj1-model-overview .verification-table th { font-size: 9px; letter-spacing: .03em; }
-.aj1-redesign .aj1-model-overview .verification-note { margin: 9px 0 0; font-size: 12px; line-height: 1.5; }
+:is(.aj1-redesign, .sneaker-record-design) .aj1-model-overview .verification-card h3 { margin: 0 0 10px; font-size: 20px; }
+:is(.aj1-redesign, .sneaker-record-design) .aj1-model-overview .verification-table-wrap { overflow: visible; margin: 0; }
+:is(.aj1-redesign, .sneaker-record-design) .aj1-model-overview .verification-table { min-width: 0; width: 100%; table-layout: fixed; font-size: 12px; }
+:is(.aj1-redesign, .sneaker-record-design) .aj1-model-overview .verification-table th,
+:is(.aj1-redesign, .sneaker-record-design) .aj1-model-overview .verification-table td { padding: 6px 4px; overflow-wrap: anywhere; }
+:is(.aj1-redesign, .sneaker-record-design) .aj1-model-overview .verification-table th:first-child { width: 36%; }
+:is(.aj1-redesign, .sneaker-record-design) .aj1-model-overview .verification-table th { font-size: 9px; letter-spacing: .03em; }
+:is(.aj1-redesign, .sneaker-record-design) .aj1-model-overview .verification-note { margin: 9px 0 0; font-size: 12px; line-height: 1.5; }
 /* Shared red disclosure indicators remain in archive-disclosures.css. */
-.aj1-redesign .aj1-disclosure {
+:is(.aj1-redesign, .sneaker-record-design) .aj1-disclosure {
   --mja-disclosure-inset: 0px;
   margin: 0;
   border: 0;
@@ -1480,7 +1480,7 @@ section.artifact-record[data-reference="F"]
   background: none;
   box-shadow: none;
 }
-.aj1-redesign .aj1-disclosure > summary {
+:is(.aj1-redesign, .sneaker-record-design) .aj1-disclosure > summary {
   padding-block: 12px;
   padding-left: 0;
   font: 12px/1.6 Arial, sans-serif;
@@ -1488,17 +1488,17 @@ section.artifact-record[data-reference="F"]
   letter-spacing: .03em;
   text-transform: none;
 }
-.aj1-redesign .aj1-disclosure .archive-disclosure__body {
+:is(.aj1-redesign, .sneaker-record-design) .aj1-disclosure .archive-disclosure__body {
   padding: 0 0 12px;
   font-size: 14px;
   line-height: 1.65;
 }
-.aj1-redesign .aj1-model-overview .aj1-disclosure .archive-disclosure__body p { margin: 0 0 12px; }
-.aj1-redesign .aj1-registry-introduction { margin: 32px 0; }
-.aj1-redesign .aj1-examples-heading { display: flex; align-items: baseline; flex-wrap: wrap; gap: 10px 20px; }
-.aj1-redesign .aj1-examples-heading .aj1-result-count { margin: 0; padding: 0; font: 11px/1.6 Arial, sans-serif; color: var(--muted); }
-.aj1-redesign .aj1-registry-introduction .method-nav__strip { display: flex; flex-wrap: wrap; gap: 8px; margin: 18px 0 0; padding: 0; border: 0; }
-.archive-model-page.aj1-redesign .method-nav__strip [data-season-filter] {
+:is(.aj1-redesign, .sneaker-record-design) .aj1-model-overview .aj1-disclosure .archive-disclosure__body p { margin: 0 0 12px; }
+:is(.aj1-redesign, .sneaker-record-design) .aj1-registry-introduction { margin: 32px 0; }
+:is(.aj1-redesign, .sneaker-record-design) .aj1-examples-heading { display: flex; align-items: baseline; flex-wrap: wrap; gap: 10px 20px; }
+:is(.aj1-redesign, .sneaker-record-design) .aj1-examples-heading .aj1-result-count { margin: 0; padding: 0; font: 11px/1.6 Arial, sans-serif; color: var(--muted); }
+:is(.aj1-redesign, .sneaker-record-design) .aj1-registry-introduction .method-nav__strip { display: flex; flex-wrap: wrap; gap: 8px; margin: 18px 0 0; padding: 0; border: 0; }
+.archive-model-page:is(.aj1-redesign, .sneaker-record-design) .method-nav__strip [data-season-filter] {
   display: inline-flex;
   align-items: center;
   min-height: 36px;
@@ -1511,87 +1511,87 @@ section.artifact-record[data-reference="F"]
   color: var(--accent);
   background: transparent;
 }
-.archive-model-page.aj1-redesign .method-nav__strip [aria-pressed="true"] {
+.archive-model-page:is(.aj1-redesign, .sneaker-record-design) .method-nav__strip [aria-pressed="true"] {
   color: #fff;
   border-color: #8f1116;
   background: #8f1116;
 }
-.archive-model-page.aj1-redesign .method-nav__strip [data-season-filter]::after { content: none; }
-.archive-model-page.aj1-redesign .archive-controls { margin: 0; padding: 16px 0 0; align-items: start; }
-.aj1-redesign .aj1-search,
-.aj1-redesign .aj1-sort { background: none; border-radius: 0; }
-.archive-model-page.aj1-redesign .archive-controls label { margin-bottom: 6px; font: 11px/1.5 Arial, sans-serif; color: var(--muted); }
-.aj1-redesign .aj1-search__hint { margin: 7px 0 0; font-size: 11px; }
-.aj1-redesign .artifact-record { margin-bottom: 40px; }
-.aj1-redesign .artifact-record__header { margin-bottom: 20px; }
-.aj1-redesign .artifact-record__title { margin-bottom: 0; }
-.aj1-redesign .aj1-usage { margin: 12px 0 0; color: var(--muted); font-size: 16px; }
-.aj1-redesign .artifact-card { background: none; border: 0; border-radius: 0; box-shadow: none; overflow: visible; transform: none; }
-.aj1-redesign .artifact-card__grid { grid-template-columns: minmax(0, 1.2fr) minmax(340px, .8fr); gap: 24px; align-items: start; }
-.aj1-redesign .artifact-card__media { min-width: 0; display: block; padding: 0; border: 0; background: none; }
-.aj1-redesign .artifact-card__content { display: grid; gap: 18px; min-width: 0; padding: 0; }
-.aj1-redesign .artifact-caption { margin: 10px 0 0; font: 12px/1.6 Arial, sans-serif; color: var(--muted); }
-.aj1-redesign .record-meta-strip { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; margin: 0; padding: 0; border: 0; }
-.aj1-redesign .record-meta-strip > div { min-width: 0; margin: 0; }
-.aj1-redesign .record-meta-strip > div:nth-child(n+4) { grid-column: 1 / -1; }
-.aj1-redesign .record-meta-strip .meta-label { font-size: 11px; letter-spacing: .06em; }
-.aj1-redesign .record-meta-strip .meta-value { overflow-wrap: anywhere; font-size: 14px; }
-.aj1-redesign .aj1-verification-card dl,
-.aj1-redesign .aj1-sale-card dl { margin: 10px 0 0; }
-.aj1-redesign .aj1-field { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr); gap: 14px; padding: 7px 0; border-top: 1px solid var(--line); font-size: 13px; line-height: 1.5; }
-.aj1-redesign .aj1-field dt { color: var(--muted); }
-.aj1-redesign .aj1-field dd { margin: 0; text-align: right; overflow-wrap: anywhere; }
-.aj1-redesign .aj1-verification-note { margin: 10px 0 0; font-size: 12px; line-height: 1.55; color: var(--muted); }
-.aj1-redesign .aj1-card-links { display: flex; flex-wrap: wrap; gap: 8px 14px; margin-top: 10px; }
-.aj1-redesign .aj1-card-links a { font: 11px/1.6 Arial, sans-serif; text-transform: uppercase; color: var(--accent); text-decoration: underline; text-underline-offset: 3px; overflow-wrap: anywhere; }
-.aj1-redesign .aj1-sale-transaction + .aj1-sale-transaction { margin-top: 12px; padding-top: 12px; border-top: 1px solid var(--line); }
-.aj1-redesign .aj1-sale-transaction h4 { margin: 0; font-size: 16px; font-weight: 500; }
-.aj1-redesign .aj1-research { padding-block: 16px; border-block: 1px solid var(--line); }
-.aj1-redesign .aj1-research h3 { margin: 0 0 12px; font-size: 23px; line-height: 1.2; font-weight: 500; }
-.aj1-redesign .aj1-research > p { margin: 0 0 12px; font-size: 15px; line-height: 1.65; color: var(--muted); }
-.aj1-redesign .aj1-research > .aj1-disclosure { border: 0; }
-.aj1-redesign .aj1-research .provenance-list { padding-left: 18px; margin: 0; color: var(--muted); }
-.aj1-redesign .artifact-card__content > .record-block { margin: 0; padding: 0; }
-.aj1-redesign .artifact-card__content > .record-block h3 { font-size: 18px; }
-.aj1-redesign .artifact-card__content > .archive-related { margin: 0; padding: 0; border: 0; }
-.aj1-redesign .artifact-card__content > .archive-related h2 { font-size: 21px; }
+.archive-model-page:is(.aj1-redesign, .sneaker-record-design) .method-nav__strip [data-season-filter]::after { content: none; }
+.archive-model-page:is(.aj1-redesign, .sneaker-record-design) .archive-controls { margin: 0; padding: 16px 0 0; align-items: start; }
+:is(.aj1-redesign, .sneaker-record-design) .aj1-search,
+:is(.aj1-redesign, .sneaker-record-design) .aj1-sort { background: none; border-radius: 0; }
+.archive-model-page:is(.aj1-redesign, .sneaker-record-design) .archive-controls label { margin-bottom: 6px; font: 11px/1.5 Arial, sans-serif; color: var(--muted); }
+:is(.aj1-redesign, .sneaker-record-design) .aj1-search__hint { margin: 7px 0 0; font-size: 11px; }
+:is(.aj1-redesign, .sneaker-record-design) .artifact-record { margin-bottom: 40px; }
+:is(.aj1-redesign, .sneaker-record-design) .artifact-record__header { margin-bottom: 20px; }
+:is(.aj1-redesign, .sneaker-record-design) .artifact-record__title { margin-bottom: 0; }
+:is(.aj1-redesign, .sneaker-record-design) .aj1-usage { margin: 12px 0 0; color: var(--muted); font-size: 16px; }
+:is(.aj1-redesign, .sneaker-record-design) .artifact-card { background: none; border: 0; border-radius: 0; box-shadow: none; overflow: visible; transform: none; }
+:is(.aj1-redesign, .sneaker-record-design) .artifact-card__grid { grid-template-columns: minmax(0, 1.2fr) minmax(340px, .8fr); gap: 24px; align-items: start; }
+:is(.aj1-redesign, .sneaker-record-design) .artifact-card__media { min-width: 0; display: block; padding: 0; border: 0; background: none; }
+:is(.aj1-redesign, .sneaker-record-design) .artifact-card__content { display: grid; gap: 18px; min-width: 0; padding: 0; }
+:is(.aj1-redesign, .sneaker-record-design) .artifact-caption { margin: 10px 0 0; font: 12px/1.6 Arial, sans-serif; color: var(--muted); }
+:is(.aj1-redesign, .sneaker-record-design) .record-meta-strip { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; margin: 0; padding: 0; border: 0; }
+:is(.aj1-redesign, .sneaker-record-design) .record-meta-strip > div { min-width: 0; margin: 0; }
+:is(.aj1-redesign, .sneaker-record-design) .record-meta-strip > div:nth-child(n+4) { grid-column: 1 / -1; }
+:is(.aj1-redesign, .sneaker-record-design) .record-meta-strip .meta-label { font-size: 11px; letter-spacing: .06em; }
+:is(.aj1-redesign, .sneaker-record-design) .record-meta-strip .meta-value { overflow-wrap: anywhere; font-size: 14px; }
+:is(.aj1-redesign, .sneaker-record-design) .aj1-verification-card dl,
+:is(.aj1-redesign, .sneaker-record-design) .aj1-sale-card dl { margin: 10px 0 0; }
+:is(.aj1-redesign, .sneaker-record-design) .aj1-field { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr); gap: 14px; padding: 7px 0; border-top: 1px solid var(--line); font-size: 13px; line-height: 1.5; }
+:is(.aj1-redesign, .sneaker-record-design) .aj1-field dt { color: var(--muted); }
+:is(.aj1-redesign, .sneaker-record-design) .aj1-field dd { margin: 0; text-align: right; overflow-wrap: anywhere; }
+:is(.aj1-redesign, .sneaker-record-design) .aj1-verification-note { margin: 10px 0 0; font-size: 12px; line-height: 1.55; color: var(--muted); }
+:is(.aj1-redesign, .sneaker-record-design) .aj1-card-links { display: flex; flex-wrap: wrap; gap: 8px 14px; margin-top: 10px; }
+:is(.aj1-redesign, .sneaker-record-design) .aj1-card-links a { font: 11px/1.6 Arial, sans-serif; text-transform: uppercase; color: var(--accent); text-decoration: underline; text-underline-offset: 3px; overflow-wrap: anywhere; }
+:is(.aj1-redesign, .sneaker-record-design) .aj1-sale-transaction + .aj1-sale-transaction { margin-top: 12px; padding-top: 12px; border-top: 1px solid var(--line); }
+:is(.aj1-redesign, .sneaker-record-design) .aj1-sale-transaction h4 { margin: 0; font-size: 16px; font-weight: 500; }
+:is(.aj1-redesign, .sneaker-record-design) .aj1-research { padding-block: 16px; border-block: 1px solid var(--line); }
+:is(.aj1-redesign, .sneaker-record-design) .aj1-research h3 { margin: 0 0 12px; font-size: 23px; line-height: 1.2; font-weight: 500; }
+:is(.aj1-redesign, .sneaker-record-design) .aj1-research > p { margin: 0 0 12px; font-size: 15px; line-height: 1.65; color: var(--muted); }
+:is(.aj1-redesign, .sneaker-record-design) .aj1-research > .aj1-disclosure { border: 0; }
+:is(.aj1-redesign, .sneaker-record-design) .aj1-research .provenance-list { padding-left: 18px; margin: 0; color: var(--muted); }
+:is(.aj1-redesign, .sneaker-record-design) .artifact-card__content > .record-block { margin: 0; padding: 0; }
+:is(.aj1-redesign, .sneaker-record-design) .artifact-card__content > .record-block h3 { font-size: 18px; }
+:is(.aj1-redesign, .sneaker-record-design) .artifact-card__content > .archive-related { margin: 0; padding: 0; border: 0; }
+:is(.aj1-redesign, .sneaker-record-design) .artifact-card__content > .archive-related h2 { font-size: 21px; }
 /* Original full-width ownership cards close each artifact; no button/status overrides. */
-.aj1-redesign .artifact-card > .ownership-status-card { margin-top: 24px; }
+:is(.aj1-redesign, .sneaker-record-design) .artifact-card > .ownership-status-card { margin-top: 24px; }
 @media (max-width: 1100px) {
-  .aj1-redesign .model-hero-card__media { border-radius: 0; }
-  .aj1-redesign .artifact-card__grid { grid-template-columns: minmax(0, 1fr); gap: 20px; }
+  :is(.aj1-redesign, .sneaker-record-design) .model-hero-card__media { border-radius: 0; }
+  :is(.aj1-redesign, .sneaker-record-design) .artifact-card__grid { grid-template-columns: minmax(0, 1fr); gap: 20px; }
 }
 @media (max-width: 700px) {
-  .aj1-redesign .model-hero-card__body.aj1-model-overview { padding: 14px; gap: 12px; }
-  .aj1-redesign .aj1-model-overview .summary-card,
-  .aj1-redesign .aj1-model-overview .verification-card,
-  .aj1-redesign .aj1-sale-card,
-  .aj1-redesign .aj1-verification-card { padding: 15px; }
-  .aj1-redesign .aj1-registry-introduction { margin-block: 26px; }
-  .archive-model-page.aj1-redesign .archive-controls { grid-template-columns: minmax(0, 1fr); gap: 12px; }
-  .aj1-redesign .record-meta-strip { gap: 12px; }
-  .aj1-redesign .artifact-record { margin-bottom: 32px; }
-  .aj1-redesign .aj1-card-heading { font-size: 21px; flex-wrap: wrap; }
-  .aj1-redesign .aj1-model-summary .aj1-card-heading { flex-wrap: nowrap; }
-  .aj1-redesign .artifact-card > .ownership-status-card { margin-top: 20px; }
+  :is(.aj1-redesign, .sneaker-record-design) .model-hero-card__body.aj1-model-overview { padding: 14px; gap: 12px; }
+  :is(.aj1-redesign, .sneaker-record-design) .aj1-model-overview .summary-card,
+  :is(.aj1-redesign, .sneaker-record-design) .aj1-model-overview .verification-card,
+  :is(.aj1-redesign, .sneaker-record-design) .aj1-sale-card,
+  :is(.aj1-redesign, .sneaker-record-design) .aj1-verification-card { padding: 15px; }
+  :is(.aj1-redesign, .sneaker-record-design) .aj1-registry-introduction { margin-block: 26px; }
+  .archive-model-page:is(.aj1-redesign, .sneaker-record-design) .archive-controls { grid-template-columns: minmax(0, 1fr); gap: 12px; }
+  :is(.aj1-redesign, .sneaker-record-design) .record-meta-strip { gap: 12px; }
+  :is(.aj1-redesign, .sneaker-record-design) .artifact-record { margin-bottom: 32px; }
+  :is(.aj1-redesign, .sneaker-record-design) .aj1-card-heading { font-size: 21px; flex-wrap: wrap; }
+  :is(.aj1-redesign, .sneaker-record-design) .aj1-model-summary .aj1-card-heading { flex-wrap: nowrap; }
+  :is(.aj1-redesign, .sneaker-record-design) .artifact-card > .ownership-status-card { margin-top: 20px; }
 }
 
 
 /* Air Jordan I final refinements: compact registry controls and identification. */
-.aj1-redesign .aj1-registry-introduction {
+:is(.aj1-redesign, .sneaker-record-design) .aj1-registry-introduction {
   margin: 24px 0;
   padding-top: 20px;
   border-top: 1px solid var(--line);
 }
-.aj1-redesign .aj1-registry-introduction .method-nav__strip { margin-top: 0; }
-.aj1-redesign .aj1-result-count[hidden] { display: none; }
-.aj1-redesign .aj1-result-count { margin: 0 0 12px; }
-.archive-model-page.aj1-redesign .archive-controls {
+:is(.aj1-redesign, .sneaker-record-design) .aj1-registry-introduction .method-nav__strip { margin-top: 0; }
+:is(.aj1-redesign, .sneaker-record-design) .aj1-result-count[hidden] { display: none; }
+:is(.aj1-redesign, .sneaker-record-design) .aj1-result-count { margin: 0 0 12px; }
+.archive-model-page:is(.aj1-redesign, .sneaker-record-design) .archive-controls {
   grid-template-columns: minmax(0, 1fr) minmax(290px, .8fr);
   align-items: end;
 }
-.archive-model-page.aj1-redesign .aj1-search input,
-.archive-model-page.aj1-redesign .aj1-sort select {
+.archive-model-page:is(.aj1-redesign, .sneaker-record-design) .aj1-search input,
+.archive-model-page:is(.aj1-redesign, .sneaker-record-design) .aj1-sort select {
   height: 48px;
   padding: 12px 14px;
   border: 1px solid rgba(17, 17, 17, .12);
@@ -1601,8 +1601,8 @@ section.artifact-record[data-reference="F"]
   letter-spacing: normal;
   text-transform: none;
 }
-.archive-model-page.aj1-redesign .aj1-sort select { padding-right: 30px; }
-.aj1-redesign .record-meta-strip {
+.archive-model-page:is(.aj1-redesign, .sneaker-record-design) .aj1-sort select { padding-right: 30px; }
+:is(.aj1-redesign, .sneaker-record-design) .record-meta-strip {
   display: flex;
   flex-wrap: wrap;
   gap: 0;
@@ -1610,31 +1610,34 @@ section.artifact-record[data-reference="F"]
   background: #eae6df;
   border-radius: 0;
 }
-.aj1-redesign .record-meta-strip > div {
+:is(.aj1-redesign, .sneaker-record-design) .record-meta-strip > div {
   flex: 1 1 110px;
   padding: 0 12px;
   border-left: 1px solid rgba(17, 17, 17, .14);
 }
-.aj1-redesign .record-meta-strip > div:first-child { border-left: 0; }
-.aj1-redesign .record-meta-strip > div:nth-child(n+4) {
+:is(.aj1-redesign, .sneaker-record-design) .record-meta-strip > div:first-child { border-left: 0; }
+:is(.aj1-redesign, .sneaker-record-design) .record-meta-strip > div:nth-child(n+4) {
   flex-basis: 100%;
   margin-top: 10px;
   padding-top: 10px;
   border-left: 0;
   border-top: 1px solid rgba(17, 17, 17, .14);
 }
-.aj1-redesign .record-meta-strip .meta-label { display: block; margin-bottom: 5px; color: #68615a; }
-.aj1-redesign .record-meta-strip .meta-value { display: block; font-size: 14px; line-height: 1.4; }
-.aj1-redesign .aj1-related-research { margin-top: 12px; }
-.aj1-redesign .aj1-related-research h4 { margin: 0 0 7px; font: 11px/1.5 Arial, sans-serif; color: var(--muted); }
-.aj1-redesign .aj1-related-research ul { margin: 0; padding: 0; list-style: none; }
-.aj1-redesign .aj1-related-research a,
-.aj1-redesign .aj1-research > a { color: var(--accent); font-size: 13px; line-height: 1.6; }
-.aj1-redesign .aj1-research > a { display: block; margin-top: 8px; }
-.aj1-redesign .artifact-record + .artifact-record { padding-top: 24px; border-top: 1px solid var(--line); }
-.aj1-redesign .artifact-record__divider { display: none; }
+:is(.aj1-redesign, .sneaker-record-design) .record-meta-strip .meta-label { display: block; margin-bottom: 5px; color: #68615a; }
+:is(.aj1-redesign, .sneaker-record-design) .record-meta-strip .meta-value { display: block; font-size: 14px; line-height: 1.4; }
+:is(.aj1-redesign, .sneaker-record-design) .aj1-related-research { margin-top: 12px; }
+:is(.aj1-redesign, .sneaker-record-design) .aj1-related-research h4 { margin: 0 0 7px; font: 11px/1.5 Arial, sans-serif; color: var(--muted); }
+:is(.aj1-redesign, .sneaker-record-design) .aj1-related-research ul { margin: 0; padding: 0; list-style: none; }
+:is(.aj1-redesign, .sneaker-record-design) .aj1-related-research a,
+:is(.aj1-redesign, .sneaker-record-design) .aj1-research > a { color: var(--accent); font-size: 13px; line-height: 1.6; }
+:is(.aj1-redesign, .sneaker-record-design) .aj1-research > a { display: block; margin-top: 8px; }
+:is(.aj1-redesign, .sneaker-record-design) .artifact-record + .artifact-record { padding-top: 24px; border-top: 1px solid var(--line); }
+:is(.aj1-redesign, .sneaker-record-design) .artifact-record__divider { display: none; }
 @media (max-width: 700px) {
-  .archive-model-page.aj1-redesign .archive-controls { grid-template-columns: minmax(0, 1fr); }
-  .aj1-redesign .record-meta-strip > div { flex-basis: 100%; border-left: 0; }
-  .aj1-redesign .record-meta-strip > div + div { margin-top: 9px; padding-top: 9px; border-top: 1px solid rgba(17, 17, 17, .14); }
+  .archive-model-page:is(.aj1-redesign, .sneaker-record-design) .archive-controls { grid-template-columns: minmax(0, 1fr); }
+  :is(.aj1-redesign, .sneaker-record-design) .record-meta-strip > div { flex-basis: 100%; border-left: 0; }
+  :is(.aj1-redesign, .sneaker-record-design) .record-meta-strip > div + div { margin-top: 9px; padding-top: 9px; border-top: 1px solid rgba(17, 17, 17, .14); }
 }
+
+/* Retain each migrated model hero photograph at its native proportions. */
+.sneaker-record-design .hero-figure img { aspect-ratio: auto; }
