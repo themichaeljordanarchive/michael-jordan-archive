@@ -1,5 +1,6 @@
 /* APM direct navigation: desktop tooltip, expanded label inside existing mobile menus. */
-.site-nav .apm-nav-link { position: relative; }
+.site-nav a.apm-nav-link { position: relative; padding-inline-start: 24px; }
+.site-nav .apm-nav-link::before { content: ""; position: absolute; left: 0; top: 50%; width: 1px; height: 15px; transform: translateY(-50%); background: var(--line, rgba(17, 17, 17, .12)); }
 .site-nav .apm-nav-mobile { display: none; }
 .site-nav .apm-nav-tooltip {
   position: absolute;
@@ -26,11 +27,15 @@
 .site-nav .apm-nav-link:is(:hover, :focus-visible) .apm-nav-tooltip { visibility: visible; opacity: 1; pointer-events: auto; }
 .site-nav .apm-nav-endorsement { display: block; margin-top: 4px; color: var(--muted, #66615a); font-size: 10px; line-height: 1.5; font-weight: 400; letter-spacing: .02em; text-transform: none; }
 @media (max-width: 900px) {
+  .site-nav a.apm-nav-link { padding-inline-start: 18px; }
+  .site-nav .apm-nav-link::before { top: 0; left: 18px; right: 18px; width: auto; height: 1px; transform: none; }
   .site-nav .apm-nav-short, .site-nav .apm-nav-tooltip { display: none; }
   .site-nav .apm-nav-mobile { display: block; }
 }
 /* Editorial headers already switch to their mobile menu at 1200px. */
 @media (min-width: 901px) and (max-width: 1200px) {
+  .site-nav a.apm-nav-link--wide-menu { padding-inline-start: 18px; }
+  .site-nav .apm-nav-link--wide-menu::before { top: 0; left: 18px; right: 18px; width: auto; height: 1px; transform: none; }
   .site-nav .apm-nav-link--wide-menu .apm-nav-short, .site-nav .apm-nav-link--wide-menu .apm-nav-tooltip { display: none; }
   .site-nav .apm-nav-link--wide-menu .apm-nav-mobile { display: block; }
 }
