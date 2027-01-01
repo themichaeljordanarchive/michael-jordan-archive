@@ -1,0 +1,37 @@
+/* APM landing page only. Shared MJA typography, navigation and buttons remain in styles-test.css. */
+.apm-page .apm-main { padding-top: clamp(40px, 5vw, 72px); padding-bottom: 72px; }
+.apm-page .apm-intro { display: grid; grid-template-columns: minmax(0, 67fr) minmax(0, 25fr); gap: 8%; align-items: start; }
+.apm-page .apm-intro-copy p, .apm-page .apm-methodology-copy p { color: var(--muted); font-size: 19px; line-height: 1.65; margin: 0 0 18px; }
+.apm-page .apm-logo { width: 100%; height: auto; }
+.apm-page .apm-button { background: var(--accent); color: var(--surface); border-color: var(--accent); letter-spacing: .08em; }
+.apm-page .apm-button:hover { background: var(--accent); color: var(--surface); border-color: var(--accent); }
+.apm-page .apm-subjects, .apm-page .apm-methodology { border-top: 1px solid var(--line); margin-top: 48px; padding-top: 36px; }
+.apm-page h2 { font-size: clamp(28px, 3vw, 40px); line-height: 1.12; font-weight: 500; letter-spacing: -.025em; margin: 0 0 24px; }
+.apm-page .apm-subject-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 22px; }
+.apm-page figure { margin: 0; min-width: 0; }
+.apm-page .apm-subject-photo { aspect-ratio: 4 / 5; background: #ebe8e2; overflow: hidden; }
+.apm-page .apm-subject-photo img { width: 100%; height: 100%; object-fit: cover; filter: grayscale(1); }
+html:root .apm-page main .apm-subject figcaption { padding: 16px 12px; background: var(--surface); font-family: Georgia, "Times New Roman", serif; font-size: clamp(19px, 2vw, 25px); text-align: center; line-height: 1.2; }
+.apm-page .apm-confidentiality { color: var(--muted); font-size: 14px; line-height: 1.6; margin: 20px 0 0; }
+.apm-page .apm-methodology { display: grid; grid-template-columns: minmax(0, 68fr) minmax(0, 24fr); gap: 8%; align-items: center; }
+.apm-page .apm-methodology-copy { max-width: 760px; }
+.apm-page .apm-text-link { color: var(--accent); border-bottom: 1px solid currentColor; padding-bottom: 3px; font-size: 17px; line-height: 1.6; }
+.apm-page .apm-report img { width: 100%; height: auto; }
+html:root .apm-page main .apm-report figcaption { color: var(--muted); text-align: center; font-size: 13px; line-height: 1.5; margin-top: 12px; }
+.apm-page .apm-inquiry { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 32px; align-items: center; margin-top: 48px; padding: 30px; background: #ebe8e2; scroll-margin-top: calc(var(--header-h) + 24px); }
+.apm-page .apm-inquiry h2 { margin-bottom: 12px; font-size: clamp(28px, 3vw, 36px); }
+.apm-page .apm-inquiry p { margin: 0; max-width: 760px; color: var(--muted); font-size: 17px; line-height: 1.65; }
+@media (max-width: 800px) {
+  .apm-page .apm-main { padding-top: 28px; padding-bottom: 48px; }
+  .apm-page .apm-intro { grid-template-columns: minmax(0, 1fr); gap: 24px; }
+  .apm-page .apm-logo { grid-row: 1; width: min(54%, 220px); }
+  .apm-page .service-hero__title { font-size: clamp(38px, 11vw, 54px); }
+  .apm-page .apm-intro-copy p, .apm-page .apm-methodology-copy p { font-size: 17px; line-height: 1.6; }
+  .apm-page .apm-subject-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px 14px; }
+  html:root .apm-page main .apm-subject figcaption { font-size: 19px; padding: 14px 8px; }
+  .apm-page .apm-subjects, .apm-page .apm-methodology { margin-top: 36px; padding-top: 28px; }
+  .apm-page .apm-methodology { grid-template-columns: minmax(0, 1fr); gap: 28px; }
+  .apm-page .apm-report { width: min(68%, 300px); justify-self: center; }
+  .apm-page .apm-inquiry { grid-template-columns: minmax(0, 1fr); gap: 20px; padding: 24px 20px; margin-top: 36px; }
+  .apm-page .apm-inquiry .apm-button { justify-self: start; max-width: 100%; letter-spacing: .04em; }
+}
