@@ -1,3 +1,40 @@
+/* APM direct navigation: desktop tooltip, expanded label inside existing mobile menus. */
+.site-nav .apm-nav-link { position: relative; }
+.site-nav .apm-nav-mobile { display: none; }
+.site-nav .apm-nav-tooltip {
+  position: absolute;
+  top: calc(100% + 14px);
+  right: 0;
+  width: max-content;
+  max-width: min(290px, calc(100vw - 40px));
+  padding: 12px 14px;
+  border: 1px solid var(--line, rgba(17, 17, 17, .12));
+  border-radius: 0;
+  background: var(--paper, #f8f6f2);
+  color: var(--ink, #111);
+  font: 12px/1.45 Arial, Helvetica, sans-serif;
+  letter-spacing: .02em;
+  text-transform: none;
+  text-align: left;
+  white-space: normal;
+  visibility: hidden;
+  opacity: 0;
+  pointer-events: none;
+  z-index: 1;
+}
+.site-nav .apm-nav-tooltip::before { content: ""; position: absolute; left: 0; right: 0; top: -15px; height: 15px; }
+.site-nav .apm-nav-link:is(:hover, :focus-visible) .apm-nav-tooltip { visibility: visible; opacity: 1; pointer-events: auto; }
+.site-nav .apm-nav-endorsement { display: block; margin-top: 4px; color: var(--muted, #66615a); font-size: 10px; line-height: 1.5; font-weight: 400; letter-spacing: .02em; text-transform: none; }
+@media (max-width: 900px) {
+  .site-nav .apm-nav-short, .site-nav .apm-nav-tooltip { display: none; }
+  .site-nav .apm-nav-mobile { display: block; }
+}
+/* Editorial headers already switch to their mobile menu at 1200px. */
+@media (min-width: 901px) and (max-width: 1200px) {
+  .site-nav .apm-nav-link--wide-menu .apm-nav-short, .site-nav .apm-nav-link--wide-menu .apm-nav-tooltip { display: none; }
+  .site-nav .apm-nav-link--wide-menu .apm-nav-mobile { display: block; }
+}
+
 /* Archive context and related research; isolated from artifact layouts. */
 .archive-breadcrumbs {
   display: flex;
