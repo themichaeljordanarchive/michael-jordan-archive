@@ -460,3 +460,105 @@
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start, { once: true });
   else start();
 })();
+
+/* Portrait-only stepping follows the visible registry's current DOM order. */
+(() => {
+  const start = () => {
+    const main = document.querySelector('main');
+    if (!main) return;
+    const body = document.body;
+    const selector = body.matches('.archive-model-page') ? '.artifact-record'
+      : body.matches('.season-exhibition-page') ? '.season-record-grid'
+      : body.matches('.season-page.registry-refinements') ? '.registry-grid > .registry-item' : null;
+    if (!selector || main.querySelectorAll(selector).length < 2) return;
+    const portrait = matchMedia('(max-width: 700px) and (orientation: portrait)');
+    const reduced = matchMedia('(prefers-reduced-motion: reduce)');
+    const nav = document.createElement('nav');
+    nav.className = 'artifact-step-nav';
+    nav.setAttribute('aria-label', 'Artifact navigation');
+    const buttons = ['Previous', 'Next'].map((label, index) => {
+      const button = document.createElement('button');
+      button.type = 'button';
+      button.className = 'artifact-step-button';
+      button.setAttribute('aria-label', label + ' artifact');
+      button.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="' + (index ? 'm6 9 6 6 6-6' : 'm6 15 6-6 6 6') + '"/></svg>';
+      nav.append(button);
+      return button;
+    });
+    document.body.append(nav);
+    let timer, frame, armed = false, scrollPending = false;
+    const focused = () => !!nav.querySelector(':focus-visible');
+    const hide = () => {
+      clearTimeout(timer);
+      if (focused() && portrait.matches) return;
+      nav.classList.remove('is-visible');
+      nav.inert = true;
+      nav.setAttribute('aria-hidden', 'true');
+    };
+    const show = () => {
+      nav.inert = false;
+      nav.setAttribute('aria-hidden', 'false');
+      nav.classList.add('is-visible');
+      clearTimeout(timer);
+      if (!focused()) timer = setTimeout(hide, 3000);
+    };
+    const headerBottom = () => Math.max(0, ...Array.from(document.querySelectorAll('.site-header, .archive-page-header')).map(el => Math.max(0, el.getBoundingClientRect().bottom)));
+    const top = el => {
+      let y = 0;
+      for (let node = el; node; node = node.offsetParent) y += node.offsetTop;
+      return y;
+    };
+    const state = () => {
+      const records = Array.from(main.querySelectorAll(selector)).filter(el => !el.closest('[hidden]') && el.getClientRects().length && getComputedStyle(el).visibility !== 'hidden');
+      const targets = records.map(el => el.querySelector(':scope > .artifact-record__header, :scope > .catalog-identification') || el);
+      const header = headerBottom();
+      nav.style.setProperty('--artifact-nav-header-bottom', header + 'px');
+      let index = 0;
+      targets.forEach((el, i) => { if (top(el) <= scrollY + header + 2) index = i; });
+      if (scrollY > 0 && scrollY + innerHeight >= document.documentElement.scrollHeight - 2) index = targets.length - 1;
+      const inside = records.length > 1 && top(targets[0]) < scrollY + innerHeight && records[records.length - 1].getBoundingClientRect().bottom > header;
+      return { records, targets, header, index, inside };
+    };
+    const update = () => {
+      frame = 0;
+      const s = state();
+      const active = document.activeElement;
+      const keyboardFocus = focused();
+      buttons[0].disabled = s.index <= 0;
+      buttons[1].disabled = s.index >= s.targets.length - 1;
+      if (nav.contains(active) && active.disabled && keyboardFocus) buttons.find(button => !button.disabled)?.focus({ preventScroll: true });
+      if (!portrait.matches || !s.inside) hide();
+      else if (scrollPending && armed) show();
+      scrollPending = false;
+    };
+    const schedule = scrolling => {
+      scrollPending = scrollPending || scrolling;
+      if (!frame) frame = requestAnimationFrame(update);
+    };
+    buttons.forEach((button, direction) => button.addEventListener('click', () => {
+      const s = state();
+      const target = s.targets[s.index + (direction ? 1 : -1)];
+      if (!portrait.matches || !target || button.disabled) return;
+      armed = true;
+      show();
+      window.scrollTo({ top: Math.max(0, top(target) - s.header), behavior: reduced.matches ? 'instant' : 'smooth' });
+    }));
+    const arm = () => { armed = true; };
+    addEventListener('wheel', arm, { passive: true });
+    addEventListener('touchmove', arm, { passive: true });
+    addEventListener('pointerdown', arm, { passive: true });
+    addEventListener('keydown', event => {
+      if (!event.target.closest('input, textarea, select, [contenteditable]') && ['ArrowDown', 'ArrowUp', 'PageDown', 'PageUp', 'Home', 'End', ' '].includes(event.key)) arm();
+    });
+    addEventListener('scroll', () => schedule(true), { passive: true });
+    addEventListener('resize', () => schedule(false), { passive: true });
+    nav.addEventListener('focusin', () => { if (focused()) show(); });
+    nav.addEventListener('focusout', () => { clearTimeout(timer); timer = setTimeout(hide, 3000); });
+    portrait.addEventListener('change', () => { armed = false; hide(); schedule(false); });
+    new MutationObserver(() => schedule(false)).observe(main, { childList: true, subtree: true, attributes: true, attributeFilter: ['hidden', 'style', 'class'] });
+    hide();
+    schedule(false);
+  };
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start, { once: true });
+  else start();
+})();

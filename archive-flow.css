@@ -437,3 +437,36 @@ html:root main .carousel-dots span.is-active { background: var(--mja-visual-red)
   html:root .archive-model-page .record-meta-strip[data-compact-metadata] > div { flex-basis: calc((100% - 1px) / 2); }
   html:root .archive-model-page .record-meta-strip[data-compact-metadata] > :is([data-metadata-wide], [data-metadata-field="public-example"]) { flex-basis: 100%; }
 }
+
+/* Mobile portrait artifact stepping: overlay only; no registry layout changes. */
+.artifact-step-nav { display: none; }
+@media (max-width: 700px) and (orientation: portrait) {
+  .artifact-step-nav {
+    display: flex; flex-direction: column; position: fixed; z-index: 44;
+    right: calc(3px + env(safe-area-inset-right, 0px));
+    top: calc((var(--artifact-nav-header-bottom, 74px) + 100dvh - env(safe-area-inset-bottom, 0px)) / 2);
+    transform: translateY(-50%); opacity: 0; visibility: hidden; pointer-events: none;
+    transition: opacity 250ms ease, visibility 0s linear 250ms;
+  }
+  .artifact-step-nav.is-visible { opacity: 1; visibility: visible; transition-delay: 0s; }
+  .artifact-step-nav .artifact-step-button {
+    position: relative; display: grid; place-items: center; box-sizing: border-box;
+    width: 44px; height: 44px; min-width: 44px; min-height: 44px;
+    margin: 0; padding: 0; border: 0; background: transparent; border-radius: 0;
+    color: #8f1116; opacity: 1; touch-action: manipulation; pointer-events: none;
+  }
+  .artifact-step-nav.is-visible .artifact-step-button { pointer-events: auto; }
+  .artifact-step-button::before {
+    content: ''; position: absolute; inset: 5px; box-sizing: border-box; border-radius: 50%;
+    background: rgba(255, 255, 255, .75); border: 1px solid rgba(143, 17, 22, .24);
+    -webkit-backdrop-filter: blur(5px); backdrop-filter: blur(5px);
+    box-shadow: 0 1px 3px rgba(0, 0, 0, .08);
+  }
+  .artifact-step-button svg { position: relative; width: 18px; height: 18px; color: #8f1116; opacity: 1; }
+  .artifact-step-button:disabled { cursor: default; }
+  .artifact-step-button:focus-visible { outline: none; }
+  .artifact-step-button:focus-visible::before { outline: 2px solid #8f1116; outline-offset: 2px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .artifact-step-nav { transition: none; }
+}
