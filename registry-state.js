@@ -502,6 +502,25 @@
       clearTimeout(timer);
       if (!focused()) timer = setTimeout(hide, 3000);
     };
+    // Yield the full 44px arrow hit area to existing red disclosure controls.
+    const updateObstructions = () => {
+      if (!portrait.matches) return;
+      const controls = Array.from(main.querySelectorAll('summary.mja-disclosure-summary, .ownership-mobile-disclosure > summary')).filter(el => el.getClientRects().length && getComputedStyle(el).visibility !== 'hidden');
+      const targets = controls.map(summary => {
+        const indicator = summary.querySelector(':scope > .mja-disclosure-indicator');
+        const rect = (indicator || summary).getBoundingClientRect();
+        const x = indicator ? (rect.left + rect.right) / 2 : rect.right - 35;
+        const y = (rect.top + rect.bottom) / 2;
+        return { left: x - 22, right: x + 22, top: y - 22, bottom: y + 22 };
+      });
+      buttons.forEach(button => {
+        const rect = button.getBoundingClientRect();
+        const overlaps = targets.some(target => rect.left < target.right && rect.right > target.left && rect.top < target.bottom && rect.bottom > target.top);
+        const suppressed = overlaps && !button.matches(':focus-visible');
+        button.classList.toggle('is-obstructed', suppressed);
+        button.inert = suppressed;
+      });
+    };
     const headerBottom = () => Math.max(0, ...Array.from(document.querySelectorAll('.site-header, .archive-page-header')).map(el => Math.max(0, el.getBoundingClientRect().bottom)));
     const top = el => {
       let y = 0;
@@ -529,6 +548,7 @@
       if (nav.contains(active) && active.disabled && keyboardFocus) buttons.find(button => !button.disabled)?.focus({ preventScroll: true });
       if (!portrait.matches || !s.inside) hide();
       else if (scrollPending && armed) show();
+      updateObstructions();
       scrollPending = false;
     };
     const schedule = scrolling => {
@@ -552,10 +572,11 @@
     });
     addEventListener('scroll', () => schedule(true), { passive: true });
     addEventListener('resize', () => schedule(false), { passive: true });
+    main.addEventListener('toggle', () => schedule(false), true);
     nav.addEventListener('focusin', () => { if (focused()) show(); });
     nav.addEventListener('focusout', () => { clearTimeout(timer); timer = setTimeout(hide, 3000); });
     portrait.addEventListener('change', () => { armed = false; hide(); schedule(false); });
-    new MutationObserver(() => schedule(false)).observe(main, { childList: true, subtree: true, attributes: true, attributeFilter: ['hidden', 'style', 'class'] });
+    new MutationObserver(() => schedule(false)).observe(main, { childList: true, subtree: true, attributes: true, attributeFilter: ['hidden', 'style', 'class', 'open'] });
     hide();
     schedule(false);
   };

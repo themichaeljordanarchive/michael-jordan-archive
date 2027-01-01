@@ -340,11 +340,11 @@ html:root main .carousel-dots span.is-active { background: var(--mja-visual-red)
 @media (max-width: 700px) and (orientation: portrait) {
   html:root .archive-model-page .artifact-record,
   html:root .season-exhibition-page .season-record-grid {
-    margin-top: 20px;
+    margin-top: 26px;
     padding-top: 0;
     border-top: 0;
   }
-  html:root .archive-model-page .artifact-record { margin-bottom: 20px; }
+  html:root .archive-model-page .artifact-record { margin-bottom: 26px; }
   html:root .archive-model-page .artifact-record__divider { display: none; }
 
   html:root .archive-model-page .artifact-record > .artifact-record__header,
@@ -368,10 +368,10 @@ html:root main .carousel-dots span.is-active { background: var(--mja-visual-red)
     content: none;
     display: none;
   }
-  /* Join the band to its photograph without changing the existing 18px gaps
+  /* Join the band to its photograph without changing the compact 12px gaps
      between any of the jersey's subsequent information panels. */
   html:root .season-exhibition-page .season-record-grid > .catalog-identification {
-    margin-bottom: -18px;
+    margin-bottom: -12px;
   }
 }
 
@@ -457,12 +457,13 @@ html:root main .carousel-dots span.is-active { background: var(--mja-visual-red)
   }
   .artifact-step-nav.is-visible .artifact-step-button { pointer-events: auto; }
   .artifact-step-button::before {
-    content: ''; position: absolute; inset: 5px; box-sizing: border-box; border-radius: 50%;
-    background: rgba(255, 255, 255, .75); border: 1px solid rgba(143, 17, 22, .24);
-    -webkit-backdrop-filter: blur(5px); backdrop-filter: blur(5px);
-    box-shadow: 0 1px 3px rgba(0, 0, 0, .08);
+    content: ''; position: absolute; inset: 8px; box-sizing: border-box; border-radius: 50%;
+    background: rgba(255, 255, 255, .45); border: 1px solid rgba(143, 17, 22, .24);
+    -webkit-backdrop-filter: blur(1px); backdrop-filter: blur(1px);
+    box-shadow: none;
   }
   .artifact-step-button svg { position: relative; width: 18px; height: 18px; color: #8f1116; opacity: 1; }
+  .artifact-step-nav.is-visible .artifact-step-button.is-obstructed { opacity: 0; visibility: hidden; pointer-events: none; }
   .artifact-step-button:disabled { cursor: default; }
   .artifact-step-button:focus-visible { outline: none; }
   .artifact-step-button:focus-visible::before { outline: 2px solid #8f1116; outline-offset: 2px; }
@@ -498,4 +499,38 @@ html:root main .carousel-dots span.is-active { background: var(--mja-visual-red)
   .ownership-mobile-content { padding: 0 13px 13px; }
   .ownership-mobile-content .ownership-icon { display: none; }
   .ownership-mobile-content .ownership-status-row { display: block; }
+}
+
+/* Connected artifact records. An outside outline preserves every image's width. */
+@media (max-width: 700px) and (orientation: portrait) {
+  html:root .archive-model-page .artifact-record,
+  html:root .season-exhibition-page .season-record-grid,
+  html:root .jersey-detail-page .jersey-catalog {
+    outline: 1px solid #d8d5cb; outline-offset: 0; border-radius: 0; box-shadow: none;
+  }
+  html:root .season-exhibition-page .season-record-grid { gap: 12px; margin-block: 26px; }
+  html:root .season-exhibition-page .season-record-grid + .season-record-grid { padding-top: 0; border-top: 0; margin-top: 26px; }
+  html:root .archive-model-page :is(.artifact-card__grid, .artifact-card__content),
+  html:root .season-exhibition-page .catalog-details,
+  html:root .jersey-detail-page :is(.jersey-catalog, .catalog-details) { gap: 12px; }
+  html:root .archive-model-page .artifact-card > .ownership-status-card { margin-top: 12px; }
+  html:root .season-exhibition-page .season-record-grid > .ownership-status-card { margin: 0; }
+  html:root .season-exhibition-page .season-record-grid:not(:has(> .catalog-related)) {
+    grid-template-areas: "identification" "visual" "metadata" "details" "ownership";
+  }
+  html:root .season-exhibition-page .season-record-grid:not(:has(> .catalog-related, > .ownership-status-card)) {
+    grid-template-areas: "identification" "visual" "metadata" "details";
+  }
+  html:root .jersey-detail-page .jersey-catalog:not(:has(> .catalog-related)) {
+    grid-template-areas: "identification" "photo" "details";
+  }
+
+  html:root main .mja-research-container:has(> .portrait-provenance) { padding: 0; margin: 0; }
+  html:root main .portrait-provenance > summary.mja-disclosure-summary {
+    --mja-disclosure-inset: 22px;
+    min-height: 62px; margin: 0; padding: 11px 57px 11px 13px;
+    font: 500 17px/1.25 Georgia, 'Times New Roman', serif;
+    text-transform: none; letter-spacing: normal;
+  }
+  html:root main .portrait-provenance__body { padding: 0 13px 13px; }
 }
