@@ -334,3 +334,43 @@ html:root main .carousel-dots span.is-active { background: var(--mja-visual-red)
   html:root main :is(.record-link a, .catalog-sale-links a, .aj1-card-links a,
     .archive-related a, .aj1-related-research a) { display: inline-block; padding-block: 7px; }
 }
+
+/* Mobile portrait artifact headers. Existing shared mobile breakpoint excludes tablets.
+   Only physical records inside jersey season/category and sneaker model registries. */
+@media (max-width: 700px) and (orientation: portrait) {
+  html:root .archive-model-page .artifact-record,
+  html:root .season-exhibition-page .season-record-grid {
+    margin-top: 20px;
+    padding-top: 0;
+    border-top: 0;
+  }
+  html:root .archive-model-page .artifact-record { margin-bottom: 20px; }
+  html:root .archive-model-page .artifact-record__divider { display: none; }
+
+  html:root .archive-model-page .artifact-record > .artifact-record__header,
+  html:root .season-exhibition-page .season-record-grid > .catalog-identification {
+    box-sizing: border-box;
+    width: 100%;
+    padding: 14px;
+    margin: 0;
+    border: 0;
+    border-top: 2px solid #8f1116;
+    border-radius: 0;
+    background: #e7e3da;
+    box-shadow: none;
+  }
+  html:root .archive-model-page .artifact-record__header > :last-child,
+  html:root .season-exhibition-page .season-record-grid > .catalog-identification > :last-child {
+    margin-bottom: 0;
+  }
+  html:root .archive-model-page .artifact-record__title::after,
+  html:root .season-exhibition-page .season-record-grid > .catalog-identification h3::after {
+    content: none;
+    display: none;
+  }
+  /* Join the band to its photograph without changing the existing 18px gaps
+     between any of the jersey's subsequent information panels. */
+  html:root .season-exhibition-page .season-record-grid > .catalog-identification {
+    margin-bottom: -18px;
+  }
+}
