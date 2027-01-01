@@ -562,3 +562,46 @@
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start, { once: true });
   else start();
 })();
+
+/* Move original ownership nodes into independent native portrait disclosures.
+   Restore their exact parents/order outside portrait; no ownership logic changes. */
+(() => {
+  const start = () => {
+    const portrait = matchMedia('(max-width: 700px) and (orientation: portrait)');
+    const panels = Array.from(document.querySelectorAll('main .ownership-status-card')).map(card => {
+      const kicker = card.querySelector('.ownership-kicker');
+      const status = card.querySelector('.ownership-status-row h3');
+      return kicker && status ? { card, kicker, status } : null;
+    }).filter(Boolean);
+    const update = () => panels.forEach(panel => {
+      if (portrait.matches && !panel.details) {
+        panel.original = Array.from(panel.card.childNodes);
+        panel.positions = [panel.kicker, panel.status].map(node => {
+          const marker = document.createComment('ownership heading position');
+          node.before(marker);
+          return { node, marker };
+        });
+        const details = document.createElement('details');
+        details.className = 'ownership-mobile-disclosure';
+        const summary = document.createElement('summary');
+        summary.append(panel.kicker, panel.status);
+        const content = document.createElement('div');
+        content.className = 'ownership-mobile-content';
+        content.append(...panel.original);
+        details.append(summary, content);
+        panel.card.append(details);
+        panel.card.setAttribute('data-mobile-ownership', '');
+        panel.details = details;
+      } else if (!portrait.matches && panel.details) {
+        panel.positions.forEach(({ node, marker }) => marker.replaceWith(node));
+        panel.card.replaceChildren(...panel.original);
+        panel.card.removeAttribute('data-mobile-ownership');
+        panel.details = null;
+      }
+    });
+    portrait.addEventListener('change', update);
+    update();
+  };
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start, { once: true });
+  else start();
+})();
