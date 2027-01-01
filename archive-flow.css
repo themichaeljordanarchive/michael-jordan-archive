@@ -374,3 +374,66 @@ html:root main .carousel-dots span.is-active { background: var(--mja-visual-red)
     margin-bottom: -18px;
   }
 }
+
+/* Compact artifact metadata: layout only; original field names and values stay in HTML.
+   Flexible equal-width cells fill incomplete rows without introducing empty slots. */
+@media (max-width: 700px) and (orientation: portrait) {
+  html:root .archive-model-page .record-meta-strip[data-compact-metadata],
+  html:root .season-exhibition-page .season-record-grid > .catalog-metadata[data-compact-metadata] {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: stretch;
+    gap: 1px;
+    padding: 0;
+    border: 0;
+    border-radius: 0;
+    background: rgba(17, 17, 17, .14);
+    box-shadow: none;
+  }
+  html:root .archive-model-page .record-meta-strip[data-compact-metadata] > div {
+    box-sizing: border-box;
+    flex: 1 1 calc((100% - 2px) / 3);
+    order: 7;
+    min-width: 0;
+    margin: 0;
+    padding: 10px;
+    border: 0;
+    background: #eae6df;
+  }
+  html:root .archive-model-page .record-meta-strip[data-compact-metadata] > [data-metadata-field="archive-reference"] { order: 1; }
+  html:root .archive-model-page .record-meta-strip[data-compact-metadata] > [data-metadata-field="production-code"] { order: 2; }
+  html:root .archive-model-page .record-meta-strip[data-compact-metadata] > [data-metadata-field="size"] { order: 3; }
+  html:root .archive-model-page .record-meta-strip[data-compact-metadata] > :is([data-metadata-field="opponent"], [data-metadata-field="event"]) { order: 4; }
+  html:root .archive-model-page .record-meta-strip[data-compact-metadata] > :is([data-metadata-field="game-date"], [data-metadata-field="attributed-game-date"], [data-metadata-field="attributed-event-date"]) { order: 5; }
+  html:root .archive-model-page .record-meta-strip[data-compact-metadata] > [data-metadata-field="usage"] { order: 6; }
+  html:root .archive-model-page .record-meta-strip[data-compact-metadata] > [data-metadata-wide] { flex-basis: 100%; }
+  html:root .archive-model-page .record-meta-strip[data-compact-metadata] > [data-metadata-field="empty"] { display: none; }
+  html:root .archive-model-page .record-meta-strip[data-compact-metadata] .meta-label { margin-bottom: 3px; }
+  html:root .archive-model-page .record-meta-strip[data-compact-metadata] :is(.meta-label, .meta-value) { min-width: 0; max-width: 100%; white-space: normal; overflow-wrap: anywhere; }
+  html:root .archive-model-page .record-meta-strip[data-compact-metadata] > [data-metadata-field="public-example"] {
+    display: flex;
+    flex: 1 1 100%;
+    order: 99;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 10px;
+  }
+  html:root .archive-model-page .record-meta-strip[data-compact-metadata] > [data-metadata-field="public-example"] .meta-label { margin-bottom: 0; }
+  html:root .archive-model-page .record-meta-strip[data-compact-metadata] > [data-metadata-field="public-example"] .meta-value { text-align: right; }
+
+  html:root .season-exhibition-page .season-record-grid > .catalog-metadata[data-compact-metadata] > p {
+    box-sizing: border-box;
+    flex: 1 1 calc((100% - 1px) / 2);
+    min-width: 0;
+    margin: 0;
+    padding: 10px;
+    border: 0;
+    background: #eae6df;
+    overflow-wrap: anywhere;
+  }
+  html:root .season-exhibition-page .season-record-grid > .catalog-metadata[data-compact-metadata] > .catalog-record-status { flex-basis: 100%; }
+}
+@media (max-width: 350px) and (orientation: portrait) {
+  html:root .archive-model-page .record-meta-strip[data-compact-metadata] > div { flex-basis: calc((100% - 1px) / 2); }
+  html:root .archive-model-page .record-meta-strip[data-compact-metadata] > :is([data-metadata-wide], [data-metadata-field="public-example"]) { flex-basis: 100%; }
+}
