@@ -53,3 +53,12 @@
  .mpls-page .mpls-viewer-bar {padding:11px; font-size:11px;}
  .mpls-page .mpls-viewer-actions button {font-size:11px;padding:9px;}
 }
+
+/* Simple source-image comparison; preserve the supplied image proportions. */
+.mpls-page .mpls-logo-pair { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:20px; margin:28px 0 14px; }
+.mpls-page .mpls-logo-pair figure { margin:0; min-width:0; }
+.mpls-page .mpls-logo-pair .mpls-logo-pair-label { margin:0; padding:12px; background:#171717; color:#fff; border-top:3px solid var(--article-accent); text-align:center; font:700 13px/1.5 Arial,sans-serif; }
+.mpls-page .mpls-logo-pair .mpls-expand { background:#ece9e3; }
+.mpls-page .mpls-logo-pair img { width:100%; height:clamp(240px,44vw,560px); object-fit:contain; }
+.mpls-page .mpls-logo-pair-note { font-size:13px; line-height:1.6; color:var(--article-muted); }
+@media(max-width:700px) { .mpls-page .mpls-logo-pair { gap:12px; } }
