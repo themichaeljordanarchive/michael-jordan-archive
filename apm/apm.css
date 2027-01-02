@@ -35,3 +35,6 @@ html:root .apm-page main .apm-report figcaption { color: var(--muted); text-alig
   .apm-page .apm-inquiry { grid-template-columns: minmax(0, 1fr); gap: 20px; padding: 24px 20px; margin-top: 36px; }
   .apm-page .apm-inquiry .apm-button { justify-self: start; max-width: 100%; letter-spacing: .04em; }
 }
+
+.apm-page .apm-case-study-image { display: block; width: 100%; max-width: 300px; justify-self: center; }
+.apm-page .apm-case-study-image img { display: block; width: 100%; height: auto; }
