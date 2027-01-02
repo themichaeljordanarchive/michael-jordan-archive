@@ -62,3 +62,13 @@
 .mpls-page .mpls-logo-pair img { width:100%; height:clamp(240px,44vw,560px); object-fit:contain; }
 .mpls-page .mpls-logo-pair-note { font-size:13px; line-height:1.6; color:var(--article-muted); }
 @media(max-width:700px) { .mpls-page .mpls-logo-pair { gap:12px; } }
+
+/* Open both logo sources together while preserving the original four viewers. */
+.mpls-page .mpls-viewer-image img[hidden] { display:none; }
+.mpls-page .mpls-viewer-pair { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:20px; width:100%; align-self:stretch; padding:16px; box-sizing:border-box; }
+.mpls-page .mpls-viewer-pair figure { margin:0; min-width:0; text-align:center; }
+.mpls-page .mpls-viewer-pair figcaption { color:#fff; font:700 13px/1.5 Arial,sans-serif; padding:8px; }
+.mpls-page .mpls-viewer-pair img { margin:auto; width:100%; height:calc(100dvh - 160px); max-height:none; object-fit:contain; }
+.mpls-page .mpls-viewer.zoomed .mpls-viewer-pair { width:max-content; grid-template-columns:max-content max-content; }
+.mpls-page .mpls-viewer.zoomed .mpls-viewer-pair img { width:auto; height:auto; max-width:none; }
+@media(max-width:700px) { .mpls-page .mpls-viewer-pair { gap:10px; padding:10px; } }
